@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:cross_website/components/common/size_box_component.dart';
+import 'package:cross_website/constants/blog_links.dart';
 import 'package:cross_website/constants/app_colors.dart';
 import 'package:cross_website/constants/image_constant.dart';
 import 'package:cross_website/language/language_manager.dart';
@@ -78,7 +79,20 @@ class FooterBlock extends StatelessComponent {
             SizeBoxComponent(width: 20),
             Component.text(LanguageManager.translate('footer_user_case', lang)),
             SizeBoxComponent(width: 20),
-            Component.text(LanguageManager.translate('footer_pricing', lang)),
+            a(
+              href: pricingUrl(lang),
+              styles: Styles(color: Colors.white),
+              [
+                Component.text(
+                    LanguageManager.translate('footer_pricing', lang)),
+              ],
+            ),
+            SizeBoxComponent(width: 20),
+            a(
+              href: blogUrl(lang),
+              styles: Styles(color: Colors.white),
+              [Component.text(blogLabel(lang))],
+            ),
           ],
         ),
         div(

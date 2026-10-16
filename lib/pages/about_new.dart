@@ -3,6 +3,7 @@ import 'package:cross_website/components/common/custom_grid.dart';
 import 'package:cross_website/components/header.dart';
 import 'package:cross_website/components/home_page/footer_block.dart';
 import 'package:cross_website/constants/app_colors.dart';
+import 'package:cross_website/constants/blog_links.dart';
 import 'package:cross_website/language/language_manager.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
@@ -236,6 +237,32 @@ class AboutNew extends StatefulComponent {
             'transform': 'translateY(-5px)',
             'box-shadow': '0 20px 25px -5px rgba(53, 218, 255, 0.3)',
           },
+        ),
+
+        // Blog cards (link to www.crosstechedu.com)
+        css('.blog-card').styles(
+          display: Display.flex,
+          padding: Spacing.all(0.px),
+          overflow: Overflow.hidden,
+          flexDirection: FlexDirection.column,
+          textDecoration: TextDecoration.none,
+        ),
+        css('.blog-card-image').styles(
+          width: 100.percent,
+          height: Unit.auto,
+          raw: {'aspect-ratio': '1024 / 559', 'object-fit': 'cover'},
+        ),
+        css('.blog-card .card-title').styles(
+          margin: Spacing.all(24.px),
+        ),
+        css('.blog-cta').styles(
+          margin: Spacing.only(top: 40.px),
+          textAlign: TextAlign.center,
+          fontSize: 18.px,
+          fontWeight: FontWeight.w700,
+        ),
+        css('.blog-cta a').styles(
+          color: Color('var(--primary-blue)'),
         ),
 
         css('.card-center').styles(
@@ -579,6 +606,9 @@ class _AboutNewState extends State<AboutNew> {
 
       // Culture Section
       _buildCultureSection(selectedLang),
+
+      // Blog Section (articles on www.crosstechedu.com)
+      _buildBlogSection(selectedLang),
       div(
           styles: Styles(
             raw: {
@@ -840,6 +870,43 @@ class _AboutNewState extends State<AboutNew> {
             getLanguageText('about_culture_card_welfare_title', selectedLang),
             getLanguageText('about_culture_card_welfare_content', selectedLang),
           ),
+        ]),
+      ]),
+    ]);
+  }
+
+  Component _buildBlogSection(String selectedLang) {
+    final text = blogSection(selectedLang);
+    return section(classes: 'section', [
+      div(classes: 'container', [
+        div(classes: 'section-header', [
+          h2(classes: 'section-title', [Component.text(text.title)]),
+          p(classes: 'section-subtitle', [Component.text(text.subtitle)]),
+        ]),
+        div(classes: 'grid grid-3', [
+          for (final article in featuredArticles)
+            a(
+              classes: 'card blog-card',
+              href: articleUrl(article, selectedLang),
+              [
+                img(
+                  src: article.cover,
+                  alt: articleTitle(article, selectedLang),
+                  width: 1024,
+                  height: 559,
+                  classes: 'blog-card-image',
+                  attributes: {'loading': 'lazy', 'decoding': 'async'},
+                ),
+                h3(classes: 'card-title', [
+                  Component.text(articleTitle(article, selectedLang)),
+                ]),
+              ],
+            ),
+        ]),
+        div(classes: 'blog-cta', [
+          a(href: blogUrl(selectedLang), [
+            Component.text('${text.cta} →'),
+          ]),
         ]),
       ]),
     ]);

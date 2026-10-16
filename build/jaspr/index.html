@@ -42,7 +42,7 @@
     <meta id="og-image" property="og:image" content="https://www.crosstechedu.site/images/og-image.png"/>
     <meta id="og-locale" property="og:locale" content="en_US"/>
     <script id="organization-ld" type="application/ld+json">
-      {"@context":"https://schema.org","@type":"Organization","name":"CROSS TECH & EDU CO., LTD.","alternateName":"Cross Technology and Education","url":"https://www.crosstechedu.site","logo":"https://www.crosstechedu.site/icons/cross-512.png","email":"crosstechedu@gmail.com","telephone":"+84338305895","address":{"@type":"PostalAddress","addressLocality":"Hanoi","addressCountry":"VN"}}
+      {"@context":"https://schema.org","@type":"Organization","name":"CROSS TECH & EDU CO., LTD.","alternateName":"Cross Technology and Education","url":"https://www.crosstechedu.site","logo":"https://www.crosstechedu.site/icons/cross-512.png","email":"crosstechedu@gmail.com","telephone":"+84338305895","address":{"@type":"PostalAddress","addressLocality":"Hanoi","addressCountry":"VN"},"sameAs":["https://www.crosstechedu.com/"]}
     </script>
     <script id="theme-script">
           (function() {
@@ -1049,6 +1049,31 @@
         transform: translateY(-5px);
         box-shadow: 0 20px 25px -5px rgba(53, 218, 255, 0.3);
       }
+      .blog-card {
+        display: flex;
+        padding: 0px;
+        overflow: hidden;
+        flex-direction: column;
+        text-decoration: none;
+      }
+      .blog-card-image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1024 / 559;
+        object-fit: cover;
+      }
+      .blog-card .card-title {
+        margin: 24px;
+      }
+      .blog-cta {
+        margin-top: 40px;
+        text-align: center;
+        font-size: 18px;
+        font-weight: 700;
+      }
+      .blog-cta a {
+        color: var(--primary-blue);
+      }
       .card-center {
         text-align: center;
       }
@@ -1372,6 +1397,7 @@
           <nav class="nav-menu">
             <div class="nav-item"><a href="/about">About Us</a></div>
             <div class="nav-item"><div style="cursor: pointer; text-decoration: none">Services</div></div>
+            <div class="nav-item"><a href="https://www.crosstechedu.com/en/blog/">Blog</a></div>
             <div class="nav-item"><div style="cursor: pointer; text-decoration: none">Contact</div></div>
             <div class="language-header">
               <div class="custom-select-display" style="display: flex; padding-left: 8px; padding-right: 8px; cursor: pointer; align-items: center"><img style="width: 35px; height: 25px" alt src="images/flags/us.svg"/></div>
@@ -1835,7 +1861,9 @@
                 <div style="width: 20px"></div>
                 Use Cases
                 <div style="width: 20px"></div>
-                Pricing
+                <a style="color: white" href="https://www.crosstechedu.com/en/#pricing">Pricing</a>
+                <div style="width: 20px"></div>
+                <a style="color: white" href="https://www.crosstechedu.com/en/blog/">Blog</a>
               </div>
               <div style="display: flex; flex-direction: row">
                 <img alt="Instagram" width="30" height="30" src="images/instagram_icon.png"/>

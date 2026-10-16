@@ -1046,6 +1046,31 @@
         transform: translateY(-5px);
         box-shadow: 0 20px 25px -5px rgba(53, 218, 255, 0.3);
       }
+      .blog-card {
+        display: flex;
+        padding: 0px;
+        overflow: hidden;
+        flex-direction: column;
+        text-decoration: none;
+      }
+      .blog-card-image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1024 / 559;
+        object-fit: cover;
+      }
+      .blog-card .card-title {
+        margin: 24px;
+      }
+      .blog-cta {
+        margin-top: 40px;
+        text-align: center;
+        font-size: 18px;
+        font-weight: 700;
+      }
+      .blog-cta a {
+        color: var(--primary-blue);
+      }
       .card-center {
         text-align: center;
       }
@@ -1354,6 +1379,7 @@
           <nav class="nav-menu">
             <div class="nav-item"><a href="/">Home</a></div>
             <div class="nav-item"><a href="/about">About Us</a></div>
+            <div class="nav-item"><a href="https://www.crosstechedu.com/en/blog/">Blog</a></div>
             <div class="nav-item"><a href="/#contact">Contact</a></div>
             <div class="language-header">
               <div class="custom-select-display" style="display: flex; padding-left: 8px; padding-right: 8px; cursor: pointer; align-items: center"><img style="width: 35px; height: 25px" alt src="images/flags/us.svg"/></div>
@@ -1519,6 +1545,29 @@
             </div>
           </div>
         </section>
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <h2 class="section-title">From our blog</h2>
+              <p class="section-subtitle">Plain-language guides to AI and technology for small business owners, written by our team.</p>
+            </div>
+            <div class="grid grid-3">
+              <a class="card blog-card" href="https://www.crosstechedu.com/en/blog/guide-to-using-google-gemini-for-smes/">
+                <img class="blog-card-image" loading="lazy" decoding="async" alt="Google Gemini guide for small business owners" width="1024" height="559" src="https://www.crosstechedu.com/static/img/articles/gemini.jpeg"/>
+                <h3 class="card-title">Google Gemini guide for small business owners</h3>
+              </a>
+              <a class="card blog-card" href="https://www.crosstechedu.com/en/blog/notebooklm-guide-for-small-business/">
+                <img class="blog-card-image" loading="lazy" decoding="async" alt="NotebookLM guide for small business owners" width="1024" height="559" src="https://www.crosstechedu.com/static/img/articles/gemini-notebook.jpg"/>
+                <h3 class="card-title">NotebookLM guide for small business owners</h3>
+              </a>
+              <a class="card blog-card" href="https://www.crosstechedu.com/en/blog/canva-guide-for-small-business-owners/">
+                <img class="blog-card-image" loading="lazy" decoding="async" alt="Canva guide for small business owners" width="1024" height="559" src="https://www.crosstechedu.com/static/img/articles/canva.jpg"/>
+                <h3 class="card-title">Canva guide for small business owners</h3>
+              </a>
+            </div>
+            <div class="blog-cta"><a href="https://www.crosstechedu.com/en/blog/">Read all articles on the Cross Tech Edu blog →</a></div>
+          </div>
+        </section>
         <div style="background: var(--footerAltBackground)">
           <div style="max-width: 100%">
             <div class="footer_block">
@@ -1535,7 +1584,9 @@
                   <div style="width: 20px"></div>
                   Use Cases
                   <div style="width: 20px"></div>
-                  Pricing
+                  <a style="color: white" href="https://www.crosstechedu.com/en/#pricing">Pricing</a>
+                  <div style="width: 20px"></div>
+                  <a style="color: white" href="https://www.crosstechedu.com/en/blog/">Blog</a>
                 </div>
                 <div style="display: flex; flex-direction: row">
                   <img alt="Instagram" width="30" height="30" src="images/instagram_icon.png"/>

@@ -1007,6 +1007,31 @@
         transform: translateY(-5px);
         box-shadow: 0 20px 25px -5px rgba(53, 218, 255, 0.3);
       }
+      .blog-card {
+        display: flex;
+        padding: 0px;
+        overflow: hidden;
+        flex-direction: column;
+        text-decoration: none;
+      }
+      .blog-card-image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1024 / 559;
+        object-fit: cover;
+      }
+      .blog-card .card-title {
+        margin: 24px;
+      }
+      .blog-cta {
+        margin-top: 40px;
+        text-align: center;
+        font-size: 18px;
+        font-weight: 700;
+      }
+      .blog-cta a {
+        color: var(--primary-blue);
+      }
       .card-center {
         text-align: center;
       }

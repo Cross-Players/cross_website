@@ -1,6 +1,7 @@
 import 'dart:async' show StreamSubscription, scheduleMicrotask;
 
 import 'package:cross_website/components/common/menu_button.dart';
+import 'package:cross_website/constants/blog_links.dart';
 import 'package:cross_website/constants/app_colors.dart';
 import 'package:cross_website/constants/image_constant.dart';
 import 'package:cross_website/constants/theme_toogle.dart';
@@ -113,6 +114,8 @@ class HeaderState extends State<Header> {
               path: '#services'
             ),
           ],
+          // The blog lives on www.crosstechedu.com.
+          (label: blogLabel(selectedLang), path: blogUrl(selectedLang)),
           (
             label: LanguageManager.translate('header_contact', selectedLang),
             path: '#contact'
@@ -124,7 +127,9 @@ class HeaderState extends State<Header> {
           // ),
         ])
           div(classes: 'nav-item', [
-            if (route.path == '/about' ||
+            if (route.path.startsWith('http'))
+              a(href: route.path, [Component.text(route.label)])
+            else if (route.path == '/about' ||
                 route.path == '/' ||
                 route.path == '/careers')
               Link(

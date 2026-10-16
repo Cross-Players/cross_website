@@ -120,4 +120,6 @@ final _organizationJsonLd = jsonEncode({
     'addressLocality': 'Hanoi',
     'addressCountry': 'VN',
   },
+  // The same company's site with the blog.
+  'sameAs': ['https://www.crosstechedu.com/'],
 });
