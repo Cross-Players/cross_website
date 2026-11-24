@@ -78,7 +78,7 @@ class _SiteHeaderState extends State<SiteHeader> {
                   'hreflang': code,
                   'lang': code,
                   if (code == lang) 'aria-current': 'true',
-                  'title': code == 'vi' ? 'Tiếng Việt' : 'English',
+                  'title': langNames[code]!,
                 },
                 [Component.text(code.toUpperCase())],
               ),

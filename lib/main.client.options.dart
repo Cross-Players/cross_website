@@ -10,7 +10,8 @@ import 'package:cross_website/components/site/site_cookie_banner.dart'
     deferred as _site_cookie_banner;
 import 'package:cross_website/components/site/site_header.dart'
     deferred as _site_header;
-import 'package:cross_website/pages/legacy_page.dart' deferred as _legacy_page;
+import 'package:cross_website/pages/policy/gplx_policy.dart'
+    deferred as _gplx_policy;
 
 /// Default [ClientOptions] for use with your Jaspr project.
 ///
@@ -41,15 +42,9 @@ ClientOptions get defaultClientOptions => ClientOptions(
       ),
       loader: _site_header.loadLibrary,
     ),
-    'legacy_page': ClientLoader(
-      (p) => _legacy_page.LegacyPage(
-        page: p['page'] as String,
-        jobs: (p['jobs'] as List<Object?>)
-            .map((i) => (i as Map<String, Object?>).cast<String, String>())
-            .toList(),
-        errorMessage: p['errorMessage'] as String?,
-      ),
-      loader: _legacy_page.loadLibrary,
+    'gplx_policy': ClientLoader(
+      (p) => _gplx_policy.GPLXPolicy(),
+      loader: _gplx_policy.loadLibrary,
     ),
   },
 );

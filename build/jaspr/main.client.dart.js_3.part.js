@@ -1,36 +1,28 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A={
-pY(d,e){var y=new B.D($.I,e.h("D<0>"))
-B.qU(new A.lX(d,y))
-return y},
-lX:function lX(d,e){this.a=d
-this.b=e},
-b9(d,e,f){return new A.kY(f,e,d,null)},
-kY:function kY(d,e,f,g){var _=this
-_.e=d
-_.f=e
-_.w=f
-_.a=g}}
-B=c[0]
-C=c[8]
-A=a.updateHolder(c[6],A)
-A.kY.prototype={
-C(d){var y=null
-return new B.a_("p",y,y,this.e,this.f,y,this.w,y)}}
-var z=a.updateTypes([])
-A.lX.prototype={
-$0(){var y,x,w,v,u,t,s=null
-try{s=this.a.$0()}catch(w){y=B.T(w)
-x=B.ad(w)
-v=y
-u=x
-t=B.kE(v,u)
-v=new B.au(v,u)
-this.b.ad(v)
-return}this.b.bA(s)},
-$S:0};(function inheritance(){var y=a.inherit
-y(A.lX,B.cc)
-y(A.kY,C.F)})()
-B.eG(b.typeUniverse,JSON.parse('{"kY":{"F":[],"j":[]}}'))};
-(a=>{a["FhgYo17peQcdaUqA2NGMKa5IxYA="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
+db(d,e,f,g,h){return new B.eH(h,f,e,g,d,null)},
+eH:function eH(d,e,f,g,h,i){var _=this
+_.c=d
+_.y=e
+_.Q=f
+_.as=g
+_.at=h
+_.a=i}}
+A=c[0]
+C=c[9]
+B=a.updateHolder(c[6],B)
+B.eH.prototype={
+v(d){var x=this,w=null,v=y.g,u=A.K(v,v),t=x.Q
+if(t!=null)u.t(0,t)
+u.j(0,"href",x.c)
+v=A.K(v,y.a)
+t=x.as
+if(t!=null)v.t(0,t)
+v.t(0,C.ka().$1$1$onClick(w,y.f))
+return new A.G("a",w,x.y,w,u,v,x.at,w)}}
+var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
+x(B.eH,C.A)})()
+A.bs(b.typeUniverse,JSON.parse('{"eH":{"A":[],"h":[]}}'))
+var y={g:A.D("a"),f:A.D("~"),a:A.D("~(l)")}};
+(a=>{a["7zXUWST5V2RXZnsdG+O7gWiNTBs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.client.dart.js_3.part.js.map

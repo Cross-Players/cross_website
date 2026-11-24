@@ -127,7 +127,7 @@ body .x-page h1, body .x-page h2, body .x-page h3, body .x-page h4, body .x-page
 .x-header .x-tools { display: flex; align-items: center; gap: 8px; }
 .x-header .x-langs { display: inline-flex; padding: 3px; border-radius: 999px; border: 1px solid var(--x-line); background: var(--x-surface); }
 .x-header .x-langs a {
-  min-width: 36px; height: 34px; display: inline-grid; place-items: center; padding: 0 8px;
+  min-width: 34px; height: 34px; display: inline-grid; place-items: center; padding: 0 8px;
   border-radius: 999px; color: var(--x-slate); text-decoration: none; font: 600 13.5px/1 var(--x-body);
 }
 .x-header .x-langs a:hover { color: var(--x-ink); }
@@ -266,6 +266,12 @@ body .x-page h1, body .x-page h2, body .x-page h3, body .x-page h4, body .x-page
 .x-page .x-work-body p { color: var(--x-slate); font-size: 16px; }
 .x-page .x-work > li:first-child { grid-column: span 2; }
 .x-page .x-work > li:first-child .x-work-card img { aspect-ratio: 2.4 / 1; }
+/* Seven cards on three columns: the 6th (the UDIKA quiz show) is wide too, so
+   no row ends with a gap. Desktop only; two columns already pair up evenly. */
+@media (min-width: 861px) {
+  .x-page .x-work > li:nth-child(6) { grid-column: span 2; }
+  .x-page .x-work > li:nth-child(6) .x-work-card img { aspect-ratio: 2.4 / 1; }
+}
 
 /* ---------- Learn (own products) ---------- */
 
@@ -274,7 +280,7 @@ body .x-page h1, body .x-page h2, body .x-page h3, body .x-page h4, body .x-page
 .x-page .x-learn .x-kicker { color: var(--x-highlight); }
 :root.dark .x-page .x-learn .x-kicker { color: var(--x-cobalt-strong); }
 :root.dark .x-page .x-learn { background: #e9eeff; }
-.x-page .x-products { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; list-style: none; margin: 0; padding: 0; }
+.x-page .x-products { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 24px; list-style: none; margin: 0; padding: 0; }
 .x-page .x-product { display: grid; gap: 14px; align-content: start; text-decoration: none; color: inherit; }
 .x-page .x-product img { aspect-ratio: 1200 / 630; width: 100%; object-fit: cover; border-radius: 16px; }
 .x-page .x-product-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
@@ -386,6 +392,14 @@ body .x-page h1, body .x-page h2, body .x-page h3, body .x-page h4, body .x-page
 .x-page .x-legal-body p { color: var(--x-slate); }
 .x-page .x-legal-body a { color: var(--x-cobalt); }
 
+/* ---------- Careers ---------- */
+
+.x-page .x-jobs { width: 100%; border-collapse: collapse; border-top: 1.5px solid var(--x-ink); margin-bottom: 48px; }
+.x-page .x-jobs th, .x-page .x-jobs td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--x-line); }
+.x-page .x-jobs th { font-size: 14px; color: var(--x-slate); font-weight: 600; }
+.x-page .x-jobs a { color: var(--x-cobalt); }
+.x-page .x-apply { margin-top: 8px; }
+
 /* ---------- Cookie notice ---------- */
 
 .x-cookie {
@@ -456,6 +470,8 @@ body .x-page h1, body .x-page h2, body .x-page h3, body .x-page h4, body .x-page
 
 @media (max-width: 600px) {
   .x-page { font-size: 16px; }
+  .x-header .x-langs a { min-width: 30px; padding: 0 6px; font-size: 12.5px; }
+  .x-header .x-tools { gap: 4px; }
   .x-page .x-work, .x-page .x-guides, .x-page .x-products, .x-page .x-promises { grid-template-columns: 1fr; }
   .x-page .x-work > li:first-child { grid-column: auto; }
   .x-page .x-work > li:first-child .x-work-card img { aspect-ratio: 2 / 1; }

@@ -23,7 +23,7 @@ class Home extends StatelessComponent {
     // fragment, and jaspr fails to detach a fragment nested in an attached
     // fragment, which breaks navigating away from this page.
     return div(classes: 'x-page', [
-      PageSeo(lang == 'vi' ? SeoPages.homeVi : SeoPages.home),
+      PageSeo(seoPage('/', lang), enPath: '/'),
       SiteHeader(lang: lang, path: '/'),
       main_(id: 'main', [
         _hero(t),
@@ -71,7 +71,7 @@ class Home extends StatelessComponent {
         div(classes: 'x-facts', [
           for (final fact in heroFacts)
             div(classes: 'x-fact', [
-              strong([Component.text(fact.value)]),
+              strong([Component.text(t(fact.value))]),
               span([Component.text(t(fact.label))]),
             ]),
         ]),
@@ -160,7 +160,7 @@ class Home extends StatelessComponent {
               }, [
                 img(
                   src: w.cover,
-                  alt: '${w.name} app screens',
+                  alt: '${w.name} ${t(WorkText.screens)}',
                   width: 960,
                   height: 480,
                   loading: MediaLoading.lazy,
@@ -266,8 +266,8 @@ class Home extends StatelessComponent {
           ]),
           div(classes: 'x-price-side', [
             div(classes: 'x-amount', [
-              Component.text(t((en: '\$300', vi: '6 triệu đ'))),
-              small([Component.text(t((en: 'starting price per developer, per month', vi: 'giá khởi điểm mỗi lập trình viên, mỗi tháng')))]),
+              Component.text(t(PricingText.amount)),
+              small([Component.text(t(PricingText.unit))]),
             ]),
             a(
               classes: 'x-btn x-btn-primary',

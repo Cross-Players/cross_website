@@ -6,8 +6,7 @@ import 'package:universal_web/web.dart' as web;
 /// Cookie notice for the redesigned pages. Styles live in web/styles/site.css.
 ///
 /// A client island that renders nothing on the server: the browser decides
-/// whether to show it from the `cookie_consent` cookie, which the older pages
-/// read too (see LanguageManager).
+/// whether to show it from the `cookie_consent` cookie.
 @client
 class SiteCookieBanner extends StatefulComponent {
   const SiteCookieBanner({required this.lang, super.key});

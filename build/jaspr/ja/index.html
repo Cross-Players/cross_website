@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <base href="/"/>
+    <meta charset="utf-8"/>
+    <style>
+      html, body {
+        width: 100%;
+        min-height: 100vh;
+        padding: 0;
+        margin: 0;
+        font-family: 'Space Grotesk', 'Andale Mono';
+      }
+      h1 {
+        margin: unset;
+        font-size: 4rem;
+      }
+    </style>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=Geist:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+    <link href="/styles/site.css" rel="stylesheet"/>
+    <link href="/manifest.json" rel="manifest"/>
+    <link sizes="48x48" href="/favicon.ico" rel="icon"/>
+    <link href="/icons/cross-192.png" rel="icon" type="image/png"/>
+    <link href="/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+    <!--$-->
+    <title>Cross Tech Edu｜ベトナムのオフショア開発・EdTech企業</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="theme-color" content="#2F5BFF"/>
+    <meta name="description" content="ハノイのソフトウェア開発会社。企業・学校向けにWebアプリ、モバイルアプリ、AIツール、学習プラットフォームを開発。エンジニア月額300米ドルから。"/>
+    <meta name="robots" content="index, follow"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Cross Tech Edu｜ベトナムのオフショア開発・EdTech企業"/>
+    <meta name="twitter:description" content="ハノイのソフトウェア開発会社。企業・学校向けにWebアプリ、モバイルアプリ、AIツール、学習プラットフォームを開発。エンジニア月額300米ドルから。"/>
+    <meta name="twitter:image" content="https://www.crosstechedu.site/images/og-cross-tech-edu.png"/>
+    <link id="canonical" href="https://www.crosstechedu.site/ja" rel="canonical"/>
+    <link id="alt-en" hreflang="en" href="https://www.crosstechedu.site/" rel="alternate"/>
+    <link id="alt-vi" hreflang="vi" href="https://www.crosstechedu.site/vi" rel="alternate"/>
+    <link id="alt-ja" hreflang="ja" href="https://www.crosstechedu.site/ja" rel="alternate"/>
+    <link id="alt-ko" hreflang="ko" href="https://www.crosstechedu.site/ko" rel="alternate"/>
+    <link id="alt-default" hreflang="x-default" href="https://www.crosstechedu.site/" rel="alternate"/>
+    <meta id="og-type" property="og:type" content="website"/>
+    <meta id="og-site-name" property="og:site_name" content="Cross Tech Edu"/>
+    <meta id="og-title" property="og:title" content="Cross Tech Edu｜ベトナムのオフショア開発・EdTech企業"/>
+    <meta id="og-description" property="og:description" content="ハノイのソフトウェア開発会社。企業・学校向けにWebアプリ、モバイルアプリ、AIツール、学習プラットフォームを開発。エンジニア月額300米ドルから。"/>
+    <meta id="og-url" property="og:url" content="https://www.crosstechedu.site/ja"/>
+    <meta id="og-image" property="og:image" content="https://www.crosstechedu.site/images/og-cross-tech-edu.png"/>
+    <meta id="og-image-width" property="og:image:width" content="1200"/>
+    <meta id="og-image-height" property="og:image:height" content="630"/>
+    <meta id="og-image-alt" property="og:image:alt" content="Cross Tech Edu｜ベトナムのオフショア開発・EdTech企業"/>
+    <meta id="og-locale" property="og:locale" content="ja_JP"/>
+    <meta id="og-locale-en" property="og:locale:alternate" content="en_US"/>
+    <meta id="og-locale-vi" property="og:locale:alternate" content="vi_VN"/>
+    <meta id="og-locale-ko" property="og:locale:alternate" content="ko_KR"/>
+    <script id="page-ld" type="application/ld+json">
+      {"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://www.crosstechedu.site/#organization","name":"Cross Tech Edu","legalName":"CROSS TECH & EDU CO., LTD","alternateName":["Cross Technology and Education","CROSS TECH & EDU"],"url":"https://www.crosstechedu.site/","logo":"https://www.crosstechedu.site/icons/cross-512.png","image":"https://www.crosstechedu.site/images/og-cross-tech-edu.png","description":"Hanoi software company building web apps, mobile apps, AI tools and learning platforms for businesses and schools. Developers from 300 USD/month.","email":"contact@crosstechedu.com","telephone":"+84338305895","priceRange":"$","address":{"@type":"PostalAddress","streetAddress":"No. 24 - K7, Ciputra Urban Area, Phu Thuong Ward","addressLocality":"Hanoi","addressCountry":"VN"},"areaServed":["VN","JP","KR","EU"],"availableLanguage":["en","vi","ja","ko"],"knowsAbout":["Software development","Mobile app development","Web development","Educational technology","E-learning platforms","Artificial intelligence","Retrieval-augmented generation"],"founder":{"@type":"Person","name":"Nguyen Quyen Anh"},"sameAs":["https://www.crosstechedu.com/","https://www.facebook.com/profile.php?id=61578180279419","https://www.linkedin.com/company/cross-tech-edu/","https://x.com/CrossTechEdu","https://zalo.me/3402955950888745400"]},{"@type":"WebSite","@id":"https://www.crosstechedu.site/#website","url":"https://www.crosstechedu.site/","name":"Cross Tech Edu","inLanguage":["en","vi","ja","ko"],"publisher":{"@id":"https://www.crosstechedu.site/#organization"}},{"@type":"WebPage","@id":"https://www.crosstechedu.site/ja#webpage","url":"https://www.crosstechedu.site/ja","name":"Cross Tech Edu｜ベトナムのオフショア開発・EdTech企業","isPartOf":{"@id":"https://www.crosstechedu.site/#website"},"about":{"@id":"https://www.crosstechedu.site/#organization"},"inLanguage":"ja"},{"@type":"ItemList","name":"ソフトウェア開発サービス","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Service","name":"Web開発","description":"企業サイト、ポータル、権限管理のある社内システム。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}},{"@type":"ListItem","position":2,"item":{"@type":"Service","name":"モバイルアプリ","description":"iOSとAndroidを1つのコードで。両ストアへの公開も代行します。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}},{"@type":"ListItem","position":3,"item":{"@type":"Service","name":"バックエンド・API","description":"REST・GraphQLのサービスをAPI仕様書付きで納品。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}},{"@type":"ListItem","position":4,"item":{"@type":"Service","name":"AI・データ","description":"LLM機能、社内データの検索、データパイプラインとレポート。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}},{"@type":"ListItem","position":5,"item":{"@type":"Service","name":"EdTechプラットフォーム","description":"クイズエンジン、模擬試験、ライブクイズ、進捗管理、コンテンツツール。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}},{"@type":"ListItem","position":6,"item":{"@type":"Service","name":"UI/UXデザイン","description":"コードを書く前に、デザインシステムと操作できるプロトタイプを。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}},{"@type":"ListItem","position":7,"item":{"@type":"Service","name":"QA・テスト","description":"マージ前に必ず通過する手動・自動テスト。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}},{"@type":"ListItem","position":8,"item":{"@type":"Service","name":"DevOps・クラウド","description":"CI/CD、監視、インフラコストの見直し。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}},{"@type":"ListItem","position":9,"item":{"@type":"Service","name":"専属チーム・保守","description":"お客様の時間帯で働く月額エンジニア。本番障害には4時間以内に対応。","provider":{"@id":"https://www.crosstechedu.site/#organization"}}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Cross Tech Eduは何をしている会社ですか？","acceptedAnswer":{"@type":"Answer","text":"ベトナム・ハノイのソフトウェア会社です。企業や学校向けにWebアプリ、モバイルアプリ、バックエンド、AIツールを開発し、学習アプリGPLXなどの自社アプリも運営しています。"}},{"@type":"Question","name":"ベトナムでエンジニアを雇う費用は？","acceptedAnswer":{"@type":"Answer","text":"フルタイムの専属エンジニアは、ジュニアが月額300米ドル、ミドルが600米ドル、シニアが1,200米ドルからです。3名以上でPMとQAが含まれます。"}},{"@type":"Question","name":"教育・eラーニングのソフトウェアも開発できますか？","acceptedAnswer":{"@type":"Answer","text":"はい。クイズや模擬試験のエンジン、ライブクイズ、進捗管理、コンテンツツールを開発しています。例として、学科600問と時間制限付き試験を備えた自社アプリGPLXや、UDIKA向けのライブクイズ「Ai là Trạng Nguyên?」があります。"}},{"@type":"Question","name":"動く製品はいつ見られますか？","acceptedAnswer":{"@type":"Answer","text":"最初の2週間スプリントの終わりにステージング環境で動くビルドをお渡しし、その後もスプリントごとに更新します。"}},{"@type":"Question","name":"契約は解約できますか？","acceptedAnswer":{"@type":"Answer","text":"はい。最低契約期間はありません。15日前にご連絡いただければ、それまでの成果物をすべてお渡しします。"}},{"@type":"Question","name":"どの時間帯で対応できますか？","acceptedAnswer":{"@type":"Answer","text":"ハノイのチームは、日本（JST）、韓国（KST）、欧州（CET）のお客様と重なる時間帯で稼働しています。"}}]}]}
+    </script>
+    <script id="theme-script">
+          (function() {
+            // Function to get cookie by name
+            function getCookie(name) {
+              let match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+              return match ? match[2] : null;
+            }
+            
+            // Function to set cookie
+            function setCookie(name, value, days) {
+              let expires = "";
+              if (days) {
+                let date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+              }
+              document.cookie = name + "=" + value + expires + "; path=/";
+            }
+            
+            // Load the saved theme from cookies or use system preference
+            let userTheme = getCookie('active-theme');
+        
+            if (userTheme) {
+              document.documentElement.className = userTheme; // Apply stored theme
+            } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+              document.documentElement.className = 'dark'; // Use system dark mode
+            } else {
+              document.documentElement.className = 'light'; // Default to light mode
+            }
+        
+            // Function to toggle theme and save to cookies
+            window.toggleTheme = function() {
+              let currentTheme = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+              document.documentElement.className = currentTheme;
+              setCookie('active-theme', currentTheme, 365); // Save for 1 year
+            };
+          })();
+          
+    </script>
+    <!--/-->
+    <script src="main.client.dart.js" defer></script>
+    <style>
+      html, body {
+        padding: 0;
+        margin: 0;
+      }
+      html {
+        background-color: var(--backgroundWhite);
+      }
+      :root {
+        --primaryColor: #191A23;
+        --white: #FFFFFF;
+        --greenPrimary: #64B6F7;
+        --backgroundWhite: #F3F3F3;
+        --background292A32: #292A32;
+        --textBlack: #222;
+        --hoverOverlayColor: #0001;
+        --hoverOverlayMenuButton: #0001;
+        --listLogoBackground: transparent;
+        --backgroundFaded: #FFF9;
+        --backgroundTheme: white;
+        --contentPadding: 4rem;
+        --sectionPadding: 16rem;
+        --gradientBackground: linear-gradient(to top right, #ffffff 0%, #f8f9ff 30%, #e6ebff 70%, #93c5fd 100%);
+        --sectionAltBackground: linear-gradient(135deg, #f9fafb, #f0fdff, #eff6ff);
+        --footerAltBackground: #eff6ff;
+        --cardBackground: rgba(255, 255, 255, 0.8);
+        --cardBorder: rgba(255, 255, 255, 0.2);
+        --cardDescriptionColor: #6b7280;
+        --cultureSubtitleColor: #4b5563;
+        --quoteTextColor: #1f2937;
+      }
+      :root.dark {
+        --primaryColor: #191A23;
+        --white: #222;
+        --greenPrimary: #64B6F7;
+        --backgroundWhite: #000000;
+        --background292A32: #292A32;
+        --textBlack: #F5F5F5;
+        --hoverOverlayColor: #FFF1;
+        --hoverOverlayMenuButton: lightGrey;
+        --listLogoBackground: #FFFFFF;
+        --backgroundFaded: #0d111799;
+        --backgroundTheme: black;
+        --gradientBackground: linear-gradient(to top right, #000000 0%, #1a1a2e 30%, #16213e 70%, #0f3460 100%);
+        --sectionAltBackground: linear-gradient(135deg, #1f2937, #111827, #0f172a);
+        --footerAltBackground: #0f172a;
+        --cardBackground: transparent;
+        --cardBorder: #64B6F7;
+        --cardDescriptionColor: #ffffff;
+        --cultureSubtitleColor: #ffffff;
+        --quoteTextColor: #ffffff;
+      }
+      @media all and (max-width: 40rem) {
+        :root {
+          --contentPadding: 2rem;
+          --sectionPadding: 8rem;
+        }
+      }
+      @media all and (max-width: 25rem) {
+        :root {
+          --contentPadding: 1rem;
+          --sectionPadding: 4rem;
+        }
+      }
+      .main {
+        display: flex;
+        max-width: 100%;
+        flex-direction: column;
+        background-color: var(--backgroundTheme);
+      }
+      .main section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        flex-grow: 1;
+      }
+      .main h1, h4, p {
+        color: var(--textBlack);
+      }
+      .loading-container {
+        display: flex;
+        width: 100vw;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--backgroundTheme);
+      }
+      .loading-spinner {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      .theme-toggle {
+        display: flex;
+        padding: 0.7rem;
+        border: unset;
+        border-radius: 8px;
+        outline: unset;
+        align-items: center;
+        color: var(--textBlack);
+        background-color: transparent;
+      }
+      .theme-toggle:hover {
+        background-color: var(--hoverOverlayColor);
+      }
+      h2 {
+        color: #1a73e8;
+        font-size: 2rem;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="x-page">
+        <!--@site_header data={"lang":"ja","path":"/"}-->
+        <header class="x-header">
+          <a class="x-skip" href="#main">本文へスキップ</a>
+          <div class="x-bar">
+            <a class="x-brand" aria-label="Cross Tech Edu ホーム" href="/ja"><img alt width="40" height="40" src="/images/x_cross_240.webp"/><span>Cross Tech Edu</span></a>
+            <nav id="site-nav" class="x-nav" aria-label="Main">
+              <a href="/ja/about">会社概要</a>
+              <a href="/ja#services">サービス</a>
+              <a href="/ja#work">実績</a>
+              <a href="/ja#learn">自社製品</a>
+              <a href="https://www.crosstechedu.com/en/blog/">ブログ</a>
+            </nav>
+            <div class="x-tools">
+              <div class="x-langs" role="group" aria-label="言語">
+                <a hreflang="en" lang="en" title="English" href="/">EN</a>
+                <a hreflang="vi" lang="vi" title="Tiếng Việt" href="/vi">VI</a>
+                <a hreflang="ja" lang="ja" aria-current="true" title="日本語" href="/ja">JA</a>
+                <a hreflang="ko" lang="ko" title="한국어" href="/ko">KO</a>
+              </div>
+              <button class="theme-toggle" style="visibility: hidden" aria-label="Theme Toggle"><img alt width="24" height="24" src="/images/sun.svg"/></button>
+              <a class="x-btn x-btn-primary x-cta" href="/ja#contact">見積もり依頼</a>
+              <button class="x-menu-btn" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+              </button>
+            </div>
+          </div>
+        </header>
+        <!--/@site_header-->
+        <main id="main">
+          <section class="x-hero" aria-labelledby="hero-title">
+            <div class="x-wrap">
+              <div class="x-hero-grid">
+                <div class="x-hero-copy">
+                  <p class="x-kicker">ベトナム・ハノイのソフトウェア開発会社／EdTechスタジオ</p>
+                  <h1 id="hero-title">テクノロジーと教育が交わる場所。</h1>
+                  <p class="x-lead">
+                    Cross Tech Eduは、企業や学校向けにWebアプリ、モバイルアプリ、AIツールを開発し、使い方まで伝えます。ベトナムのチームが2週間スプリントで開発を進め、社員や学習者が使いこなせるガイドも用意します。
+                  </p>
+                  <div class="x-ctas">
+                    <a class="x-btn x-btn-primary" href="#contact">プロジェクトを相談する</a>
+                    <a class="x-btn x-btn-ghost" href="#work">実績を見る</a>
+                  </div>
+                </div>
+                <div class="x-mark" aria-hidden="true">
+                  <svg viewBox="0 0 400 400" role="presentation" focusable="false">
+                    <g fill="none" stroke-linecap="round">
+                      <circle cx="200" cy="200" r="168" stroke="currentColor" stroke-opacity=".12" stroke-width="1.5" stroke-dasharray="4 8"/>
+                      <path class="x-stroke-edu x-draw x-late" pathLength="1" d="M318 82 L82 318" stroke-width="64"/>
+                      <path class="x-stroke-tech x-draw" pathLength="1" d="M82 82 L318 318" stroke-width="64"/>
+                    </g>
+                    <g class="x-pop" stroke-width="3">
+                      <circle class="x-node" cx="82" cy="82" r="13"/>
+                      <circle class="x-node" cx="318" cy="318" r="13"/>
+                      <circle class="x-node" cx="318" cy="82" r="13"/>
+                      <circle class="x-node" cx="82" cy="318" r="13"/>
+                    </g>
+                  </svg>
+                  
+                  <div class="x-tag x-tag-tech"><strong>テクノロジー</strong><span>Web・モバイル・バックエンド・クラウド・AI</span></div>
+                  <div class="x-tag x-tag-edu"><strong>教育</strong><span>学習アプリとAIガイド</span></div>
+                </div>
+              </div>
+              <div class="x-facts">
+                <div class="x-fact"><strong>2週間</strong><span>最初の動くビルドまで</span></div>
+                <div class="x-fact"><strong>12か月</strong><span>納品後のコード保証</span></div>
+                <div class="x-fact"><strong>600問</strong><span>学習アプリGPLXの学科問題</span></div>
+                <div class="x-fact"><strong>15日</strong><span>前までの通知で解約可、縛りなし</span></div>
+              </div>
+            </div>
+          </section>
+          <div class="x-clients">
+            <div class="x-wrap x-clients-row">
+              <p>一緒に開発しているチーム</p>
+              <ul class="x-logos">
+                <li>
+                  <a rel="noopener" aria-label="Twendee Soft" href="https://twendeesoft.com/" target="_blank"><img alt="Twendee Soft logo" width="220" height="57" loading="lazy" src="/images/clients/twendee.svg"/></a>
+                </li>
+                <li>
+                  <a rel="noopener" aria-label="JVB Corp" href="https://jvb-corp.com/vi/" target="_blank"><img alt="JVB Corp logo" width="127" height="37" loading="lazy" src="/images/clients/jvb.svg"/></a>
+                </li>
+                <li>
+                  <a rel="noopener" aria-label="ITED" href="https://ited.edu.vn/" target="_blank"><img alt="ITED logo" width="64" height="64" loading="lazy" src="/images/clients/ited.webp"/></a>
+                </li>
+                <li>
+                  <a rel="noopener" aria-label="VFast Soft" href="https://vfastsoft.com/" target="_blank"><img alt="VFast Soft logo" width="152" height="64" loading="lazy" src="/images/clients/vfast.webp"/></a>
+                </li>
+                <li>
+                  <a rel="noopener" aria-label="Bfast VN" href="https://itviec.com/companies/bfast-system" target="_blank"><img alt="Bfast VN logo" width="200" height="42" loading="lazy" src="/images/clients/bfast.webp"/></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <section class="x-sec" aria-labelledby="cross-title">
+            <div class="x-wrap">
+              <div class="x-head">
+                <h2 id="cross-title">2つの専門性を、1つのチームで</h2>
+                <p>多くのソフトウェアは、使い方が定着せずリリース後に失敗します。私たちは製品と、その使い方を学ぶ仕組みを一緒に設計します。</p>
+              </div>
+              <div class="x-split">
+                <div class="x-half x-half-tech">
+                  <h3>開発すること</h3>
+                  <ul>
+                    <li>業務Webアプリ、ダッシュボード、企業サイト</li>
+                    <li>Flutterの1つのコードでiOS・Androidアプリ</li>
+                    <li>API、クラウド基盤、CI/CD</li>
+                    <li>社内文書を使うAIチャットボットとRAG</li>
+                  </ul>
+                </div>
+                <div class="x-half x-half-edu">
+                  <h3>伝えること</h3>
+                  <ul>
+                    <li>ベトナム運転免許の学科対策アプリGPLXなどの学習アプリ</li>
+                    <li>中小企業オーナー向けのわかりやすいAIガイド</li>
+                    <li>わかりやすい納品資料：ソースコード、API仕様、アクセス権</li>
+                    <li>ITEDやUDIKAなど教育分野の顧客・パートナー</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="services" class="x-sec" aria-labelledby="services-title">
+            <div class="x-wrap">
+              <div class="x-head">
+                <h2 id="services-title">ソフトウェア開発サービス</h2>
+                <p>エンジニア1名からチーム単位まで。分野ごとにレビュー担当がいるため、コードを書いた本人だけがチェックすることはありません。</p>
+              </div>
+              <ul class="x-services">
+                <li class="x-service"><h3>Web開発</h3><p>企業サイト、ポータル、権限管理のある社内システム。</p><span class="x-stack">Next.js · React · Laravel</span></li>
+                <li class="x-service">
+                  <h3>モバイルアプリ</h3><p>iOSとAndroidを1つのコードで。両ストアへの公開も代行します。</p><span class="x-stack">Flutter · React Native</span>
+                </li>
+                <li class="x-service">
+                  <h3>バックエンド・API</h3><p>REST・GraphQLのサービスをAPI仕様書付きで納品。</p><span class="x-stack">Node · Go · .NET · PostgreSQL</span>
+                </li>
+                <li class="x-service"><h3>AI・データ</h3><p>LLM機能、社内データの検索、データパイプラインとレポート。</p><span class="x-stack">LLM · RAG · Python</span></li>
+                <li class="x-service">
+                  <h3>EdTechプラットフォーム</h3><p>クイズエンジン、模擬試験、ライブクイズ、進捗管理、コンテンツツール。</p><span class="x-stack">Flutter · Firebase · Web</span>
+                </li>
+                <li class="x-service"><h3>UI/UXデザイン</h3><p>コードを書く前に、デザインシステムと操作できるプロトタイプを。</p><span class="x-stack">Figma</span></li>
+                <li class="x-service"><h3>QA・テスト</h3><p>マージ前に必ず通過する手動・自動テスト。</p><span class="x-stack">Automated · Manual</span></li>
+                <li class="x-service">
+                  <h3>DevOps・クラウド</h3><p>CI/CD、監視、インフラコストの見直し。</p><span class="x-stack">AWS · GCP · Docker · Kubernetes</span>
+                </li>
+                <li class="x-service">
+                  <h3>専属チーム・保守</h3><p>お客様の時間帯で働く月額エンジニア。本番障害には4時間以内に対応。</p><span class="x-stack">JST · KST · CET</span>
+                </li>
+              </ul>
+            </div>
+          </section>
+          <section id="work" class="x-sec" aria-labelledby="work-title">
+            <div class="x-wrap">
+              <div class="x-head">
+                <h2 id="work-title">開発に携わったプロダクト</h2>
+                <p>ベトナム、日本、アジア各地で日々使われているアプリを、お客様のチームと一緒に開発しました。各カードからストアまたはWebで開けます。</p>
+              </div>
+              <ul class="x-work">
+                <li>
+                  <a class="x-work-card" rel="noopener" aria-label="開く： VinWonders （新しいタブで開きます）" href="https://play.google.com/store/apps/details?id=com.vinwonders.app" target="_blank"><img alt="VinWonders の画面" width="960" height="480" loading="lazy" src="/images/work/vinwonders-cover.webp"/><div class="x-work-body"><div class="x-work-meta"><b>Vingroup</b><span>ベトナム・旅行</span></div><h3>VinWonders</h3><p>ベトナム最大級のテーマパークのチケット、旅程、デジタルマップ、ショー時間。</p></div></a>
+                </li>
+                <li>
+                  <a class="x-work-card" rel="noopener" aria-label="開く： GMO Rental DX for owners （新しいタブで開きます）" href="https://play.google.com/store/apps/details?id=com.chintaidx.kanri.owner" target="_blank"><img alt="GMO Rental DX for owners の画面" width="960" height="480" loading="lazy" src="/images/work/gmo-owner-cover.webp"/><div class="x-work-body"><div class="x-work-meta"><b>GMO ReTech</b><span>日本・不動産</span></div><h3>GMO Rental DX for owners</h3><p>賃貸オーナーが管理会社とチャットし、月次収支を確認し、修繕を承認できるアプリ。</p></div></a>
+                </li>
+                <li>
+                  <a class="x-work-card" rel="noopener" aria-label="開く： GMO Rental DX for residents （新しいタブで開きます）" href="https://play.google.com/store/apps/details?id=com.chintaidx.kanri.resident" target="_blank"><img alt="GMO Rental DX for residents の画面" width="960" height="480" loading="lazy" src="/images/work/gmo-resident-cover.webp"/><div class="x-work-body"><div class="x-work-meta"><b>GMO ReTech</b><span>日本・不動産</span></div><h3>GMO Rental DX for residents</h3><p>入居者が管理会社に連絡し、お知らせを受け取り、修繕を依頼できるアプリ。</p></div></a>
+                </li>
+                <li>
+                  <a class="x-work-card" rel="noopener" aria-label="開く： EZ Rx （新しいタブで開きます）" href="https://play.google.com/store/apps/details?id=com.zuelligpharma.ezrxplus" target="_blank"><img alt="EZ Rx の画面" width="960" height="480" loading="lazy" src="/images/work/ezrx-cover.webp"/><div class="x-work-body"><div class="x-work-meta"><b>Zuellig Pharma</b><span>アジア・ヘルスケア</span></div><h3>EZ Rx</h3><p>医薬品の検索、注文、返品、支払いができるB2Bヘルスケアコマース。</p></div></a>
+                </li>
+                <li>
+                  <a class="x-work-card" rel="noopener" aria-label="開く： Prudential customer portal （新しいタブで開きます）" href="https://prukhachhang.prudential.com.vn/app/onboarding/welcome" target="_blank"><img alt="Prudential customer portal の画面" width="960" height="480" loading="lazy" src="/images/work/prudential-cover.webp"/><div class="x-work-body"><div class="x-work-meta"><b>Prudential Vietnam</b><span>ベトナム・保険</span></div><h3>Prudential customer portal</h3><p>お客様が保険契約を管理し、オンラインでアカウントを作成できるWebアプリ。</p></div></a>
+                </li>
+                <li>
+                  <a class="x-work-card" rel="noopener" aria-label="開く： Ai là Trạng Nguyên? （新しいタブで開きます）" href="https://trangnguyen.udika.com.vn/" target="_blank"><img alt="Ai là Trạng Nguyên? の画面" width="960" height="480" loading="lazy" src="/images/work/udika-trangnguyen.webp"/><div class="x-work-body"><div class="x-work-meta"><b>UDIKA</b><span>ベトナム・イベント／学習</span></div><h3>Ai là Trạng Nguyên?</h3><p>ベトナムの科挙をテーマにしたライブクイズ。問題はLEDスクリーンに表示され、参加者は6桁のPINでスマホから回答し、毎問ごとに順位を発表。アプリ不要。</p></div></a>
+                </li>
+                <li>
+                  <a class="x-work-card" rel="noopener" aria-label="開く： UDIKA Event Studio （新しいタブで開きます）" href="https://studio.udika.com.vn/" target="_blank"><img alt="UDIKA Event Studio の画面" width="960" height="480" loading="lazy" src="/images/work/udika-studio.webp"/><div class="x-work-body"><div class="x-work-meta"><b>UDIKA</b><span>ベトナム・イベント</span></div><h3>UDIKA Event Studio</h3><p>イベントやチームビルディングの会場をブラウザ上で3D設計。450点以上の小道具、ステージ、テントを配置し、3Dと2D平面図を切り替えて画像を書き出せます。</p></div></a>
+                </li>
+              </ul>
+            </div>
+          </section>
+          <section id="learn" class="x-sec x-learn" aria-labelledby="learn-title">
+            <div class="x-wrap">
+              <div class="x-head">
+                <h2 id="learn-title">自社で開発・運営しているプロダクト</h2>
+                <p>社名の「Edu」は飾りではありません。学習ツールから日常で使える小さなWebアプリまで、自社で設計・開発・運営し、実際のユーザーから学んでいます。</p>
+              </div>
+              <ul class="x-products">
+                <li>
+                  <a class="x-product" href="https://www.crosstechedu.com/projects/gplx/"><img alt="GPLX: ベトナム運転免許の学科試験対策" width="1200" height="630" loading="lazy" src="/images/products/gplx.webp"/><div class="x-product-top"><h3>GPLX</h3><span class="x-status">App Storeで配信中</span></div><p class="x-tagline">ベトナム運転免許の学科試験対策</p><p>15種類の免許区分に対応した600問、時間制限付き模擬試験、道路標識、暗記のコツ。無料・広告なし。</p></a>
+                </li>
+                <li>
+                  <a class="x-product" href="https://www.crosstechedu.com/projects/fam-hub/"><img alt="FamHub: 子どもの無事な到着がわかる" width="1200" height="630" loading="lazy" src="/images/products/famhub.webp"/><div class="x-product-top"><h3>FamHub</h3><span class="x-status">App Storeで配信中</span></div><p class="x-tagline">子どもの無事な到着がわかる</p><p>子どもが学校に着いた・家を出たときに通知。共有時はリアルタイムの位置情報、家族で使うToDoも。</p></a>
+                </li>
+                <li>
+                  <a class="x-product" href="https://random-an.crosstechedu.com/"><img alt="Random Ăn: 何を食べるか迷ったらルーレットで" width="1200" height="630" loading="lazy" src="/images/products/random-an.webp"/><div class="x-product-top"><h3>Random Ăn</h3><span class="x-status">Webで公開中</span></div><p class="x-tagline">何を食べるか迷ったらルーレットで</p><p>半径1〜5kmの飲食店を探し、評価・最近のレビュー・営業時間で絞り込み、ルーレットで1軒を選びます。</p></a>
+                </li>
+                <li>
+                  <a class="x-product" href="https://punch-calm.crosstechedu.com/"><img alt="Punch Calm: 1分間パンチでストレス発散" width="1200" height="630" loading="lazy" src="/images/products/punch-calm.webp"/><div class="x-product-top"><h3>Punch Calm</h3><span class="x-status">Webで公開中</span></div><p class="x-tagline">1分間パンチでストレス発散</p><p>箱から飛び出す相手を、カメラ越しの本物の手かマウスでパンチするブラウザゲーム。カメラ映像は端末内だけで処理されます。</p></a>
+                </li>
+                <li>
+                  <a class="x-product" href="https://www.crosstechedu.com/projects/face-find/"><img alt="FaceFind: セルフィーでイベント写真を検索" width="1200" height="630" loading="lazy" src="/images/products/facefind.webp"/><div class="x-product-top"><h3>FaceFind</h3><span class="x-status">試験運用中</span></div><p class="x-tagline">セルフィーでイベント写真を検索</p><p>主催者がQRコードを共有。参加者はセルフィーを撮るだけで、自分が写った写真だけをダウンロードできます。インストール不要。</p></a>
+                </li>
+                <li>
+                  <a class="x-product" href="https://www.crosstechedu.com/projects/plant-trees/"><img alt="Plant Trees: バーチャルの木を育てる" width="1200" height="630" loading="lazy" src="/images/products/plant-trees.webp"/><div class="x-product-top"><h3>Plant Trees</h3><span class="x-status">近日公開</span></div><p class="x-tagline">バーチャルの木を育てる</p><p>水や肥料をあげて、6つの段階で育つ様子を見守ります。自然の音とともに。</p></a>
+                </li>
+              </ul>
+            </div>
+          </section>
+          <section id="guides" class="x-sec" aria-labelledby="guides-title">
+            <div class="x-wrap">
+              <div class="x-head">
+                <h2 id="guides-title">中小企業向けの無料AIガイド</h2>
+                <p>技術的な知識がない経営者向けに、私たちのチームが書いたステップごとのガイドです。Cross Tech Eduのブログで公開しています（英語・ベトナム語）。</p>
+              </div>
+              <ul class="x-guides">
+                <li>
+                  <a class="x-guide" href="https://www.crosstechedu.com/en/blog/guide-to-using-google-gemini-for-smes/"><img alt width="1200" height="675" loading="lazy" src="https://www.crosstechedu.com/static/img/articles/gemini.jpeg"/><h3>Google Gemini guide for small business owners</h3></a>
+                </li>
+                <li>
+                  <a class="x-guide" href="https://www.crosstechedu.com/en/blog/notebooklm-guide-for-small-business/"><img alt width="1200" height="675" loading="lazy" src="https://www.crosstechedu.com/static/img/articles/gemini-notebook.jpg"/><h3>NotebookLM guide for small business owners</h3></a>
+                </li>
+                <li>
+                  <a class="x-guide" href="https://www.crosstechedu.com/en/blog/canva-guide-for-small-business-owners/"><img alt width="1200" height="675" loading="lazy" src="https://www.crosstechedu.com/static/img/articles/canva.jpg"/><h3>Canva guide for small business owners</h3></a>
+                </li>
+              </ul>
+              <a class="x-btn x-btn-ghost" href="https://www.crosstechedu.com/en/blog/">すべてのガイドを読む</a>
+            </div>
+          </section>
+          <section id="process" class="x-sec" aria-labelledby="process-title">
+            <div class="x-wrap">
+              <div class="x-head"><h2 id="process-title">最初のご連絡からリリースまで</h2></div>
+              <ol class="x-steps">
+                <li class="x-step"><h3>ヒアリング・見積もり</h3><p>要件をお送りください。範囲を確定するために必要なことだけ質問します。</p><span class="x-dur">48時間</span></li>
+                <li class="x-step"><h3>範囲確定・契約</h3><p>機能、マイルストーン、支払い条件を着手前に書面で合意します。</p><span class="x-dur">3日</span></li>
+                <li class="x-step"><h3>2週間スプリント</h3><p>各スプリントの終わりに、ステージング環境で動くビルドをお渡しします。</p><span class="x-dur">2週間ごと</span></li>
+                <li class="x-step"><h3>QA・納品</h3><p>回帰テストの後、ソースコード、API仕様書、インフラのアクセス権をお渡しします。</p><span class="x-dur">1週間</span></li>
+                <li class="x-step"><h3>保証</h3><p>12か月間のバグ修正は無料。24時間365日の運用は別プランです。</p><span class="x-dur">12か月</span></li>
+              </ol>
+            </div>
+          </section>
+          <section id="pricing" class="x-sec" aria-labelledby="pricing-title">
+            <div class="x-wrap">
+              <div class="x-price">
+                <div>
+                  <h2 id="pricing-title">料金は公開、隠れたプランなし</h2>
+                  <p>専属エンジニアは月額300米ドルから。3名以上でPMとQAが無料で付きます。企業サイトの固定価格は39米ドルから。詳細な見積もりは48時間以内にお届けします。</p>
+                </div>
+                <div class="x-price-side">
+                  <div class="x-amount">$300<small>エンジニア1名あたりの月額（最低価格）</small></div>
+                  <a class="x-btn x-btn-primary" href="https://www.crosstechedu.com/en/pricing-sme/">料金表を見る（英語）</a>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="faq" class="x-sec" aria-labelledby="faq-title">
+            <div class="x-wrap x-faq-grid">
+              <div class="x-head"><h2 id="faq-title">よくあるご質問</h2></div>
+              <div class="x-faq">
+                <details>
+                  <summary>Cross Tech Eduは何をしている会社ですか？</summary>
+                  <p>ベトナム・ハノイのソフトウェア会社です。企業や学校向けにWebアプリ、モバイルアプリ、バックエンド、AIツールを開発し、学習アプリGPLXなどの自社アプリも運営しています。</p>
+                </details>
+                <details>
+                  <summary>ベトナムでエンジニアを雇う費用は？</summary>
+                  <p>フルタイムの専属エンジニアは、ジュニアが月額300米ドル、ミドルが600米ドル、シニアが1,200米ドルからです。3名以上でPMとQAが含まれます。</p>
+                </details>
+                <details>
+                  <summary>教育・eラーニングのソフトウェアも開発できますか？</summary>
+                  <p>
+                    はい。クイズや模擬試験のエンジン、ライブクイズ、進捗管理、コンテンツツールを開発しています。例として、学科600問と時間制限付き試験を備えた自社アプリGPLXや、UDIKA向けのライブクイズ「Ai là Trạng Nguyên?」があります。
+                  </p>
+                </details>
+                <details><summary>動く製品はいつ見られますか？</summary><p>最初の2週間スプリントの終わりにステージング環境で動くビルドをお渡しし、その後もスプリントごとに更新します。</p></details>
+                <details><summary>契約は解約できますか？</summary><p>はい。最低契約期間はありません。15日前にご連絡いただければ、それまでの成果物をすべてお渡しします。</p></details>
+                <details><summary>どの時間帯で対応できますか？</summary><p>ハノイのチームは、日本（JST）、韓国（KST）、欧州（CET）のお客様と重なる時間帯で稼働しています。</p></details>
+              </div>
+            </div>
+          </section>
+          <section id="contact" class="x-sec x-contact" aria-labelledby="contact-title">
+            <div class="x-wrap x-contact-grid">
+              <div>
+                <h2 id="contact-title">作りたいものを教えてください。</h2>
+                <p>簡単な概要、希望スケジュール、おおよその予算をお送りください。48時間以内に、営業メールではなく具体的な範囲と価格をお返しします。英語・日本語でどうぞ。</p>
+                <p class="x-hours">ハノイオフィス｜JST・KST・CETと重なる時間帯で対応</p>
+              </div>
+              <ul class="x-channels">
+                <li>
+                  <a class="x-channel" href="mailto:contact@crosstechedu.com"><div><span>メールで問い合わせ</span><strong>contact@crosstechedu.com</strong></div></a>
+                </li>
+                <li>
+                  <a class="x-channel" href="tel:+84338305895"><div><span>電話</span><strong>+84 338 305 895</strong></div></a>
+                </li>
+                <li>
+                  <a class="x-channel" rel="noopener" href="https://zalo.me/3402955950888745400" target="_blank"><div><span>Zalo</span><strong>Zaloでチャット</strong></div><img alt="Cross Tech EduのZalo QRコード" width="72" height="72" loading="lazy" src="/images/zalo-qr.png"/></a>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </main>
+        <footer class="x-footer">
+          <div class="x-foot">
+            <div class="x-foot-brand">
+              <img alt="Cross Tech Edu logo" width="48" height="48" src="/images/x_cross_240.webp"/>
+              <p>ハノイで作る、ソフトウェアと学習プロダクト。</p>
+              <address>ベトナム ハノイ市タイホー区フートゥオン坊 シプトラ都市区 K7-24</address>
+            </div>
+            <nav aria-label="会社">
+              <h2>会社</h2>
+              <ul>
+                <li><a href="/ja/about">会社概要</a></li>
+                <li><a href="/ja#services">サービス</a></li>
+                <li><a href="/ja#work">実績</a></li>
+                <li><a href="/ja/privacy">プライバシー</a></li>
+                <li><a href="/gplx/policy">GPLXプライバシーポリシー</a></li>
+              </ul>
+            </nav>
+            <nav aria-label="もっと見る">
+              <h2>もっと見る</h2>
+              <ul>
+                <li><a href="https://www.crosstechedu.com/en/blog/">ブログ</a></li>
+                <li><a href="https://www.crosstechedu.com/en/pricing-sme/">料金</a></li>
+                <li><a href="https://www.crosstechedu.com/en/projects/">自社製品</a></li>
+                <li><a href="https://www.crosstechedu.com/">crosstechedu.com</a></li>
+              </ul>
+            </nav>
+            <div>
+              <h2>お問い合わせ</h2>
+              <ul>
+                <li><a href="mailto:contact@crosstechedu.com">contact@crosstechedu.com</a></li>
+                <li><a href="tel:+84338305895">+84 338 305 895</a></li>
+                <li><a rel="noopener" href="https://www.facebook.com/profile.php?id=61578180279419">Facebook</a></li>
+                <li><a rel="noopener" href="https://www.linkedin.com/company/cross-tech-edu/">LinkedIn</a></li>
+                <li><a rel="noopener" href="https://x.com/CrossTechEdu">X</a></li>
+                <li><a rel="noopener" href="https://zalo.me/3402955950888745400">Zalo</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="x-legal">
+            <span>© 2026 CROSS TECH &amp; EDU CO., LTD. All rights reserved.</span>
+            <span>ベトナム・ハノイ｜JST・KST・CETの時間帯に対応</span>
+          </div>
+        </footer>
+        <!--@site_cookie_banner data={"lang":"ja"}-->
+        <!--/@site_cookie_banner-->
+      </div>
+    </div>
+  </body>
+</html>

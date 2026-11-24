@@ -3,6 +3,8 @@ import 'package:cross_website/components/common/size_box_component.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 
+/// A client island: the page has its own Vietnamese/English toggle.
+@client
 class GPLXPolicy extends StatefulComponent {
   const GPLXPolicy({super.key});
   @css

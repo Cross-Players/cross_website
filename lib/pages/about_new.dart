@@ -20,7 +20,7 @@ class AboutNew extends StatelessComponent {
     String t(L text) => tx(text, lang);
 
     return div(classes: 'x-page', [
-      PageSeo(lang == 'vi' ? SeoPages.aboutVi : SeoPages.about),
+      PageSeo(seoPage('/about', lang), enPath: '/about'),
       SiteHeader(lang: lang, path: '/about'),
       main_(id: 'main', [
         section(classes: 'x-about-hero', attributes: {'aria-labelledby': 'about-title'}, [
@@ -33,7 +33,7 @@ class AboutNew extends StatelessComponent {
             figure(classes: 'x-about-photo', [
               img(
                 src: '/images/team-hanoi.webp',
-                alt: 'The Cross Tech Edu team in Hanoi',
+                alt: t(AboutText.photoAlt),
                 width: 1200,
                 height: 900,
               ),

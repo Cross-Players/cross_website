@@ -4,7 +4,9 @@
 
 - Dedicated developers from 300 USD per developer per month; PM and QA included from three developers.
 - Delivery in two-week sprints, 12-month code warranty, no minimum contract term (15 days' notice).
-- Clients and partners include Vingroup (VinWonders), GMO ReTech, Zuellig Pharma (EZ Rx), Prudential Vietnam, Twendee Soft, JVB Corp, ITED, VFast Soft and Bfast VN.
+- Clients and partners include Vingroup (VinWonders), GMO ReTech, Zuellig Pharma (EZ Rx), Prudential Vietnam, UDIKA, Twendee Soft, JVB Corp, ITED, VFast Soft and Bfast VN.
+- Work for UDIKA: "Ai là Trạng Nguyên?" live quiz show (https://trangnguyen.udika.com.vn/) and UDIKA Event Studio, a 3D event layout planner (https://studio.udika.com.vn/).
+- Own products: GPLX (driving theory app), FamHub, Random Ăn (https://random-an.crosstechedu.com/), Punch Calm (https://punch-calm.crosstechedu.com/), FaceFind, Plant Trees.
 - Contact: contact@crosstechedu.com, +84 338 305 895.
 
 ## Pages
@@ -12,7 +14,9 @@
 - [Home](https://www.crosstechedu.site/): services, client work, own learning products, process, FAQ
 - [About](https://www.crosstechedu.site/about): company story, vision, mission and team
 - [Privacy](https://www.crosstechedu.site/privacy): website cookies and data handling
-- Vietnamese versions: [Trang chủ](https://www.crosstechedu.site/vi), [Về chúng tôi](https://www.crosstechedu.site/vi/about), [Quyền riêng tư](https://www.crosstechedu.site/vi/privacy)
+- Vietnamese: [Trang chủ](https://www.crosstechedu.site/vi), [Về chúng tôi](https://www.crosstechedu.site/vi/about)
+- Japanese: [ホーム](https://www.crosstechedu.site/ja), [会社概要](https://www.crosstechedu.site/ja/about)
+- Korean: [홈](https://www.crosstechedu.site/ko), [회사 소개](https://www.crosstechedu.site/ko/about)
 
 ## Related
 

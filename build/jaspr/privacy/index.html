@@ -37,6 +37,8 @@
     <link id="canonical" href="https://www.crosstechedu.site/privacy" rel="canonical"/>
     <link id="alt-en" hreflang="en" href="https://www.crosstechedu.site/privacy" rel="alternate"/>
     <link id="alt-vi" hreflang="vi" href="https://www.crosstechedu.site/vi/privacy" rel="alternate"/>
+    <link id="alt-ja" hreflang="ja" href="https://www.crosstechedu.site/ja/privacy" rel="alternate"/>
+    <link id="alt-ko" hreflang="ko" href="https://www.crosstechedu.site/ko/privacy" rel="alternate"/>
     <link id="alt-default" hreflang="x-default" href="https://www.crosstechedu.site/privacy" rel="alternate"/>
     <meta id="og-type" property="og:type" content="website"/>
     <meta id="og-site-name" property="og:site_name" content="Cross Tech Edu"/>
@@ -48,7 +50,12 @@
     <meta id="og-image-height" property="og:image:height" content="630"/>
     <meta id="og-image-alt" property="og:image:alt" content="Website Privacy Notice | Cross Tech Edu"/>
     <meta id="og-locale" property="og:locale" content="en_US"/>
-    <meta id="og-locale-alt" property="og:locale:alternate" content="vi_VN"/>
+    <meta id="og-locale-vi" property="og:locale:alternate" content="vi_VN"/>
+    <meta id="og-locale-ja" property="og:locale:alternate" content="ja_JP"/>
+    <meta id="og-locale-ko" property="og:locale:alternate" content="ko_KR"/>
+    <script id="page-ld" type="application/ld+json">
+      {"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.crosstechedu.site/privacy#webpage","url":"https://www.crosstechedu.site/privacy","name":"Website Privacy Notice | Cross Tech Edu","publisher":{"@id":"https://www.crosstechedu.site/#organization"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.crosstechedu.site/"},{"@type":"ListItem","position":2,"name":"Website Privacy Notice","item":"https://www.crosstechedu.site/privacy"}]}]}
+    </script>
     <script id="theme-script">
           (function() {
             // Function to get cookie by name
@@ -185,235 +192,6 @@
         align-items: center;
         text-align: center;
       }
-      header {
-        display: flex;
-        z-index: 1;
-        max-width: 100%;
-        padding-top: 1rem;
-        padding-left: 2rem;
-        padding-right: 2rem;
-        justify-content: space-between;
-        align-items: center;
-      }
-      header > * {
-        display: flex;
-        align-items: center;
-      }
-      header .nav-menu a {
-        color: var(--textBlack);
-        font-family: 'Space Grotesk', 'Andale Mono';
-        font-size: 20px;
-        font-weight: 400;
-        text-decoration: none;
-      }
-      header .nav-item {
-        margin-left: 20px;
-        margin-right: 20px;
-        color: var(--textBlack);
-        font-family: 'Space Grotesk', 'Andale Mono';
-        font-size: 20px;
-        font-weight: 400;
-        text-decoration: none;
-      }
-      header .nav-menu {
-        justify-content: center;
-        align-items: center;
-      }
-      header .nav-menu div {
-        display: flex;
-        align-items: center;
-      }
-      .theme_toggle {
-        margin-left: 5px;
-      }
-      @media screen and (max-width: 1000px) {
-        header {
-          display: flex;
-          justify-content: space-between;
-        }
-        header > .nav-menu {
-          display: none;
-        }
-        header > nav {
-          display: none;
-        }
-        .theme_toggle {
-          margin-left: 0px;
-          margin-right: 0rem;
-        }
-      }
-      .language-header {
-        display: flex;
-        height: 45px;
-        padding-left: 10px;
-        padding-right: 10px;
-        border-radius: 14px;
-        align-items: center;
-      }
-      .language-header:hover {
-        background-color: var(--hoverOverlayColor);
-      }
-      .language-header select {
-        border: none;
-        cursor: pointer;
-        color: var(--textBlack);
-        text-align: center;
-        font-family: 'Space Grotesk', 'Andale Mono';
-        font-size: 18px;
-        font-weight: 400;
-        background-color: transparent;
-      }
-      .menu-toggle {
-        display: none;
-        padding: 0.7rem;
-        margin-right: 5%;
-        border: unset;
-        border-radius: 8px;
-        outline: unset;
-        align-items: center;
-        color: var(--textBlack);
-        font-size: 1.5rem;
-        background-color: var(--listLogoBackground);
-      }
-      .menu-toggle:hover {
-        background-color: var(--hoverOverlayMenuButton);
-      }
-      .menu-overlay {
-        display: flex;
-        position: fixed;
-        top: 0;
-        left: 0;
-        bottom: 0;
-        right: 0;
-        z-index: 100;
-        padding-top: 7rem;
-        flex-direction: column-reverse;
-        justify-content: center;
-        align-items: center;
-        row-gap: 4rem;
-        background-color: var(--backgroundFaded);
-        backdrop-filter: blur(5px);
-        -webkit-backdrop-filter: blur(5px);
-      }
-      .menu-overlay nav {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        row-gap: 2rem;
-        flex-grow: 0;
-      }
-      .menu-overlay nav a {
-        font-size: 2rem;
-      }
-      .menu-overlay .header-actions {
-        display: flex;
-        flex-direction: row;
-      }
-      @media screen and (max-width: 1000px) {
-        header .menu-toggle {
-          display: flex;
-          position: relative;
-          z-index: 101;
-        }
-      }
-      .footer_block {
-        display: flex;
-        padding: 50px 5%;
-        margin-left: 5%;
-        margin-right: 5%;
-        border-top-left-radius: 45px;
-        border-top-right-radius: 45px;
-        flex-direction: column;
-        justify-content: space-between;
-        background-color: var(--primaryColor);
-      }
-      .footer_header {
-        display: flex;
-        margin-bottom: 20px;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-      }
-      .footer_body {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: start;
-      }
-      .footer_content_us {
-        display: flex;
-        width: 30%;
-        height: 100%;
-        flex-direction: column;
-        justify-content: space-between;
-        color: white;
-        font-size: 18px;
-        font-weight: 400;
-      }
-      .footer_map {
-        display: flex;
-        width: 65%;
-        height: 230px;
-        padding: 0px;
-        border-radius: 14px;
-        overflow: hidden;
-        justify-content: center;
-        align-items: center;
-        background-color: var(--background292A32);
-      }
-      .footer_map .map {
-        width: 100%;
-        height: 100%;
-        border-radius: 14px;
-        overflow: hidden;
-      }
-      @media screen and (max-width: 1000px) {
-        .footer_block {
-          flex-direction: column;
-          justify-content: space-between;
-          background-color: var(--primaryColor);
-        }
-        .footer_header {
-          flex-direction: column;
-          gap: 20px;
-          text-align: center;
-        }
-        .footer_body {
-          width: 100%;
-          flex-direction: column;
-          justify-content: space-between;
-          align-items: center;
-        }
-        .footer_content_us {
-          width: 100%;
-          align-items: center;
-          text-align: center;
-        }
-        .footer_map {
-          width: 100%;
-          height: 200px;
-          padding: 0px;
-          margin-top: 20px;
-          margin-bottom: 20px;
-        }
-        .map {
-          width: 100%;
-          height: 100%;
-        }
-      }
-      @media screen and (max-width: 600px) {
-        .footer_map {
-          width: 100%;
-          height: 180px;
-          padding: 0px;
-          margin-top: 10px;
-          margin-bottom: 10px;
-        }
-        .map {
-          width: 100%;
-          height: 100%;
-        }
-      }
       .theme-toggle {
         display: flex;
         padding: 0.7rem;
@@ -426,37 +204,6 @@
       }
       .theme-toggle:hover {
         background-color: var(--hoverOverlayColor);
-      }
-      .career-table-header {
-        display: flex;
-        width: 100%;
-        padding: 16px;
-        margin-bottom: 2px;
-        background: var(--gradientBackground);
-      }
-      .career-table-item {
-        width: 33.33%;
-        text-align: center;
-      }
-      @media screen and (max-width: 600px) {
-        .career-table-item {
-          width: 50%;
-          text-align: center;
-        }
-        #deadline.career-table-item {
-          display: none;
-          visibility: hidden;
-        }
-      }
-      @media screen and (max-width: 400px) {
-        .career-table-item {
-          width: 100%;
-          text-align: center;
-        }
-        #salary.career-table-item {
-          display: none;
-          visibility: hidden;
-        }
       }
       h2 {
         color: #1a73e8;
@@ -477,13 +224,15 @@
               <a href="/about">About</a>
               <a href="/#services">Services</a>
               <a href="/#work">Work</a>
-              <a href="/#learn">Learn</a>
+              <a href="/#learn">Products</a>
               <a href="https://www.crosstechedu.com/en/blog/">Blog</a>
             </nav>
             <div class="x-tools">
               <div class="x-langs" role="group" aria-label="Language">
                 <a hreflang="en" lang="en" aria-current="true" title="English" href="/privacy">EN</a>
                 <a hreflang="vi" lang="vi" title="Tiếng Việt" href="/vi/privacy">VI</a>
+                <a hreflang="ja" lang="ja" title="日本語" href="/ja/privacy">JA</a>
+                <a hreflang="ko" lang="ko" title="한국어" href="/ko/privacy">KO</a>
               </div>
               <button class="theme-toggle" style="visibility: hidden" aria-label="Theme Toggle"><img alt width="24" height="24" src="/images/sun.svg"/></button>
               <a class="x-btn x-btn-primary x-cta" href="/#contact">Get a quote</a>
@@ -502,7 +251,7 @@
             <div class="x-wrap x-legal-body">
               <h2>What this website stores</h2>
               <p>
-                This site uses up to three cookies, only in your browser: cookie_consent remembers whether you accepted cookies, and active-theme remembers light or dark mode. On older pages such as the GPLX policy, lang remembers your language, and only if you accept. Each lasts one year. Elsewhere, the language is part of the address (/vi for Vietnamese).
+                This site uses two cookies, only in your browser: cookie_consent remembers whether you accepted cookies, and active-theme remembers light or dark mode. Each lasts one year. The language is part of the address (/vi, /ja, /ko), so it needs no cookie.
               </p>
               <h2>What we do not do</h2>
               <p>

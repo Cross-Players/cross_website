@@ -1,5 +1,21 @@
-#How to run code
-1. Download the cross-website-83900-firebase-adminsdk-fbsvc-36a102538e.json file in Firbase Console
-2. Put this file in lib/.env/
-3. dart run build_runner build
-4. jaspr serve
+# Cross Tech Edu website (www.crosstechedu.site)
+
+Static site built with [Jaspr](https://jaspr.site) (static mode), deployed on
+Vercel from the committed `build/jaspr` folder.
+
+## Content and languages
+
+- All page copy lives in `lib/content/site_content.dart`, in English,
+  Vietnamese, Japanese and Korean. Each string is an `L` record with one field
+  per language, so a missing translation fails the build.
+- Titles and descriptions for search engines are in `lib/components/seo.dart`.
+- Each language has its own URLs: `/`, `/about`, `/privacy` in English and the
+  same under `/vi`, `/ja` and `/ko`, linked with `hreflang`.
+- Styles: `web/styles/site.css` (`.x-*` classes).
+
+## Build and deploy
+
+1. Put the Firebase admin key in `lib/.env/` (careers listings are read at
+   build time; without it the careers page shows "no open positions").
+2. `jaspr build --sitemap-domain=https://www.crosstechedu.site --sitemap-exclude='^/(adminQuyenAnh|careers)'`
+3. Commit `lib`, `web` and `build/jaspr`, then push to `main`.

@@ -17,37 +17,102 @@ typedef SeoPage = ({
   bool noIndex,
 });
 
-/// Title and description of every route, in one place. The router reads the
-/// titles (`Route.title`), and each page renders [PageSeo] with its entry.
+/// Pages that exist in every site language, keyed by English path.
+const translatedPaths = ['/', '/about', '/privacy'];
+
+typedef _Meta = ({String title, String description});
+
+const _meta = <String, Map<String, _Meta>>{
+  '/': {
+    'en': (
+      title: 'Cross Tech Edu | Software Development & EdTech Company in Vietnam',
+      description: 'Hanoi software company building web apps, mobile apps, AI '
+          'tools and learning platforms for businesses and schools. Developers '
+          'from 300 USD/month.',
+    ),
+    'vi': (
+      title: 'Cross Tech Edu | Công ty phát triển phần mềm & EdTech tại Việt Nam',
+      description: 'Công ty phần mềm tại Hà Nội: web app, mobile app, công cụ AI '
+          'và nền tảng học tập cho doanh nghiệp, trường học. Lập trình viên từ '
+          '6 triệu đ/tháng.',
+    ),
+    'ja': (
+      title: 'Cross Tech Edu｜ベトナムのオフショア開発・EdTech企業',
+      description: 'ハノイのソフトウェア開発会社。企業・学校向けにWebアプリ、'
+          'モバイルアプリ、AIツール、学習プラットフォームを開発。エンジニア月額300米ドルから。',
+    ),
+    'ko': (
+      title: 'Cross Tech Edu | 베트남 소프트웨어 개발·에듀테크 회사',
+      description: '하노이의 소프트웨어 개발사. 기업과 학교를 위한 웹 앱, 모바일 '
+          '앱, AI 도구, 학습 플랫폼을 만듭니다. 개발자 월 300달러부터.',
+    ),
+  },
+  '/about': {
+    'en': (
+      title: 'About Cross Tech Edu | Software & EdTech Team in Hanoi',
+      description: 'Meet the Hanoi team behind Cross Tech Edu: software for '
+          'Vingroup, GMO, Prudential and UDIKA, our own apps, and free AI guides.',
+    ),
+    'vi': (
+      title: 'Về Cross Tech Edu | Đội ngũ phần mềm & EdTech tại Hà Nội',
+      description: 'Đội ngũ Cross Tech Edu tại Hà Nội: phần mềm cho Vingroup, GMO, '
+          'Prudential, UDIKA, sản phẩm riêng và hướng dẫn AI miễn phí.',
+    ),
+    'ja': (
+      title: 'Cross Tech Eduについて｜ハノイのソフトウェア・EdTechチーム',
+      description: 'Vingroup、GMO、Prudential、UDIKAなどの開発実績、自社アプリ、'
+          '無料AIガイド。Cross Tech Eduのハノイのチームを紹介します。',
+    ),
+    'ko': (
+      title: 'Cross Tech Edu 소개 | 하노이 소프트웨어·에듀테크 팀',
+      description: 'Vingroup, GMO, Prudential, UDIKA 개발 실적, 자체 앱, 무료 AI '
+          '가이드까지. Cross Tech Edu 하노이 팀을 소개합니다.',
+    ),
+  },
+  '/privacy': {
+    'en': (
+      title: 'Website Privacy Notice | Cross Tech Edu',
+      description: 'Which cookies the Cross Tech Edu website sets, what we do '
+          'not track, and how we handle messages you send us.',
+    ),
+    'vi': (
+      title: 'Thông báo quyền riêng tư | Cross Tech Edu',
+      description: 'Website Cross Tech Edu đặt những cookie nào, không theo dõi '
+          'gì, và cách chúng tôi xử lý tin nhắn bạn gửi.',
+    ),
+    'ja': (
+      title: 'プライバシーについて｜Cross Tech Edu',
+      description: 'Cross Tech EduのWebサイトが使うCookie、行わないトラッキング、'
+          'お問い合わせ内容の取り扱いについて。',
+    ),
+    'ko': (
+      title: '개인정보 안내 | Cross Tech Edu',
+      description: 'Cross Tech Edu 웹사이트가 사용하는 쿠키, 하지 않는 추적, 보내 '
+          '주신 문의의 처리 방법을 안내합니다.',
+    ),
+  },
+};
+
+/// SEO entry for a translated page ([enPath] is one of [translatedPaths]).
+SeoPage seoPage(String enPath, String lang) {
+  final m = _meta[enPath]![lang]!;
+  return (
+    path: localPath(enPath, lang),
+    lang: lang,
+    title: m.title,
+    description: m.description,
+    noIndex: false,
+  );
+}
+
+/// Pages that exist in English only.
 abstract final class SeoPages {
-  static const SeoPage home = (
-    path: '/',
-    lang: 'en',
-    title: 'Cross Tech Edu | Software Development & EdTech Company in Vietnam',
-    description:
-        'Hanoi software company building web apps, mobile apps, AI tools and '
-            'learning platforms for businesses and schools. Developers from '
-            '300 USD/month.',
-    noIndex: false,
-  );
-
-  static const SeoPage about = (
-    path: '/about',
-    lang: 'en',
-    title: 'About Cross Tech Edu | Software & EdTech Team in Hanoi',
-    description:
-        'Meet the Hanoi team behind Cross Tech Edu: software for Vingroup, '
-            'GMO and Prudential, our own learning apps, and free AI guides.',
-    noIndex: false,
-  );
-
   // Careers is hidden from the navigation for now, so keep it out of search.
   static const SeoPage careers = (
     path: '/careers',
     lang: 'en',
     title: 'Careers | Cross Tech Edu',
-    description:
-        'Open positions at Cross Technology and Education. Join our team.',
+    description: 'Open positions at Cross Tech Edu in Hanoi.',
     noIndex: true,
   );
 
@@ -57,47 +122,6 @@ abstract final class SeoPages {
     title: 'Admin | Cross Tech Edu',
     description: 'Internal administration page.',
     noIndex: true,
-  );
-
-  static const SeoPage privacy = (
-    path: '/privacy',
-    lang: 'en',
-    title: 'Website Privacy Notice | Cross Tech Edu',
-    description:
-        'Which cookies the Cross Tech Edu website sets, what we do not track, '
-            'and how we handle messages you send us.',
-    noIndex: false,
-  );
-
-  static const SeoPage homeVi = (
-    path: '/vi',
-    lang: 'vi',
-    title: 'Cross Tech Edu | Công ty phát triển phần mềm & EdTech tại Việt Nam',
-    description:
-        'Công ty phần mềm tại Hà Nội: web app, mobile app, công cụ AI và nền '
-            'tảng học tập cho doanh nghiệp, trường học. Lập trình viên từ 6 '
-            'triệu đ/tháng.',
-    noIndex: false,
-  );
-
-  static const SeoPage aboutVi = (
-    path: '/vi/about',
-    lang: 'vi',
-    title: 'Về Cross Tech Edu | Đội ngũ phần mềm & EdTech tại Hà Nội',
-    description:
-        'Đội ngũ Cross Tech Edu tại Hà Nội: phần mềm cho Vingroup, GMO, '
-            'Prudential, ứng dụng học tập riêng và hướng dẫn AI miễn phí.',
-    noIndex: false,
-  );
-
-  static const SeoPage privacyVi = (
-    path: '/vi/privacy',
-    lang: 'vi',
-    title: 'Thông báo quyền riêng tư | Cross Tech Edu',
-    description:
-        'Website Cross Tech Edu đặt những cookie nào, không theo dõi gì, và '
-            'cách chúng tôi xử lý tin nhắn bạn gửi.',
-    noIndex: false,
   );
 
   static const SeoPage gplxPolicy = (
@@ -111,21 +135,21 @@ abstract final class SeoPages {
   );
 }
 
-/// Writes the page's description, robots, canonical and social tags into
-/// `<head>`. Tags carry an `id` (or a `name`) so client-side navigation
-/// replaces them instead of adding duplicates.
+/// Writes the page's language, description, robots, canonical, hreflang and
+/// social tags into the document, plus its JSON-LD.
 class PageSeo extends StatelessComponent {
-  const PageSeo(this.page, {super.key});
+  const PageSeo(this.page, {this.enPath, super.key});
 
   final SeoPage page;
+
+  /// The English path of a translated page; null for English-only pages.
+  final String? enPath;
 
   @override
   Component build(BuildContext context) {
     final url = '$siteUrl${page.path}';
-    final vi = page.lang == 'vi';
-    final enPath = vi ? _enPathOf[page.path] : page.path;
-    final hasVi = enPath != null && _enPathOf.containsValue(enPath);
-    final ld = _jsonLd(enPath ?? page.path, page.lang);
+    final enPath = this.enPath;
+    final ld = enPath == null ? null : _jsonLd(enPath, page.lang);
     return Component.fragment([
       Document.html(attributes: {'lang': page.lang}),
       Document.head(
@@ -139,22 +163,20 @@ class PageSeo extends StatelessComponent {
         },
         children: [
           link(id: 'canonical', rel: 'canonical', href: url),
-          if (hasVi) ...[
-            link(
-                id: 'alt-en',
+          if (enPath != null) ...[
+            for (final code in siteLangs)
+              link(
+                id: 'alt-$code',
                 rel: 'alternate',
-                href: '$siteUrl$enPath',
-                attributes: {'hreflang': 'en'}),
+                href: '$siteUrl${localPath(enPath, code)}',
+                attributes: {'hreflang': code},
+              ),
             link(
-                id: 'alt-vi',
-                rel: 'alternate',
-                href: '$siteUrl${localPath(enPath, 'vi')}',
-                attributes: {'hreflang': 'vi'}),
-            link(
-                id: 'alt-default',
-                rel: 'alternate',
-                href: '$siteUrl$enPath',
-                attributes: {'hreflang': 'x-default'}),
+              id: 'alt-default',
+              rel: 'alternate',
+              href: '$siteUrl$enPath',
+              attributes: {'hreflang': 'x-default'},
+            ),
           ],
           _property('og-type', 'og:type', 'website'),
           _property('og-site-name', 'og:site_name', siteName),
@@ -165,10 +187,12 @@ class PageSeo extends StatelessComponent {
           _property('og-image-width', 'og:image:width', '1200'),
           _property('og-image-height', 'og:image:height', '630'),
           _property('og-image-alt', 'og:image:alt', page.title),
-          _property('og-locale', 'og:locale', vi ? 'vi_VN' : 'en_US'),
-          if (hasVi)
-            _property(
-                'og-locale-alt', 'og:locale:alternate', vi ? 'en_US' : 'vi_VN'),
+          _property('og-locale', 'og:locale', ogLocales[page.lang]!),
+          if (enPath != null)
+            for (final code in siteLangs)
+              if (code != page.lang)
+                _property('og-locale-$code', 'og:locale:alternate',
+                    ogLocales[code]!),
           if (ld != null)
             script(
               id: 'page-ld',
@@ -184,25 +208,18 @@ class PageSeo extends StatelessComponent {
       meta(id: id, attributes: {'property': property, 'content': content});
 }
 
-/// Pages that exist in both languages: Vietnamese path -> English path.
-const _enPathOf = {
-  '/vi': '/',
-  '/vi/about': '/about',
-  '/vi/privacy': '/privacy'
-};
-
 const _orgId = '$siteUrl/#organization';
 
 final _organization = {
   '@type': ['Organization', 'ProfessionalService'],
   '@id': _orgId,
   'name': 'Cross Tech Edu',
-  'legalName': 'CROSS TECH & EDU CO., LTD.',
+  'legalName': 'CROSS TECH & EDU CO., LTD',
   'alternateName': ['Cross Technology and Education', 'CROSS TECH & EDU'],
   'url': '$siteUrl/',
   'logo': '$siteUrl/icons/cross-512.png',
   'image': _ogImage,
-  'description': SeoPages.home.description,
+  'description': _meta['/']!['en']!.description,
   'email': Contact.email,
   'telephone': Contact.phoneE164,
   'priceRange': '\$',
@@ -213,6 +230,7 @@ final _organization = {
     'addressCountry': 'VN',
   },
   'areaServed': ['VN', 'JP', 'KR', 'EU'],
+  'availableLanguage': ['en', 'vi', 'ja', 'ko'],
   'knowsAbout': [
     'Software development',
     'Mobile app development',
@@ -230,20 +248,38 @@ final _organization = {
   ],
 };
 
-final _website = {
-  '@type': 'WebSite',
-  '@id': '$siteUrl/#website',
-  'url': '$siteUrl/',
-  'name': siteName,
-  'inLanguage': ['en', 'vi'],
-  'publisher': {'@id': _orgId},
-};
-
-/// JSON-LD for a page, by its English path and the page language.
+/// JSON-LD for a translated page, by its English path and language.
 String? _jsonLd(String enPath, String lang) {
   String t(L text) => tx(text, lang);
-  final base = '$siteUrl${localPath(enPath, lang)}';
-  final website = {..._website, 'url': '$siteUrl${localPath('/', lang)}'};
+  final url = '$siteUrl${localPath(enPath, lang)}';
+  final title = _meta[enPath]![lang]!.title;
+  final website = {
+    '@type': 'WebSite',
+    '@id': '$siteUrl/#website',
+    'url': '$siteUrl/',
+    'name': siteName,
+    'inLanguage': siteLangs,
+    'publisher': {'@id': _orgId},
+  };
+  final breadcrumb = {
+    '@type': 'BreadcrumbList',
+    'itemListElement': [
+      {
+        '@type': 'ListItem',
+        'position': 1,
+        'name': t(NavText.homeCrumb),
+        'item': '$siteUrl${localPath('/', lang)}',
+      },
+      if (enPath != '/')
+        {
+          '@type': 'ListItem',
+          'position': 2,
+          'name': title.split(RegExp(r' ?[|｜] ?')).first,
+          'item': url,
+        },
+    ],
+  };
+
   return switch (enPath) {
     '/' => jsonEncode({
         '@context': 'https://schema.org',
@@ -252,9 +288,9 @@ String? _jsonLd(String enPath, String lang) {
           website,
           {
             '@type': 'WebPage',
-            '@id': '$base#webpage',
-            'url': base,
-            'name': lang == 'vi' ? SeoPages.homeVi.title : SeoPages.home.title,
+            '@id': '$url#webpage',
+            'url': url,
+            'name': title,
             'isPartOf': {'@id': '$siteUrl/#website'},
             'about': {'@id': _orgId},
             'inLanguage': lang,
@@ -295,30 +331,27 @@ String? _jsonLd(String enPath, String lang) {
           _organization,
           {
             '@type': 'AboutPage',
-            '@id': '$base#webpage',
-            'url': base,
-            'name':
-                lang == 'vi' ? SeoPages.aboutVi.title : SeoPages.about.title,
+            '@id': '$url#webpage',
+            'url': url,
+            'name': title,
             'about': {'@id': _orgId},
             'inLanguage': lang,
           },
+          breadcrumb,
+        ],
+      }),
+    '/privacy' => jsonEncode({
+        '@context': 'https://schema.org',
+        '@graph': [
           {
-            '@type': 'BreadcrumbList',
-            'itemListElement': [
-              {
-                '@type': 'ListItem',
-                'position': 1,
-                'name': lang == 'vi' ? 'Trang chủ' : 'Home',
-                'item': '$siteUrl${localPath('/', lang)}'
-              },
-              {
-                '@type': 'ListItem',
-                'position': 2,
-                'name': t(NavText.about),
-                'item': base
-              },
-            ],
+            '@type': 'WebPage',
+            '@id': '$url#webpage',
+            'url': url,
+            'name': title,
+            'publisher': {'@id': _orgId},
+            'inLanguage': lang,
           },
+          breadcrumb,
         ],
       }),
     _ => null,
