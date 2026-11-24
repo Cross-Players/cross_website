@@ -512,8 +512,8 @@ const ownProducts = <OwnProduct>[
     cover: '/images/products/facefind.webp',
     tagline: (en: 'Find event photos with a selfie', vi: 'Tìm ảnh sự kiện bằng selfie', ja: 'セルフィーでイベント写真を検索', ko: '셀카로 행사 사진 찾기'),
     body: (en: 'Organisers share a QR code. Guests take a selfie and download only the photos they appear in, with nothing to install.', vi: 'Ban tổ chức chia sẻ mã QR. Khách chụp selfie và tải đúng ảnh có mình, không cần cài app.', ja: '主催者がQRコードを共有。参加者はセルフィーを撮るだけで、自分が写った写真だけをダウンロードできます。インストール不要。', ko: '주최자가 QR 코드를 공유하면, 참가자는 셀카 한 장으로 자신이 나온 사진만 내려받습니다. 설치 불필요.'),
-    status: (en: 'Pilot', vi: 'Thử nghiệm', ja: '試験運用中', ko: '파일럿 운영'),
-    url: '$sisterSite/projects/face-find/',
+    status: onWeb,
+    url: 'https://face-find.crosstechedu.com/',
   ),
   (
     name: 'Plant Trees',
