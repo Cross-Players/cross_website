@@ -1,30 +1,30 @@
-import 'package:cross_website/components/cookie_consent_banner.dart';
 import 'package:cross_website/components/seo.dart';
+import 'package:cross_website/components/site/site_cookie_banner.dart';
 import 'package:cross_website/components/site/site_footer.dart';
 import 'package:cross_website/components/site/site_header.dart';
 import 'package:cross_website/constants/blog_links.dart';
 import 'package:cross_website/content/site_content.dart';
-import 'package:cross_website/language/language_manager.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-import 'package:jaspr_riverpod/jaspr_riverpod.dart';
 
 /// The home page. Styles live in web/styles/site.css (`.x-*` classes).
 class Home extends StatelessComponent {
-  const Home({super.key});
+  const Home({required this.lang, super.key});
+
+  /// `en` or `vi`, from the route.
+  final String lang;
 
   @override
   Component build(BuildContext context) {
-    final lang = context.watch(LanguageManager.selectedLanguageProvider);
+    final lang = this.lang;
     String t(L text) => tx(text, lang);
 
     // A single root, not a fragment: the router already wraps pages in a
     // fragment, and jaspr fails to detach a fragment nested in an attached
     // fragment, which breaks navigating away from this page.
     return div(classes: 'x-page', [
-      const PageSeo(SeoPages.home),
-      const CookieConsentBanner(),
-      const SiteHeader(),
+      PageSeo(lang == 'vi' ? SeoPages.homeVi : SeoPages.home),
+      SiteHeader(lang: lang, path: '/'),
       main_(id: 'main', [
         _hero(t),
         _clients(t),
@@ -38,7 +38,8 @@ class Home extends StatelessComponent {
         _faq(t),
         _contact(t),
       ]),
-      const SiteFooter(),
+      SiteFooter(lang: lang),
+      SiteCookieBanner(lang: lang),
     ]);
   }
 

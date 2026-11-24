@@ -12,6 +12,7 @@
 - [Home](https://www.crosstechedu.site/): services, client work, own learning products, process, FAQ
 - [About](https://www.crosstechedu.site/about): company story, vision, mission and team
 - [Privacy](https://www.crosstechedu.site/privacy): website cookies and data handling
+- Vietnamese versions: [Trang chủ](https://www.crosstechedu.site/vi), [Về chúng tôi](https://www.crosstechedu.site/vi/about), [Quyền riêng tư](https://www.crosstechedu.site/vi/privacy)
 
 ## Related
 

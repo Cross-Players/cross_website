@@ -1,25 +1,27 @@
 import 'package:cross_website/components/seo.dart';
+import 'package:cross_website/components/site/site_cookie_banner.dart';
 import 'package:cross_website/components/site/site_footer.dart';
 import 'package:cross_website/components/site/site_header.dart';
 import 'package:cross_website/constants/blog_links.dart';
 import 'package:cross_website/content/site_content.dart';
-import 'package:cross_website/language/language_manager.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-import 'package:jaspr_riverpod/jaspr_riverpod.dart';
 
 /// The About page. Styles live in web/styles/site.css (`.x-*` classes).
 class AboutNew extends StatelessComponent {
-  const AboutNew({super.key});
+  const AboutNew({required this.lang, super.key});
+
+  /// `en` or `vi`, from the route.
+  final String lang;
 
   @override
   Component build(BuildContext context) {
-    final lang = context.watch(LanguageManager.selectedLanguageProvider);
+    final lang = this.lang;
     String t(L text) => tx(text, lang);
 
     return div(classes: 'x-page', [
-      const PageSeo(SeoPages.about),
-      const SiteHeader(),
+      PageSeo(lang == 'vi' ? SeoPages.aboutVi : SeoPages.about),
+      SiteHeader(lang: lang, path: '/about'),
       main_(id: 'main', [
         section(classes: 'x-about-hero', attributes: {'aria-labelledby': 'about-title'}, [
           div(classes: 'x-wrap x-about-hero-grid', [
@@ -129,7 +131,8 @@ class AboutNew extends StatelessComponent {
           ]),
         ]),
       ]),
-      const SiteFooter(),
+      SiteFooter(lang: lang),
+      SiteCookieBanner(lang: lang),
     ]);
   }
 

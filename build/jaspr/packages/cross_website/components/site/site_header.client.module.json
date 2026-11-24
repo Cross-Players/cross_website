@@ -1,0 +1,1 @@
+{"name":"SiteHeader","id":["cross_website","lib/components/site/site_header.dart"],"import":"package:cross_website/components/site/site_header.dart","params":[{"name":"lang","isNamed":true,"decoder":"p['lang'] as String","encoder":"c.lang"},{"name":"path","isNamed":true,"decoder":"p['path'] as String","encoder":"c.path"}]}

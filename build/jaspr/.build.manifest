@@ -93,6 +93,11 @@ images/zoom_icon.png
 llms.txt
 main.client.dart.js
 main.client.dart.js_1.part.js
+main.client.dart.js_2.part.js
+main.client.dart.js_3.part.js
+main.client.dart.js_5.part.js
+main.client.dart.js_6.part.js
+main.client.dart.js_7.part.js
 manifest.json
 packages/$sdk/dev_compiler/amd/require.js
 packages/$sdk/dev_compiler/ddc/ddc_module_loader.js
@@ -103,7 +108,6 @@ packages/analyzer/src/summary/format.fbs
 packages/analyzer/src/wolf/README.md
 packages/build_runner/src/commands/serve/live_reload_client.js
 packages/build_web_compilers/src/dev_compiler_stack_trace/stack_trace_mapper.dart.js
-packages/cross_website/app.client.module.json
 packages/cross_website/app.styles.json
 packages/cross_website/clients.bundle.json
 packages/cross_website/components/common/button_primary_black.styles.json
@@ -120,6 +124,8 @@ packages/cross_website/components/home_page/footer_block.styles.json
 packages/cross_website/components/home_page/header_home_page.styles.json
 packages/cross_website/components/home_page/item_services.styles.json
 packages/cross_website/components/home_page/list_logo.styles.json
+packages/cross_website/components/site/site_cookie_banner.client.module.json
+packages/cross_website/components/site/site_header.client.module.json
 packages/cross_website/constants/app_colors.styles.json
 packages/cross_website/constants/theme_toogle.styles.json
 packages/cross_website/data/firebase.imports.json
@@ -129,6 +135,7 @@ packages/cross_website/pages/about.styles.json
 packages/cross_website/pages/career.client.module.json
 packages/cross_website/pages/career.styles.json
 packages/cross_website/pages/career_view.styles.json
+packages/cross_website/pages/legacy_page.client.module.json
 packages/cross_website/pages/loading_screen.styles.json
 packages/cross_website/pages/not_found_page.client.module.json
 packages/cross_website/pages/not_found_page.styles.json

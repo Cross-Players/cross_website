@@ -1,17 +1,17 @@
 import 'package:cross_website/constants/blog_links.dart';
 import 'package:cross_website/content/site_content.dart';
-import 'package:cross_website/language/language_manager.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-import 'package:jaspr_riverpod/jaspr_riverpod.dart';
 
 /// Footer for the redesigned pages. Styles live in web/styles/site.css.
 class SiteFooter extends StatelessComponent {
-  const SiteFooter({super.key});
+  const SiteFooter({required this.lang, super.key});
+
+  final String lang;
 
   @override
   Component build(BuildContext context) {
-    final lang = context.watch(LanguageManager.selectedLanguageProvider);
+    String to(String path) => localPath(path, lang);
     Component link(String label, String href, {bool external = false}) => li([
           a(
             href: href,
@@ -31,10 +31,10 @@ class SiteFooter extends StatelessComponent {
         nav(attributes: {'aria-label': tx(FooterText.company, lang)}, [
           h2([Component.text(tx(FooterText.company, lang))]),
           ul([
-            link(tx(NavText.about, lang), '/about'),
-            link(tx(NavText.services, lang), '/#services'),
-            link(tx(NavText.work, lang), '/#work'),
-            link(tx(FooterText.privacy, lang), '/privacy'),
+            link(tx(NavText.about, lang), to('/about')),
+            link(tx(NavText.services, lang), to('/#services')),
+            link(tx(NavText.work, lang), to('/#work')),
+            link(tx(FooterText.privacy, lang), to('/privacy')),
             link(tx(FooterText.gplxPolicy, lang), '/gplx/policy'),
           ]),
         ]),

@@ -6,7 +6,11 @@
 
 import 'package:jaspr/client.dart';
 
-import 'package:cross_website/app.dart' deferred as _app;
+import 'package:cross_website/components/site/site_cookie_banner.dart'
+    deferred as _site_cookie_banner;
+import 'package:cross_website/components/site/site_header.dart'
+    deferred as _site_header;
+import 'package:cross_website/pages/legacy_page.dart' deferred as _legacy_page;
 
 /// Default [ClientOptions] for use with your Jaspr project.
 ///
@@ -26,14 +30,26 @@ import 'package:cross_website/app.dart' deferred as _app;
 /// ```
 ClientOptions get defaultClientOptions => ClientOptions(
   clients: {
-    'app': ClientLoader(
-      (p) => _app.App(
-        careerJobs: (p['careerJobs'] as List<Object?>)
+    'site_cookie_banner': ClientLoader(
+      (p) => _site_cookie_banner.SiteCookieBanner(lang: p['lang'] as String),
+      loader: _site_cookie_banner.loadLibrary,
+    ),
+    'site_header': ClientLoader(
+      (p) => _site_header.SiteHeader(
+        lang: p['lang'] as String,
+        path: p['path'] as String,
+      ),
+      loader: _site_header.loadLibrary,
+    ),
+    'legacy_page': ClientLoader(
+      (p) => _legacy_page.LegacyPage(
+        page: p['page'] as String,
+        jobs: (p['jobs'] as List<Object?>)
             .map((i) => (i as Map<String, Object?>).cast<String, String>())
             .toList(),
-        careersErrorMessage: p['careersErrorMessage'] as String?,
+        errorMessage: p['errorMessage'] as String?,
       ),
-      loader: _app.loadLibrary,
+      loader: _legacy_page.loadLibrary,
     ),
   },
 );

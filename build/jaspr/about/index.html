@@ -35,6 +35,9 @@
     <meta name="twitter:description" content="Meet the Hanoi team behind Cross Tech Edu: software for Vingroup, GMO and Prudential, our own learning apps, and free AI guides."/>
     <meta name="twitter:image" content="https://www.crosstechedu.site/images/og-cross-tech-edu.png"/>
     <link id="canonical" href="https://www.crosstechedu.site/about" rel="canonical"/>
+    <link id="alt-en" hreflang="en" href="https://www.crosstechedu.site/about" rel="alternate"/>
+    <link id="alt-vi" hreflang="vi" href="https://www.crosstechedu.site/vi/about" rel="alternate"/>
+    <link id="alt-default" hreflang="x-default" href="https://www.crosstechedu.site/about" rel="alternate"/>
     <meta id="og-type" property="og:type" content="website"/>
     <meta id="og-site-name" property="og:site_name" content="Cross Tech Edu"/>
     <meta id="og-title" property="og:title" content="About Cross Tech Edu | Software &amp; EdTech Team in Hanoi"/>
@@ -43,9 +46,9 @@
     <meta id="og-image" property="og:image" content="https://www.crosstechedu.site/images/og-cross-tech-edu.png"/>
     <meta id="og-image-width" property="og:image:width" content="1200"/>
     <meta id="og-image-height" property="og:image:height" content="630"/>
+    <meta id="og-image-alt" property="og:image:alt" content="About Cross Tech Edu | Software &amp; EdTech Team in Hanoi"/>
     <meta id="og-locale" property="og:locale" content="en_US"/>
     <meta id="og-locale-alt" property="og:locale:alternate" content="vi_VN"/>
-    <meta id="og-image-alt" property="og:image:alt" content="About Cross Tech Edu | Software &amp; EdTech Team in Hanoi"/>
     <script id="page-ld" type="application/ld+json">
       {"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://www.crosstechedu.site/#organization","name":"Cross Tech Edu","legalName":"CROSS TECH & EDU CO., LTD.","alternateName":["Cross Technology and Education","CROSS TECH & EDU"],"url":"https://www.crosstechedu.site/","logo":"https://www.crosstechedu.site/icons/cross-512.png","image":"https://www.crosstechedu.site/images/og-cross-tech-edu.png","description":"Hanoi software company building web apps, mobile apps, AI tools and learning platforms for businesses and schools. Developers from 300 USD/month.","email":"contact@crosstechedu.com","telephone":"+84338305895","priceRange":"$","address":{"@type":"PostalAddress","streetAddress":"No. 24 - K7, Ciputra Urban Area, Phu Thuong Ward","addressLocality":"Hanoi","addressCountry":"VN"},"areaServed":["VN","JP","KR","EU"],"knowsAbout":["Software development","Mobile app development","Web development","Educational technology","E-learning platforms","Artificial intelligence","Retrieval-augmented generation"],"founder":{"@type":"Person","name":"Nguyen Quyen Anh"},"sameAs":["https://www.crosstechedu.com/","https://www.facebook.com/profile.php?id=61578180279419","https://www.linkedin.com/company/cross-tech-edu/","https://x.com/CrossTechEdu","https://zalo.me/3402955950888745400"]},{"@type":"AboutPage","@id":"https://www.crosstechedu.site/about#webpage","url":"https://www.crosstechedu.site/about","name":"About Cross Tech Edu | Software & EdTech Team in Hanoi","about":{"@id":"https://www.crosstechedu.site/#organization"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.crosstechedu.site/"},{"@type":"ListItem","position":2,"name":"About","item":"https://www.crosstechedu.site/about"}]}]}
     </script>
@@ -466,10 +469,9 @@
     </style>
   </head>
   <body>
-    <!--@app data={"careerJobs":[],"careersErrorMessage":"Failed to load job listings."}-->
-    <!--${}-->
     <div class="main">
       <div class="x-page">
+        <!--@site_header data={"lang":"en","path":"/about"}-->
         <header class="x-header">
           <a class="x-skip" href="#main">Skip to content</a>
           <div class="x-bar">
@@ -482,12 +484,10 @@
               <a href="https://www.crosstechedu.com/en/blog/">Blog</a>
             </nav>
             <div class="x-tools">
-              <select class="x-lang" aria-label="Language">
-                <option value="en" selected>English</option>
-                <option value="vi">Tiếng Việt</option>
-                <option value="ko">한국어</option>
-                <option value="ja">日本語</option>
-              </select>
+              <div class="x-langs" role="group" aria-label="Language">
+                <a hreflang="en" lang="en" aria-current="true" title="English" href="/about">EN</a>
+                <a hreflang="vi" lang="vi" title="Tiếng Việt" href="/vi/about">VI</a>
+              </div>
               <button class="theme-toggle" style="visibility: hidden" aria-label="Theme Toggle"><img alt width="24" height="24" src="/images/sun.svg"/></button>
               <a class="x-btn x-btn-primary x-cta" href="/#contact">Get a quote</a>
               <button class="x-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
@@ -496,6 +496,7 @@
             </div>
           </div>
         </header>
+        <!--/@site_header-->
         <main id="main">
           <section class="x-about-hero" aria-labelledby="about-title">
             <div class="x-wrap x-about-hero-grid">
@@ -669,8 +670,9 @@
             <span>Hanoi, Vietnam · working in JST, KST and CET hours</span>
           </div>
         </footer>
+        <!--@site_cookie_banner data={"lang":"en"}-->
+        <!--/@site_cookie_banner-->
       </div>
     </div>
-    <!--/@app-->
   </body>
 </html>

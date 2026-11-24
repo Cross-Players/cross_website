@@ -1,0 +1,1 @@
+{"name":"SiteCookieBanner","id":["cross_website","lib/components/site/site_cookie_banner.dart"],"import":"package:cross_website/components/site/site_cookie_banner.dart","params":[{"name":"lang","isNamed":true,"decoder":"p['lang'] as String","encoder":"c.lang"}]}

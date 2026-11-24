@@ -1,14 +1,23 @@
 import 'package:cross_website/constants/blog_links.dart';
 import 'package:cross_website/constants/theme_toogle.dart';
 import 'package:cross_website/content/site_content.dart';
-import 'package:cross_website/language/language_manager.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-import 'package:jaspr_riverpod/jaspr_riverpod.dart';
 
 /// Sticky header for the redesigned pages. Styles live in web/styles/site.css.
+///
+/// A client island: it hydrates on its own (menu toggle, theme toggle), so
+/// the rest of the page stays static HTML. The language switch is a pair of
+/// links between the English and Vietnamese URLs of the same page.
+@client
 class SiteHeader extends StatefulComponent {
-  const SiteHeader({super.key});
+  const SiteHeader({required this.lang, required this.path, super.key});
+
+  /// `en` or `vi`.
+  final String lang;
+
+  /// The current page's English path, e.g. `/` or `/about`.
+  final String path;
 
   @override
   State<SiteHeader> createState() => _SiteHeaderState();
@@ -23,21 +32,23 @@ class _SiteHeaderState extends State<SiteHeader> {
 
   @override
   Component build(BuildContext context) {
-    final lang = context.watch(LanguageManager.selectedLanguageProvider);
+    final lang = component.lang;
+    String t(L text) => tx(text, lang);
+    String to(String path) => localPath(path, lang);
 
     final links = <({String label, String href})>[
-      (label: tx(NavText.about, lang), href: '/about'),
-      (label: tx(NavText.services, lang), href: '/#services'),
-      (label: tx(NavText.work, lang), href: '/#work'),
-      (label: tx(NavText.learn, lang), href: '/#learn'),
+      (label: t(NavText.about), href: to('/about')),
+      (label: t(NavText.services), href: to('/#services')),
+      (label: t(NavText.work), href: to('/#work')),
+      (label: t(NavText.learn), href: to('/#learn')),
       (label: blogLabel(lang), href: blogUrl(lang)),
     ];
 
     return header(classes: _open ? 'x-header is-open' : 'x-header', [
-      a(classes: 'x-skip', href: '#main', [Component.text(tx(NavText.skip, lang))]),
+      a(classes: 'x-skip', href: '#main', [Component.text(t(NavText.skip))]),
       div(classes: 'x-bar', [
-        a(classes: 'x-brand', href: '/', attributes: {
-          'aria-label': 'Cross Tech Edu home',
+        a(classes: 'x-brand', href: to('/'), attributes: {
+          'aria-label': t(NavText.home),
         }, [
           img(src: '/images/x_cross_240.webp', alt: '', width: 40, height: 40),
           span([Component.text('Cross Tech Edu')]),
@@ -56,38 +67,32 @@ class _SiteHeaderState extends State<SiteHeader> {
           ],
         ),
         div(classes: 'x-tools', [
-          select(
-            classes: 'x-lang',
-            attributes: {'aria-label': tx(NavText.language, lang)},
-            onChange: (values) {
-              if (values.isEmpty) return;
-              final value = values.first;
-              context
-                  .read(LanguageManager.selectedLanguageProvider.notifier)
-                  .state = value;
-              LanguageManager.saveLanguage(value, context);
-            },
-            [
-              for (final entry in LanguageManager.languages.entries)
-                option(
-                  attributes: {
-                    'value': entry.key,
-                    if (entry.key == lang) 'selected': '',
-                  },
-                  [Component.text(entry.value)],
-                ),
-            ],
-          ),
+          div(classes: 'x-langs', attributes: {
+            'role': 'group',
+            'aria-label': t(NavText.language),
+          }, [
+            for (final code in siteLangs)
+              a(
+                href: localPath(component.path, code),
+                attributes: {
+                  'hreflang': code,
+                  'lang': code,
+                  if (code == lang) 'aria-current': 'true',
+                  'title': code == 'vi' ? 'Tiếng Việt' : 'English',
+                },
+                [Component.text(code.toUpperCase())],
+              ),
+          ]),
           const ThemeToggle(),
           a(
             classes: 'x-btn x-btn-primary x-cta',
-            href: '/#contact',
-            [Component.text(tx(NavText.contact, lang))],
+            href: to('/#contact'),
+            [Component.text(t(NavText.contact))],
           ),
           button(
             classes: 'x-menu-btn',
             attributes: {
-              'aria-label': tx(NavText.menu, lang),
+              'aria-label': t(NavText.menu),
               'aria-expanded': '$_open',
               'aria-controls': 'site-nav',
             },

@@ -1,16 +1,18 @@
 import 'package:cross_website/components/seo.dart';
+import 'package:cross_website/components/site/site_cookie_banner.dart';
 import 'package:cross_website/components/site/site_footer.dart';
 import 'package:cross_website/components/site/site_header.dart';
 import 'package:cross_website/content/site_content.dart';
-import 'package:cross_website/language/language_manager.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-import 'package:jaspr_riverpod/jaspr_riverpod.dart';
 
 /// Privacy notice for this website (the cookie banner links here). App
 /// privacy policies live with each app, e.g. /gplx/policy.
 class Privacy extends StatelessComponent {
-  const Privacy({super.key});
+  const Privacy({required this.lang, super.key});
+
+  /// `en` or `vi`, from the route.
+  final String lang;
 
   static const L _title = (en: 'Website privacy notice', vi: 'Thông báo quyền riêng tư của website');
   static const L _updated = (en: 'Last updated 25 November 2026', vi: 'Cập nhật ngày 25/11/2026');
@@ -18,14 +20,18 @@ class Privacy extends StatelessComponent {
     (
       heading: (en: 'What this website stores', vi: 'Website lưu những gì'),
       body: (
-        en: 'This site sets three cookies, only in your browser: cookie_consent '
-            'remembers whether you accepted cookies, lang remembers your '
-            'language, and active-theme remembers light or dark mode. Each '
-            'lasts one year. The language cookie is only set if you accept.',
-        vi: 'Website đặt ba cookie, chỉ trong trình duyệt của bạn: cookie_consent '
-            'ghi nhớ bạn đã đồng ý cookie hay chưa, lang ghi nhớ ngôn ngữ, và '
-            'active-theme ghi nhớ chế độ sáng hoặc tối. Mỗi cookie lưu một năm. '
-            'Cookie ngôn ngữ chỉ được đặt khi bạn đồng ý.',
+        en: 'This site uses up to three cookies, only in your browser: '
+            'cookie_consent remembers whether you accepted cookies, and '
+            'active-theme remembers light or dark mode. On older pages such as '
+            'the GPLX policy, lang remembers your language, and only if you '
+            'accept. Each lasts one year. Elsewhere, the language is part of '
+            'the address (/vi for Vietnamese).',
+        vi: 'Website dùng tối đa ba cookie, chỉ trong trình duyệt của bạn: '
+            'cookie_consent ghi nhớ bạn đã đồng ý cookie hay chưa, và '
+            'active-theme ghi nhớ chế độ sáng hoặc tối. Trên một số trang cũ như '
+            'chính sách GPLX, lang ghi nhớ ngôn ngữ, và chỉ khi bạn đồng ý. Mỗi '
+            'cookie lưu một năm. Ở các trang khác, ngôn ngữ nằm trong địa chỉ '
+            '(/vi cho tiếng Việt).',
       ),
     ),
     (
@@ -60,12 +66,12 @@ class Privacy extends StatelessComponent {
 
   @override
   Component build(BuildContext context) {
-    final lang = context.watch(LanguageManager.selectedLanguageProvider);
+    final lang = this.lang;
     String t(L text) => tx(text, lang);
 
     return div(classes: 'x-page', [
-      const PageSeo(SeoPages.privacy),
-      const SiteHeader(),
+      PageSeo(lang == 'vi' ? SeoPages.privacyVi : SeoPages.privacy),
+      SiteHeader(lang: lang, path: '/privacy'),
       main_(id: 'main', [
         section(classes: 'x-about-hero', [
           div(classes: 'x-wrap', [
@@ -86,7 +92,8 @@ class Privacy extends StatelessComponent {
           ]),
         ]),
       ]),
-      const SiteFooter(),
+      SiteFooter(lang: lang),
+      SiteCookieBanner(lang: lang),
     ]);
   }
 }

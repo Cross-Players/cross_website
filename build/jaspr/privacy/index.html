@@ -35,6 +35,9 @@
     <meta name="twitter:description" content="Which cookies the Cross Tech Edu website sets, what we do not track, and how we handle messages you send us."/>
     <meta name="twitter:image" content="https://www.crosstechedu.site/images/og-cross-tech-edu.png"/>
     <link id="canonical" href="https://www.crosstechedu.site/privacy" rel="canonical"/>
+    <link id="alt-en" hreflang="en" href="https://www.crosstechedu.site/privacy" rel="alternate"/>
+    <link id="alt-vi" hreflang="vi" href="https://www.crosstechedu.site/vi/privacy" rel="alternate"/>
+    <link id="alt-default" hreflang="x-default" href="https://www.crosstechedu.site/privacy" rel="alternate"/>
     <meta id="og-type" property="og:type" content="website"/>
     <meta id="og-site-name" property="og:site_name" content="Cross Tech Edu"/>
     <meta id="og-title" property="og:title" content="Website Privacy Notice | Cross Tech Edu"/>
@@ -43,9 +46,9 @@
     <meta id="og-image" property="og:image" content="https://www.crosstechedu.site/images/og-cross-tech-edu.png"/>
     <meta id="og-image-width" property="og:image:width" content="1200"/>
     <meta id="og-image-height" property="og:image:height" content="630"/>
+    <meta id="og-image-alt" property="og:image:alt" content="Website Privacy Notice | Cross Tech Edu"/>
     <meta id="og-locale" property="og:locale" content="en_US"/>
     <meta id="og-locale-alt" property="og:locale:alternate" content="vi_VN"/>
-    <meta id="og-image-alt" property="og:image:alt" content="Website Privacy Notice | Cross Tech Edu"/>
     <script id="theme-script">
           (function() {
             // Function to get cookie by name
@@ -463,10 +466,9 @@
     </style>
   </head>
   <body>
-    <!--@app data={"careerJobs":[],"careersErrorMessage":"Failed to load job listings."}-->
-    <!--${}-->
     <div class="main">
       <div class="x-page">
+        <!--@site_header data={"lang":"en","path":"/privacy"}-->
         <header class="x-header">
           <a class="x-skip" href="#main">Skip to content</a>
           <div class="x-bar">
@@ -479,12 +481,10 @@
               <a href="https://www.crosstechedu.com/en/blog/">Blog</a>
             </nav>
             <div class="x-tools">
-              <select class="x-lang" aria-label="Language">
-                <option value="en" selected>English</option>
-                <option value="vi">Tiếng Việt</option>
-                <option value="ko">한국어</option>
-                <option value="ja">日本語</option>
-              </select>
+              <div class="x-langs" role="group" aria-label="Language">
+                <a hreflang="en" lang="en" aria-current="true" title="English" href="/privacy">EN</a>
+                <a hreflang="vi" lang="vi" title="Tiếng Việt" href="/vi/privacy">VI</a>
+              </div>
               <button class="theme-toggle" style="visibility: hidden" aria-label="Theme Toggle"><img alt width="24" height="24" src="/images/sun.svg"/></button>
               <a class="x-btn x-btn-primary x-cta" href="/#contact">Get a quote</a>
               <button class="x-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
@@ -493,6 +493,7 @@
             </div>
           </div>
         </header>
+        <!--/@site_header-->
         <main id="main">
           <section class="x-about-hero">
             <div class="x-wrap"><h1>Website privacy notice</h1><p class="x-lead">Last updated 25 November 2026</p></div>
@@ -501,7 +502,7 @@
             <div class="x-wrap x-legal-body">
               <h2>What this website stores</h2>
               <p>
-                This site sets three cookies, only in your browser: cookie_consent remembers whether you accepted cookies, lang remembers your language, and active-theme remembers light or dark mode. Each lasts one year. The language cookie is only set if you accept.
+                This site uses up to three cookies, only in your browser: cookie_consent remembers whether you accepted cookies, and active-theme remembers light or dark mode. On older pages such as the GPLX policy, lang remembers your language, and only if you accept. Each lasts one year. Elsewhere, the language is part of the address (/vi for Vietnamese).
               </p>
               <h2>What we do not do</h2>
               <p>
@@ -560,8 +561,9 @@
             <span>Hanoi, Vietnam · working in JST, KST and CET hours</span>
           </div>
         </footer>
+        <!--@site_cookie_banner data={"lang":"en"}-->
+        <!--/@site_cookie_banner-->
       </div>
     </div>
-    <!--/@app-->
   </body>
 </html>

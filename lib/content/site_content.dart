@@ -15,6 +15,18 @@ typedef L = ({String en, String vi});
 
 String tx(L text, String lang) => lang == 'vi' ? text.vi : text.en;
 
+/// The site's languages with their own URLs: English at the root, Vietnamese
+/// under /vi.
+const siteLangs = ['en', 'vi'];
+
+/// [path] (an English path such as `/`, `/about` or `/#services`) in [lang].
+String localPath(String path, String lang) {
+  if (lang != 'vi') return path;
+  if (path == '/') return '/vi';
+  if (path.startsWith('/#')) return '/vi${path.substring(1)}';
+  return '/vi$path';
+}
+
 const sisterSite = blogSiteUrl;
 
 abstract final class Contact {
@@ -54,6 +66,7 @@ abstract final class NavText {
   static const L contact = (en: 'Get a quote', vi: 'Nhận báo giá');
   static const L menu = (en: 'Menu', vi: 'Menu');
   static const L language = (en: 'Language', vi: 'Ngôn ngữ');
+  static const L home = (en: 'Cross Tech Edu home', vi: 'Trang chủ Cross Tech Edu');
   static const L skip = (en: 'Skip to content', vi: 'Bỏ qua tới nội dung');
 }
 
@@ -592,6 +605,17 @@ const team = <Member>[
 // ---------------------------------------------------------------------------
 // Footer
 // ---------------------------------------------------------------------------
+
+abstract final class CookieText {
+  static const L body = (
+    en: 'We use a few cookies to remember your choices, like light or dark mode. No tracking.',
+    vi: 'Chúng tôi dùng vài cookie để ghi nhớ lựa chọn của bạn, như chế độ sáng/tối. Không theo dõi.',
+  );
+  static const L more = (en: 'Privacy notice', vi: 'Thông báo quyền riêng tư');
+  static const L accept = (en: 'Accept', vi: 'Đồng ý');
+  static const L decline = (en: 'Decline', vi: 'Từ chối');
+  static const L label = (en: 'Cookie notice', vi: 'Thông báo cookie');
+}
 
 abstract final class FooterText {
   static const L tagline = (
