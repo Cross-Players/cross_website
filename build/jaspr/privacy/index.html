@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="/"/>
+    <meta charset="utf-8"/>
+    <style>
+      html, body {
+        width: 100%;
+        min-height: 100vh;
+        padding: 0;
+        margin: 0;
+        font-family: 'Space Grotesk', 'Andale Mono';
+      }
+      h1 {
+        margin: unset;
+        font-size: 4rem;
+      }
+    </style>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=Geist:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+    <link href="/styles/site.css" rel="stylesheet"/>
+    <link href="/manifest.json" rel="manifest"/>
+    <link sizes="48x48" href="/favicon.ico" rel="icon"/>
+    <link href="/icons/cross-192.png" rel="icon" type="image/png"/>
+    <link href="/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+    <!--$-->
+    <title>Website Privacy Notice | Cross Tech Edu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="theme-color" content="#2F5BFF"/>
+    <meta name="description" content="Which cookies the Cross Tech Edu website sets, what we do not track, and how we handle messages you send us."/>
+    <meta name="robots" content="index, follow"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Website Privacy Notice | Cross Tech Edu"/>
+    <meta name="twitter:description" content="Which cookies the Cross Tech Edu website sets, what we do not track, and how we handle messages you send us."/>
+    <meta name="twitter:image" content="https://www.crosstechedu.site/images/og-cross-tech-edu.png"/>
+    <link id="canonical" href="https://www.crosstechedu.site/privacy" rel="canonical"/>
+    <meta id="og-type" property="og:type" content="website"/>
+    <meta id="og-site-name" property="og:site_name" content="Cross Tech Edu"/>
+    <meta id="og-title" property="og:title" content="Website Privacy Notice | Cross Tech Edu"/>
+    <meta id="og-description" property="og:description" content="Which cookies the Cross Tech Edu website sets, what we do not track, and how we handle messages you send us."/>
+    <meta id="og-url" property="og:url" content="https://www.crosstechedu.site/privacy"/>
+    <meta id="og-image" property="og:image" content="https://www.crosstechedu.site/images/og-cross-tech-edu.png"/>
+    <meta id="og-image-width" property="og:image:width" content="1200"/>
+    <meta id="og-image-height" property="og:image:height" content="630"/>
+    <meta id="og-locale" property="og:locale" content="en_US"/>
+    <meta id="og-locale-alt" property="og:locale:alternate" content="vi_VN"/>
+    <meta id="og-image-alt" property="og:image:alt" content="Website Privacy Notice | Cross Tech Edu"/>
+    <script id="theme-script">
+          (function() {
+            // Function to get cookie by name
+            function getCookie(name) {
+              let match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+              return match ? match[2] : null;
+            }
+            
+            // Function to set cookie
+            function setCookie(name, value, days) {
+              let expires = "";
+              if (days) {
+                let date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+              }
+              document.cookie = name + "=" + value + expires + "; path=/";
+            }
+            
+            // Load the saved theme from cookies or use system preference
+            let userTheme = getCookie('active-theme');
+        
+            if (userTheme) {
+              document.documentElement.className = userTheme; // Apply stored theme
+            } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+              document.documentElement.className = 'dark'; // Use system dark mode
+            } else {
+              document.documentElement.className = 'light'; // Default to light mode
+            }
+        
+            // Function to toggle theme and save to cookies
+            window.toggleTheme = function() {
+              let currentTheme = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+              document.documentElement.className = currentTheme;
+              setCookie('active-theme', currentTheme, 365); // Save for 1 year
+            };
+          })();
+          
+    </script>
+    <!--/-->
+    <script src="main.client.dart.js" defer></script>
+    <style>
+      html, body {
+        padding: 0;
+        margin: 0;
+      }
+      html {
+        background-color: var(--backgroundWhite);
+      }
+      :root {
+        --primaryColor: #191A23;
+        --white: #FFFFFF;
+        --greenPrimary: #64B6F7;
+        --backgroundWhite: #F3F3F3;
+        --background292A32: #292A32;
+        --textBlack: #222;
+        --hoverOverlayColor: #0001;
+        --hoverOverlayMenuButton: #0001;
+        --listLogoBackground: transparent;
+        --backgroundFaded: #FFF9;
+        --backgroundTheme: white;
+        --contentPadding: 4rem;
+        --sectionPadding: 16rem;
+        --gradientBackground: linear-gradient(to top right, #ffffff 0%, #f8f9ff 30%, #e6ebff 70%, #93c5fd 100%);
+        --sectionAltBackground: linear-gradient(135deg, #f9fafb, #f0fdff, #eff6ff);
+        --footerAltBackground: #eff6ff;
+        --cardBackground: rgba(255, 255, 255, 0.8);
+        --cardBorder: rgba(255, 255, 255, 0.2);
+        --cardDescriptionColor: #6b7280;
+        --cultureSubtitleColor: #4b5563;
+        --quoteTextColor: #1f2937;
+      }
+      :root.dark {
+        --primaryColor: #191A23;
+        --white: #222;
+        --greenPrimary: #64B6F7;
+        --backgroundWhite: #000000;
+        --background292A32: #292A32;
+        --textBlack: #F5F5F5;
+        --hoverOverlayColor: #FFF1;
+        --hoverOverlayMenuButton: lightGrey;
+        --listLogoBackground: #FFFFFF;
+        --backgroundFaded: #0d111799;
+        --backgroundTheme: black;
+        --gradientBackground: linear-gradient(to top right, #000000 0%, #1a1a2e 30%, #16213e 70%, #0f3460 100%);
+        --sectionAltBackground: linear-gradient(135deg, #1f2937, #111827, #0f172a);
+        --footerAltBackground: #0f172a;
+        --cardBackground: transparent;
+        --cardBorder: #64B6F7;
+        --cardDescriptionColor: #ffffff;
+        --cultureSubtitleColor: #ffffff;
+        --quoteTextColor: #ffffff;
+      }
+      @media all and (max-width: 40rem) {
+        :root {
+          --contentPadding: 2rem;
+          --sectionPadding: 8rem;
+        }
+      }
+      @media all and (max-width: 25rem) {
+        :root {
+          --contentPadding: 1rem;
+          --sectionPadding: 4rem;
+        }
+      }
+      .main {
+        display: flex;
+        max-width: 100%;
+        flex-direction: column;
+        background-color: var(--backgroundTheme);
+      }
+      .main section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        flex-grow: 1;
+      }
+      .main h1, h4, p {
+        color: var(--textBlack);
+      }
+      .loading-container {
+        display: flex;
+        width: 100vw;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--backgroundTheme);
+      }
+      .loading-spinner {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      header {
+        display: flex;
+        z-index: 1;
+        max-width: 100%;
+        padding-top: 1rem;
+        padding-left: 2rem;
+        padding-right: 2rem;
+        justify-content: space-between;
+        align-items: center;
+      }
+      header > * {
+        display: flex;
+        align-items: center;
+      }
+      header .nav-menu a {
+        color: var(--textBlack);
+        font-family: 'Space Grotesk', 'Andale Mono';
+        font-size: 20px;
+        font-weight: 400;
+        text-decoration: none;
+      }
+      header .nav-item {
+        margin-left: 20px;
+        margin-right: 20px;
+        color: var(--textBlack);
+        font-family: 'Space Grotesk', 'Andale Mono';
+        font-size: 20px;
+        font-weight: 400;
+        text-decoration: none;
+      }
+      header .nav-menu {
+        justify-content: center;
+        align-items: center;
+      }
+      header .nav-menu div {
+        display: flex;
+        align-items: center;
+      }
+      .theme_toggle {
+        margin-left: 5px;
+      }
+      @media screen and (max-width: 1000px) {
+        header {
+          display: flex;
+          justify-content: space-between;
+        }
+        header > .nav-menu {
+          display: none;
+        }
+        header > nav {
+          display: none;
+        }
+        .theme_toggle {
+          margin-left: 0px;
+          margin-right: 0rem;
+        }
+      }
+      .language-header {
+        display: flex;
+        height: 45px;
+        padding-left: 10px;
+        padding-right: 10px;
+        border-radius: 14px;
+        align-items: center;
+      }
+      .language-header:hover {
+        background-color: var(--hoverOverlayColor);
+      }
+      .language-header select {
+        border: none;
+        cursor: pointer;
+        color: var(--textBlack);
+        text-align: center;
+        font-family: 'Space Grotesk', 'Andale Mono';
+        font-size: 18px;
+        font-weight: 400;
+        background-color: transparent;
+      }
+      .menu-toggle {
+        display: none;
+        padding: 0.7rem;
+        margin-right: 5%;
+        border: unset;
+        border-radius: 8px;
+        outline: unset;
+        align-items: center;
+        color: var(--textBlack);
+        font-size: 1.5rem;
+        background-color: var(--listLogoBackground);
+      }
+      .menu-toggle:hover {
+        background-color: var(--hoverOverlayMenuButton);
+      }
+      .menu-overlay {
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        z-index: 100;
+        padding-top: 7rem;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        row-gap: 4rem;
+        background-color: var(--backgroundFaded);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+      }
+      .menu-overlay nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 2rem;
+        flex-grow: 0;
+      }
+      .menu-overlay nav a {
+        font-size: 2rem;
+      }
+      .menu-overlay .header-actions {
+        display: flex;
+        flex-direction: row;
+      }
+      @media screen and (max-width: 1000px) {
+        header .menu-toggle {
+          display: flex;
+          position: relative;
+          z-index: 101;
+        }
+      }
+      .footer_block {
+        display: flex;
+        padding: 50px 5%;
+        margin-left: 5%;
+        margin-right: 5%;
+        border-top-left-radius: 45px;
+        border-top-right-radius: 45px;
+        flex-direction: column;
+        justify-content: space-between;
+        background-color: var(--primaryColor);
+      }
+      .footer_header {
+        display: flex;
+        margin-bottom: 20px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .footer_body {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: start;
+      }
+      .footer_content_us {
+        display: flex;
+        width: 30%;
+        height: 100%;
+        flex-direction: column;
+        justify-content: space-between;
+        color: white;
+        font-size: 18px;
+        font-weight: 400;
+      }
+      .footer_map {
+        display: flex;
+        width: 65%;
+        height: 230px;
+        padding: 0px;
+        border-radius: 14px;
+        overflow: hidden;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--background292A32);
+      }
+      .footer_map .map {
+        width: 100%;
+        height: 100%;
+        border-radius: 14px;
+        overflow: hidden;
+      }
+      @media screen and (max-width: 1000px) {
+        .footer_block {
+          flex-direction: column;
+          justify-content: space-between;
+          background-color: var(--primaryColor);
+        }
+        .footer_header {
+          flex-direction: column;
+          gap: 20px;
+          text-align: center;
+        }
+        .footer_body {
+          width: 100%;
+          flex-direction: column;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .footer_content_us {
+          width: 100%;
+          align-items: center;
+          text-align: center;
+        }
+        .footer_map {
+          width: 100%;
+          height: 200px;
+          padding: 0px;
+          margin-top: 20px;
+          margin-bottom: 20px;
+        }
+        .map {
+          width: 100%;
+          height: 100%;
+        }
+      }
+      @media screen and (max-width: 600px) {
+        .footer_map {
+          width: 100%;
+          height: 180px;
+          padding: 0px;
+          margin-top: 10px;
+          margin-bottom: 10px;
+        }
+        .map {
+          width: 100%;
+          height: 100%;
+        }
+      }
+      .theme-toggle {
+        display: flex;
+        padding: 0.7rem;
+        border: unset;
+        border-radius: 8px;
+        outline: unset;
+        align-items: center;
+        color: var(--textBlack);
+        background-color: transparent;
+      }
+      .theme-toggle:hover {
+        background-color: var(--hoverOverlayColor);
+      }
+      .career-table-header {
+        display: flex;
+        width: 100%;
+        padding: 16px;
+        margin-bottom: 2px;
+        background: var(--gradientBackground);
+      }
+      .career-table-item {
+        width: 33.33%;
+        text-align: center;
+      }
+      @media screen and (max-width: 600px) {
+        .career-table-item {
+          width: 50%;
+          text-align: center;
+        }
+        #deadline.career-table-item {
+          display: none;
+          visibility: hidden;
+        }
+      }
+      @media screen and (max-width: 400px) {
+        .career-table-item {
+          width: 100%;
+          text-align: center;
+        }
+        #salary.career-table-item {
+          display: none;
+          visibility: hidden;
+        }
+      }
+      h2 {
+        color: #1a73e8;
+        font-size: 2rem;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <!--@app data={"careerJobs":[],"careersErrorMessage":"Failed to load job listings."}-->
+    <!--${}-->
+    <div class="main">
+      <div class="x-page">
+        <header class="x-header">
+          <a class="x-skip" href="#main">Skip to content</a>
+          <div class="x-bar">
+            <a class="x-brand" aria-label="Cross Tech Edu home" href="/"><img alt width="40" height="40" src="/images/x_cross_240.webp"/><span>Cross Tech Edu</span></a>
+            <nav id="site-nav" class="x-nav" aria-label="Main">
+              <a href="/about">About</a>
+              <a href="/#services">Services</a>
+              <a href="/#work">Work</a>
+              <a href="/#learn">Learn</a>
+              <a href="https://www.crosstechedu.com/en/blog/">Blog</a>
+            </nav>
+            <div class="x-tools">
+              <select class="x-lang" aria-label="Language">
+                <option value="en" selected>English</option>
+                <option value="vi">Tiếng Việt</option>
+                <option value="ko">한국어</option>
+                <option value="ja">日本語</option>
+              </select>
+              <button class="theme-toggle" style="visibility: hidden" aria-label="Theme Toggle"><img alt width="24" height="24" src="/images/sun.svg"/></button>
+              <a class="x-btn x-btn-primary x-cta" href="/#contact">Get a quote</a>
+              <button class="x-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+              </button>
+            </div>
+          </div>
+        </header>
+        <main id="main">
+          <section class="x-about-hero">
+            <div class="x-wrap"><h1>Website privacy notice</h1><p class="x-lead">Last updated 25 November 2026</p></div>
+          </section>
+          <section class="x-sec">
+            <div class="x-wrap x-legal-body">
+              <h2>What this website stores</h2>
+              <p>
+                This site sets three cookies, only in your browser: cookie_consent remembers whether you accepted cookies, lang remembers your language, and active-theme remembers light or dark mode. Each lasts one year. The language cookie is only set if you accept.
+              </p>
+              <h2>What we do not do</h2>
+              <p>
+                We do not run analytics or advertising trackers on this site, and we do not collect personal data through it. Fonts are loaded from Google Fonts, which receives your IP address to serve them.
+              </p>
+              <h2>When you contact us</h2>
+              <p>
+                If you email, call or message us on Zalo, we use what you send only to reply and prepare a quote. Ask us at any time to delete it.
+              </p>
+              <h2>Our apps</h2>
+              <p>Each app has its own privacy policy, linked from its store listing.</p>
+              <p>Questions: <a href="mailto:support@crosstechedu.com">support@crosstechedu.com</a></p>
+            </div>
+          </section>
+        </main>
+        <footer class="x-footer">
+          <div class="x-foot">
+            <div class="x-foot-brand">
+              <img alt="Cross Tech Edu logo" width="48" height="48" src="/images/x_cross_240.webp"/>
+              <p>Software and learning products, built in Hanoi.</p>
+              <address>No. 24 - K7, Ciputra Urban Area, Phu Thuong Ward, Tay Ho, Hanoi, Vietnam</address>
+            </div>
+            <nav aria-label="Company">
+              <h2>Company</h2>
+              <ul>
+                <li><a href="/about">About</a></li>
+                <li><a href="/#services">Services</a></li>
+                <li><a href="/#work">Work</a></li>
+                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/gplx/policy">GPLX privacy policy</a></li>
+              </ul>
+            </nav>
+            <nav aria-label="Explore">
+              <h2>Explore</h2>
+              <ul>
+                <li><a href="https://www.crosstechedu.com/en/blog/">Blog</a></li>
+                <li><a href="https://www.crosstechedu.com/en/pricing-sme/">Pricing</a></li>
+                <li><a href="https://www.crosstechedu.com/en/projects/">Our products</a></li>
+                <li><a href="https://www.crosstechedu.com/">crosstechedu.com</a></li>
+              </ul>
+            </nav>
+            <div>
+              <h2>Contact</h2>
+              <ul>
+                <li><a href="mailto:support@crosstechedu.com">support@crosstechedu.com</a></li>
+                <li><a href="tel:+84338305895">+84 338 305 895</a></li>
+                <li><a rel="noopener" href="https://www.facebook.com/profile.php?id=61578180279419">Facebook</a></li>
+                <li><a rel="noopener" href="https://www.linkedin.com/company/cross-tech-edu/">LinkedIn</a></li>
+                <li><a rel="noopener" href="https://x.com/CrossTechEdu">X</a></li>
+                <li><a rel="noopener" href="https://zalo.me/3402955950888745400">Zalo</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="x-legal">
+            <span>© 2026 CROSS TECH &amp; EDU CO., LTD. All rights reserved.</span>
+            <span>Hanoi, Vietnam · working in JST, KST and CET hours</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <!--/@app-->
+  </body>
+</html>

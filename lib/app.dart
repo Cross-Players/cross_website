@@ -7,6 +7,7 @@ import 'package:cross_website/pages/about_new.dart';
 import 'package:cross_website/pages/admin.dart';
 import 'package:cross_website/pages/career_view.dart';
 import 'package:cross_website/pages/policy/gplx_policy.dart';
+import 'package:cross_website/pages/privacy.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 import 'package:jaspr_riverpod/jaspr_riverpod.dart';
@@ -81,6 +82,14 @@ class AppState extends State<App> {
               path: '/adminQuyenAnh',
               title: SeoPages.admin.title,
               builder: (context, state) => const Admin(),
+            ),
+            Route(
+              path: '/privacy',
+              title: SeoPages.privacy.title,
+              settings: const RouteSettings(
+                  changeFreq: ChangeFreq.yearly, priority: 0.3),
+              builder: (context, state) => const _ScrollToTop(
+                  key: ValueKey('/privacy'), child: Privacy()),
             ),
             Route(
               path: '/gplx/policy',

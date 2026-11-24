@@ -33,7 +33,7 @@ void main() async {
   runApp(Document(
     title: siteName,
     lang: 'en',
-    meta: {'theme-color': '#64B6F7'},
+    meta: {'theme-color': '#2F5BFF'},
     styles: [
       css('html, body').styles(
         width: 100.percent,
@@ -59,11 +59,13 @@ void main() async {
       link(
           rel: 'stylesheet',
           href:
-              'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap'),
-      link(rel: 'manifest', href: 'manifest.json'),
-      link(rel: 'icon', href: 'favicon.ico', attributes: {'sizes': '48x48'}),
-      link(rel: 'icon', href: 'icons/cross-192.png', type: 'image/png'),
-      link(rel: 'apple-touch-icon', href: 'icons/apple-touch-icon.png'),
+              'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap'),
+      // Design system for the redesigned pages (`.x-*` classes).
+      link(rel: 'stylesheet', href: '/styles/site.css'),
+      link(rel: 'manifest', href: '/manifest.json'),
+      link(rel: 'icon', href: '/favicon.ico', attributes: {'sizes': '48x48'}),
+      link(rel: 'icon', href: '/icons/cross-192.png', type: 'image/png'),
+      link(rel: 'apple-touch-icon', href: '/icons/apple-touch-icon.png'),
     ],
     body: App(
       careerJobs: careerJobs,

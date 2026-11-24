@@ -1,0 +1,20 @@
+# Cross Tech Edu
+
+> Cross Tech Edu (CROSS TECH & EDU CO., LTD) is a software development and EdTech company in Hanoi, Vietnam. It builds web apps, mobile apps, backends and AI tools for businesses and schools in Vietnam, Japan, Korea and Europe, and makes its own learning apps.
+
+- Dedicated developers from 300 USD per developer per month; PM and QA included from three developers.
+- Delivery in two-week sprints, 12-month code warranty, no minimum contract term (15 days' notice).
+- Clients and partners include Vingroup (VinWonders), GMO ReTech, Zuellig Pharma (EZ Rx), Prudential Vietnam, Twendee Soft, JVB Corp, ITED, VFast Soft and Bfast VN.
+- Contact: support@crosstechedu.com, +84 338 305 895.
+
+## Pages
+
+- [Home](https://www.crosstechedu.site/): services, client work, own learning products, process, FAQ
+- [About](https://www.crosstechedu.site/about): company story, vision, mission and team
+- [Privacy](https://www.crosstechedu.site/privacy): website cookies and data handling
+
+## Related
+
+- [Price list (English)](https://www.crosstechedu.com/en/pricing-sme/)
+- [Blog: AI and technology guides for small business](https://www.crosstechedu.com/en/blog/)
+- [Own products: GPLX, FamHub, FaceFind, Plant Trees](https://www.crosstechedu.com/en/projects/)

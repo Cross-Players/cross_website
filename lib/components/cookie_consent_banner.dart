@@ -82,7 +82,7 @@ class CookieConsentBanner extends StatelessComponent {
                       ]),
                   SizeBoxComponent(width: 5),
                   a(
-                    href: '/privacy-policy',
+                    href: '/privacy',
                     styles: Styles(
                       raw: {
                         'color': accentColor.value,

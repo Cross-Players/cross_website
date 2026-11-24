@@ -85,7 +85,13 @@ class ThemeToggleState extends State<ThemeToggle> {
             ? Styles(visibility: Visibility.hidden)
             : Styles(fontSize: 30.px),
         // styles: Styles(fontSize: 30.px),
-        [img(alt: '', src: isDark ? 'images/moon.svg' : 'images/sun.svg')],
+        [
+          img(
+              alt: '',
+              src: isDark ? '/images/moon.svg' : '/images/sun.svg',
+              width: 24,
+              height: 24)
+        ],
       ),
     ]);
   }
