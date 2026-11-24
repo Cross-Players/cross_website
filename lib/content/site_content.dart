@@ -18,7 +18,7 @@ String tx(L text, String lang) => lang == 'vi' ? text.vi : text.en;
 const sisterSite = blogSiteUrl;
 
 abstract final class Contact {
-  static const email = 'support@crosstechedu.com';
+  static const email = 'contact@crosstechedu.com';
   static const phoneDisplay = '+84 338 305 895';
   static const phoneE164 = '+84338305895';
   static const zalo = 'https://zalo.me/3402955950888745400';

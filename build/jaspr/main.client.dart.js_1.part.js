@@ -2462,7 +2462,7 @@ t=m.$2(A.a9(C.aj,n),A.a9(C.J,n))
 s=A.a9(C.c5,n)
 o=A.rL(B.a([w,A.bf(B.a([v,t,m.$2(s,u?"https://www.crosstechedu.com/projects/":"https://www.crosstechedu.com/en/projects/"),m.$2("crosstechedu.com","https://www.crosstechedu.com/")],l),p,p)],l),o,p,p)
 w=A.ay(B.a([new B.h(A.a9(C.c0,n),p)],l),p,p)
-v=B.a([m.$2("support@crosstechedu.com","mailto:support@crosstechedu.com"),m.$2("+84 338 305 895","tel:+84338305895")],l)
+v=B.a([m.$2("contact@crosstechedu.com","mailto:contact@crosstechedu.com"),m.$2("+84 338 305 895","tel:+84338305895")],l)
 for(r=0;r<4;++r){q=C.a9[r]
 v.push(m.$3$external(q.a,q.b,!0))}return new A.lZ("x-footer",B.a([new A.k(p,"x-foot",p,p,p,B.a([new A.k(p,"x-foot-brand",p,p,p,k,p),j,o,new A.k(p,p,p,p,p,B.a([w,A.bf(v,p,p)],l),p)],l),p),new A.k(p,"x-legal",p,p,p,B.a([A.dd(B.a([new B.h("\xa9 "+A.hv(new A.bp(Date.now(),0,!1))+" "+A.a9(C.cb,n)+". "+A.a9(C.eb,n),p)],l),p,p),A.dd(B.a([new B.h(A.a9(C.cM,n),p)],l),p,p)],l),p)],l),p)}}
 A.ff.prototype={
@@ -2534,7 +2534,7 @@ for(t=0;t<3;++t){l=C.a6[t]
 p.push(new A.aD(k,k,B.a([new A.bJ(A.wx(l,e),k,k,"x-guide",k,k,k,B.a([new A.cf("",1200,675,C.m,l.a[0],k,k),new A.ce(k,B.a([new B.h(A.ww(l,e),k)],a1),k)],a1),k)],a1),k))}r=A.aG(B.a([new A.k(k,i,k,k,k,B.a([new A.k(k,h,k,k,k,q,k),A.bf(p,"x-guides",k)],a1),k)],a1),r,j,k,k)
 f=B.m(["aria-labelledby","contact-title"],f,f)
 q=B.a([A.ay(B.a([new B.h(d.$1(C.ag),k)],a1),"contact-title",k),A.a0(B.a([new B.h(d.$1(C.al),k)],a1),k,k,k)],a1)
-p=A.eE(B.a([A.aq(B.a([new A.k(k,k,k,k,k,B.a([A.dd(B.a([new B.h(d.$1(C.at),k)],a1),k,k),A.dT(B.a([new B.h("support@crosstechedu.com",k)],a1))],a1),k)],a1),k,g,k,"mailto:support@crosstechedu.com",k,k,k)],a1),k,k)
+p=A.eE(B.a([A.aq(B.a([new A.k(k,k,k,k,k,B.a([A.dd(B.a([new B.h(d.$1(C.at),k)],a1),k,k),A.dT(B.a([new B.h("contact@crosstechedu.com",k)],a1))],a1),k)],a1),k,g,k,"mailto:contact@crosstechedu.com",k,k,k)],a1),k,k)
 o=A.a9(C.J,e)
 return new A.k(k,"x-page",k,k,k,B.a([C.bV,C.L,A.tQ(B.a([a0,w,v,u,s,r,A.aG(B.a([new A.k(k,"x-wrap x-contact-grid",k,k,k,B.a([new A.k(k,k,k,k,k,q,k),A.bf(B.a([p,A.eE(B.a([A.aq(B.a([new A.k(k,k,k,k,k,B.a([A.dd(B.a([new B.h(d.$1(C.aj),k)],a1),k,k),A.dT(B.a([new B.h(d.$1(C.as),k)],a1))],a1),k)],a1),k,g,k,o,k,k,k)],a1),k,k)],a1),"x-channels",k)],a1),k)],a1),f,"x-sec x-contact","contact",k)],a1),"main"),C.K],a1),k)},
 eJ(d,e,f){var w=null,v=x.i,u=A.m1(B.a([new B.h(d,w)],v),w),t=f?"x-value-quote":w
@@ -2583,7 +2583,7 @@ w=A.aG(B.a([new A.k(o,"x-wrap",o,o,o,B.a([new A.k(o,"x-price",o,o,o,B.a([new A.k
 s=p.iP(k)
 t=B.m(["aria-labelledby","contact-title"],m,m)
 u=B.a([A.ay(B.a([new B.h(k.$1(C.ag),o)],v),"contact-title",o),A.a0(B.a([new B.h(k.$1(C.al),o)],v),o,o,o),A.a0(B.a([new B.h(k.$1(C.d2),o)],v),o,"x-hours",o)],v)
-r=A.eE(B.a([A.aq(B.a([new A.k(o,o,o,o,o,B.a([A.dd(B.a([new B.h(k.$1(C.at),o)],v),o,o),A.dT(B.a([new B.h("support@crosstechedu.com",o)],v))],v),o)],v),o,n,o,"mailto:support@crosstechedu.com",o,o,o)],v),o,o)
+r=A.eE(B.a([A.aq(B.a([new A.k(o,o,o,o,o,B.a([A.dd(B.a([new B.h(k.$1(C.at),o)],v),o,o),A.dT(B.a([new B.h("contact@crosstechedu.com",o)],v))],v),o)],v),o,n,o,"mailto:contact@crosstechedu.com",o,o,o)],v),o,o)
 q=A.eE(B.a([A.aq(B.a([new A.k(o,o,o,o,o,B.a([A.dd(B.a([new B.h(k.$1(C.dA),o)],v),o,o),A.dT(B.a([new B.h("+84 338 305 895",o)],v))],v),o)],v),o,n,o,"tel:+84338305895",o,o,o)],v),o,o)
 m=B.m(["rel","noopener"],m,m)
 return new A.k(o,"x-page",o,o,o,B.a([C.bR,C.b_,C.L,A.tQ(B.a([j,i,h,g,f,e,d,a0,w,s,A.aG(B.a([new A.k(o,"x-wrap x-contact-grid",o,o,o,B.a([new A.k(o,o,o,o,o,u,o),A.bf(B.a([r,q,A.eE(B.a([A.aq(B.a([new A.k(o,o,o,o,o,B.a([A.dd(B.a([new B.h("Zalo",o)],v),o,o),A.dT(B.a([new B.h(k.$1(C.dn),o)],v))],v),o),A.cg(k.$1(C.c7),72,C.m,"/images/zalo-qr.png",o,72)],v),m,n,o,"https://zalo.me/3402955950888745400",o,o,C.t)],v),o,o)],v),"x-channels",o)],v),o)],v),t,"x-sec x-contact","contact",o)],v),"main"),C.K],v),o)},
@@ -2752,7 +2752,7 @@ return new A.k(v,v,u,v,v,s,v)}}
 A.kf.prototype={
 A(d){var w,v,u=null,t=new A.o5(A.cT(d,$.bL(),x.N)),s=x.i,r=A.aG(B.a([new A.k(u,"x-wrap",u,u,u,B.a([A.rw(B.a([new B.h(t.$1(C.cZ),u)],s),u,u),A.a0(B.a([new B.h(t.$1(C.e6),u)],s),u,"x-lead",u)],s),u)],s),u,"x-about-hero",u,u),q=B.a([],s)
 for(w=0;w<4;++w){v=C.bv[w]
-D.b.q(q,B.a([new A.iU(u,u,B.a([new B.h(t.$1(v.b),u)],s),u),new A.bx(u,u,u,B.a([new B.h(t.$1(v.a),u)],s),u)],s))}q.push(A.a0(B.a([new B.h(B.o(t.$1(C.cj))+": ",u),A.aq(B.a([new B.h("support@crosstechedu.com",u)],s),u,u,u,"mailto:support@crosstechedu.com",u,u,u)],s),u,u,u))
+D.b.q(q,B.a([new A.iU(u,u,B.a([new B.h(t.$1(v.b),u)],s),u),new A.bx(u,u,u,B.a([new B.h(t.$1(v.a),u)],s),u)],s))}q.push(A.a0(B.a([new B.h(B.o(t.$1(C.cj))+": ",u),A.aq(B.a([new B.h("contact@crosstechedu.com",u)],s),u,u,u,"mailto:contact@crosstechedu.com",u,u,u)],s),u,u,u))
 return new A.k(u,"x-page",u,u,u,B.a([C.bT,C.L,A.tQ(B.a([r,A.aG(B.a([new A.k(u,"x-wrap x-legal-body",u,u,u,q,u)],s),u,"x-sec",u,u)],s),"main"),C.K],s),u)}}
 A.mU.prototype={
 io(d){var w=this,v=w.w
@@ -7172,7 +7172,7 @@ return u})
 w($,"Dg","u5",()=>{var u,t=x.s,s=B.a(["Organization","ProfessionalService"],t),r=B.a(["Cross Technology and Education","CROSS TECH & EDU"],t),q=x.N,p=B.m(["@type","PostalAddress","streetAddress","No. 24 - K7, Ciputra Urban Area, Phu Thuong Ward","addressLocality","Hanoi","addressCountry","VN"],q,q),o=B.a(["VN","JP","KR","EU"],t),n=B.a(["Software development","Mobile app development","Web development","Educational technology","E-learning platforms","Artificial intelligence","Retrieval-augmented generation"],t),m=B.m(["@type","Person","name","Nguyen Quyen Anh"],q,q)
 t=B.a(["https://www.crosstechedu.com/"],t)
 for(u=0;u<4;++u)t.push(C.a9[u].b)
-return B.m(["@type",s,"@id",y.e,"name","Cross Tech Edu","legalName","CROSS TECH & EDU CO., LTD.","alternateName",r,"url","https://www.crosstechedu.site/","logo","https://www.crosstechedu.site/icons/cross-512.png","image",y.E,"description",y.k,"email","support@crosstechedu.com","telephone","+84338305895","priceRange","$","address",p,"areaServed",o,"knowsAbout",n,"founder",m,"sameAs",t],q,x.K)})
+return B.m(["@type",s,"@id",y.e,"name","Cross Tech Edu","legalName","CROSS TECH & EDU CO., LTD.","alternateName",r,"url","https://www.crosstechedu.site/","logo","https://www.crosstechedu.site/icons/cross-512.png","image",y.E,"description",y.k,"email","contact@crosstechedu.com","telephone","+84338305895","priceRange","$","address",p,"areaServed",o,"knowsAbout",n,"founder",m,"sameAs",t],q,x.K)})
 w($,"De","xC",()=>{var u,t,s,r,q,p="https://schema.org",o="https://www.crosstechedu.site/",n=y.e,m="https://www.crosstechedu.site/about",l=$.u5(),k=x.N,j=x.K,i=B.m(["@type","WebPage","@id","https://www.crosstechedu.site/#webpage","url",o,"name",y.u,"isPartOf",B.m(["@id","https://www.crosstechedu.site/#website"],k,k),"about",B.m(["@id",n],k,k),"inLanguage","en"],k,j),h=B.a6("r<B<b,l>>"),g=B.a([],h)
 for(u=A.yz(C.a7,0,B.a6("+body,stack,title(+en,vi(b,b),b,+en,vi(b,b))")).gu(0);u.k();){t=u.gp()
 s=t.b
@@ -7227,5 +7227,5 @@ w($,"CI","xf",()=>{var u,t=J.uD(256,x.N)
 for(u=0;u<256;++u)t[u]=D.a.cO(D.d.ei(u,16),2,"0")
 return t})
 w($,"Cc","wZ",()=>$.x3())})()};
-(a=>{a["/rx30dGLIV2HbxD/QXW7eO4BdLE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["vgsKJV75VJLzVG9FouDBEC8HK/4="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.client.dart.js_1.part.js.map
