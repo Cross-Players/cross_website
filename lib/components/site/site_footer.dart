@@ -43,8 +43,7 @@ class SiteFooter extends StatelessComponent {
           ul([
             link(blogLabel(lang), blogUrl(lang)),
             link(tx(FooterText.pricing, lang), tx(PricingText.url, lang)),
-            link(tx(FooterText.products, lang),
-                lang == 'vi' ? '$sisterSite/projects/' : '$sisterSite/en/projects/'),
+            link(tx(FooterText.products, lang), to('/products')),
             link('crosstechedu.com', '$sisterSite/'),
           ]),
         ]),

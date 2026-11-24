@@ -18,7 +18,7 @@ typedef SeoPage = ({
 });
 
 /// Pages that exist in every site language, keyed by English path.
-const translatedPaths = ['/', '/about', '/privacy'];
+const translatedPaths = ['/', '/products', '/about', '/privacy'];
 
 typedef _Meta = ({String title, String description});
 
@@ -45,6 +45,30 @@ const _meta = <String, Map<String, _Meta>>{
       title: 'Cross Tech Edu | 베트남 소프트웨어 개발·에듀테크 회사',
       description: '하노이의 소프트웨어 개발사. 기업과 학교를 위한 웹 앱, 모바일 '
           '앱, AI 도구, 학습 플랫폼을 만듭니다. 개발자 월 300달러부터.',
+    ),
+  },
+  '/products': {
+    'en': (
+      title: 'Our Products: Learning, Family and Web Apps | Cross Tech Edu',
+      description: 'Apps built and run by Cross Tech Edu: GPLX driving theory, '
+          'Fast Notes, FamHub, Gia Phả Việt family tree, Jobs Analysis, Random '
+          'Ăn, Punch Calm and more.',
+    ),
+    'vi': (
+      title: 'Sản phẩm tự phát triển | Cross Tech Edu',
+      description: 'Ứng dụng do Cross Tech Edu tự xây dựng và vận hành: ôn thi '
+          'GPLX, Fast Notes, FamHub, Gia Phả Việt, Jobs Analysis, Random Ăn, '
+          'Punch Calm và nhiều hơn nữa.',
+    ),
+    'ja': (
+      title: '自社製品｜学習・家族・Webアプリ｜Cross Tech Edu',
+      description: 'Cross Tech Eduが開発・運営するアプリ：運転免許学科対策GPLX、'
+          'Fast Notes、FamHub、家系図Gia Phả Việt、Jobs Analysisなど。',
+    ),
+    'ko': (
+      title: '자체 제품: 학습·가족·웹 앱 | Cross Tech Edu',
+      description: 'Cross Tech Edu가 직접 만들고 운영하는 앱: 운전면허 이론 GPLX, '
+          'Fast Notes, FamHub, 가계도 Gia Phả Việt, Jobs Analysis 등.',
     ),
   },
   '/about': {
@@ -336,6 +360,43 @@ String? _jsonLd(String enPath, String lang) {
             'name': title,
             'about': {'@id': _orgId},
             'inLanguage': lang,
+          },
+          breadcrumb,
+        ],
+      }),
+    '/products' => jsonEncode({
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'CollectionPage',
+            '@id': '$url#webpage',
+            'url': url,
+            'name': title,
+            'about': {'@id': _orgId},
+            'inLanguage': lang,
+            'mainEntity': {
+              '@type': 'ItemList',
+              'itemListElement': [
+                for (final (i, p) in ownProducts.indexed)
+                  {
+                    '@type': 'ListItem',
+                    'position': i + 1,
+                    'item': {
+                      '@type': 'SoftwareApplication',
+                      'name': p.name,
+                      'description': t(p.body),
+                      'url': p.url,
+                      'image': '$siteUrl${p.cover}',
+                      'applicationCategory': p.status == onAppStore
+                          ? 'MobileApplication'
+                          : 'WebApplication',
+                      'operatingSystem':
+                          p.status == onAppStore ? 'iOS' : 'Web browser',
+                      'author': {'@id': _orgId},
+                    },
+                  },
+              ],
+            },
           },
           breadcrumb,
         ],

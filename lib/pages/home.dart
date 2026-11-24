@@ -1,4 +1,5 @@
 import 'package:cross_website/components/seo.dart';
+import 'package:cross_website/components/site/product_list.dart';
 import 'package:cross_website/components/site/site_cookie_banner.dart';
 import 'package:cross_website/components/site/site_footer.dart';
 import 'package:cross_website/components/site/site_header.dart';
@@ -31,7 +32,7 @@ class Home extends StatelessComponent {
         _cross(t),
         _services(t),
         _work(t),
-        _learn(t),
+        _learn(t, lang),
         _guides(t, lang),
         _process(t),
         _pricing(t),
@@ -180,33 +181,19 @@ class Home extends StatelessComponent {
     ]);
   }
 
-  Component _learn(String Function(L) t) {
+  Component _learn(String Function(L) t, String lang) {
     return section(id: 'learn', classes: 'x-sec x-learn', attributes: {'aria-labelledby': 'learn-title'}, [
       div(classes: 'x-wrap', [
         div(classes: 'x-head', [
           h2(id: 'learn-title', [Component.text(t(LearnText.title))]),
           p([Component.text(t(LearnText.intro))]),
         ]),
-        ul(classes: 'x-products', [
-          for (final p0 in ownProducts)
-            li([
-              a(classes: 'x-product', href: p0.url, [
-                img(
-                  src: p0.cover,
-                  alt: '${p0.name}: ${t(p0.tagline)}',
-                  width: 1200,
-                  height: 630,
-                  loading: MediaLoading.lazy,
-                ),
-                div(classes: 'x-product-top', [
-                  h3([Component.text(p0.name)]),
-                  span(classes: 'x-status', [Component.text(t(p0.status))]),
-                ]),
-                p(classes: 'x-tagline', [Component.text(t(p0.tagline))]),
-                p([Component.text(t(p0.body))]),
-              ]),
-            ]),
-        ]),
+        ProductList(products: ownProducts.take(homeProductCount).toList(), lang: lang),
+        a(
+          classes: 'x-btn x-btn-light x-more',
+          href: localPath('/products', lang),
+          [Component.text('${t(LearnText.all)} (${ownProducts.length})')],
+        ),
       ]),
     ]);
   }

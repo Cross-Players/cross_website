@@ -40,7 +40,7 @@ class _SiteHeaderState extends State<SiteHeader> {
       (label: t(NavText.about), href: to('/about')),
       (label: t(NavText.services), href: to('/#services')),
       (label: t(NavText.work), href: to('/#work')),
-      (label: t(NavText.learn), href: to('/#learn')),
+      (label: t(NavText.learn), href: to('/products')),
       (label: blogLabel(lang), href: blogUrl(lang)),
     ];
 

@@ -48,7 +48,7 @@ A.aF.prototype={
 aG(){return new A.eB()}}
 A.eB.prototype={
 cn(){if(this.d)this.a_(new A.hn(this))},
-v(a0){var x,w,v,u,t,s,r,q=this,p=null,o=q.a.c,n=new A.hr(o),m=new A.hs(o),l=n.$1(C.a0),k=m.$1("/about"),j=n.$1(C.a5),i=m.$1("/#services"),h=n.$1(C.a3),g=m.$1("/#work"),f=n.$1(C.a6),e=m.$1("/#learn"),d=C.N.n(0,o)
+v(a0){var x,w,v,u,t,s,r,q=this,p=null,o=q.a.c,n=new A.hr(o),m=new A.hs(o),l=n.$1(C.a0),k=m.$1("/about"),j=n.$1(C.a5),i=m.$1("/#services"),h=n.$1(C.a3),g=m.$1("/#work"),f=n.$1(C.a6),e=m.$1("/products"),d=C.N.n(0,o)
 if(d==null)d="Blog"
 x=o==="vi"?"https://www.crosstechedu.com/blog/":"https://www.crosstechedu.com/en/blog/"
 w=[new B.aM(k,l),new B.aM(i,j),new B.aM(g,h),new B.aM(e,f),new B.aM(x,d)]
@@ -160,5 +160,5 @@ C.a5=new B.P(["Services","\u30b5\u30fc\u30d3\u30b9","\uc11c\ube44\uc2a4","D\u1ec
 C.a6=new B.P(["Products","\u81ea\u793e\u88fd\u54c1","\uc790\uccb4 \uc81c\ud488","S\u1ea3n ph\u1ea9m"])
 C.a7=new B.P(["Menu","\u30e1\u30cb\u30e5\u30fc","\uba54\ub274","Menu"])
 C.aa=new A.bH(null)})()};
-(a=>{a["nbCdMX7cRSORMU0sZriztKF/WAk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["sf2HAmHj/9U5E95Ce61rG0Yeruw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.client.dart.js_5.part.js.map

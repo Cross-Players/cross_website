@@ -6,6 +6,7 @@ import 'package:cross_website/pages/careers.dart';
 import 'package:cross_website/pages/policy/gplx_policy.dart';
 import 'package:cross_website/content/site_content.dart';
 import 'package:cross_website/pages/privacy.dart';
+import 'package:cross_website/pages/products.dart';
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 import 'package:jaspr_router/jaspr_router.dart';
@@ -29,6 +30,7 @@ class App extends StatelessComponent {
     Component pageFor(String enPath, String lang) => switch (enPath) {
           '/' => Home(lang: lang),
           '/about' => AboutNew(lang: lang),
+          '/products' => Products(lang: lang),
           _ => Privacy(lang: lang),
         };
 
@@ -47,7 +49,7 @@ class App extends StatelessComponent {
                       : ChangeFreq.monthly,
                   priority: switch (enPath) {
                     '/' => 1.0,
-                    '/about' => 0.8,
+                    '/about' || '/products' => 0.8,
                     _ => 0.3,
                   },
                 ),

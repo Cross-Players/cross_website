@@ -397,6 +397,45 @@ abstract final class LearnText {
         '직접 설계·개발·운영하며 실제 사용자에게서 배웁니다.',
   );
   static const L details = (en: 'Read more', vi: 'Xem chi tiết', ja: '詳しく見る', ko: '자세히 보기');
+  static const L all = (en: 'See all products', vi: 'Xem tất cả sản phẩm', ja: 'すべての製品を見る', ko: '모든 제품 보기');
+}
+
+/// How many products the home page shows before linking to /products.
+const homeProductCount = 6;
+
+abstract final class ProductsPageText {
+  static const L kicker = (en: 'Products by Cross Tech Edu', vi: 'Sản phẩm của Cross Tech Edu', ja: 'Cross Tech Eduの自社製品', ko: 'Cross Tech Edu의 자체 제품');
+  static const L title = (
+    en: 'Apps we design, build and run ourselves.',
+    vi: 'Những ứng dụng chúng tôi tự thiết kế, xây dựng và vận hành.',
+    ja: '自分たちで設計し、開発し、運営しているアプリ。',
+    ko: '직접 설계하고, 개발하고, 운영하는 앱.',
+  );
+  static const L lead = (
+    en: 'From learning tools and family apps to everyday web apps, each one '
+        'was designed and coded by our own team in Hanoi. Open any of them, '
+        'and if you need something similar, tell us about it.',
+    vi: 'Từ công cụ học tập, ứng dụng gia đình đến web app dùng hằng ngày, mỗi '
+        'sản phẩm đều do chính đội ngũ của chúng tôi tại Hà Nội thiết kế và lập '
+        'trình. Mở thử bất kỳ sản phẩm nào, và nếu bạn cần một ứng dụng tương tự, '
+        'hãy trao đổi với chúng tôi.',
+    ja: '学習ツールや家族向けアプリから日常で使えるWebアプリまで、すべてハノイの'
+        '自社チームが設計・開発しました。気軽に試してみて、似たものが必要なら'
+        'ご相談ください。',
+    ko: '학습 도구와 가족 앱부터 일상에서 쓰는 웹 앱까지, 모두 하노이의 저희 팀이 '
+        '직접 설계하고 개발했습니다. 직접 써 보시고, 비슷한 것이 필요하면 '
+        '알려 주세요.',
+  );
+  static const L listTitle = (en: 'All products', vi: 'Tất cả sản phẩm', ja: '製品一覧', ko: '전체 제품');
+  static const L countLabel = (en: 'products', vi: 'sản phẩm', ja: '製品', ko: '개 제품');
+  static const L storeLabel = (en: 'on the App Store', vi: 'trên App Store', ja: 'App Storeで配信', ko: 'App Store 출시');
+  static const L webLabel = (en: 'live on the web', vi: 'đang chạy trên web', ja: 'Webで公開中', ko: '웹에서 이용 가능');
+  static const L contactTitle = (
+    en: 'Need an app like one of these?',
+    vi: 'Bạn cần một ứng dụng như thế này?',
+    ja: 'このようなアプリが必要ですか？',
+    ko: '이런 앱이 필요하신가요?',
+  );
 }
 
 typedef OwnProduct = ({
@@ -408,8 +447,8 @@ typedef OwnProduct = ({
   String url,
 });
 
-const L _onAppStore = (en: 'On the App Store', vi: 'Đã có trên App Store', ja: 'App Storeで配信中', ko: 'App Store 출시');
-const L _onWeb = (en: 'Live on the web', vi: 'Đang chạy trên web', ja: 'Webで公開中', ko: '웹에서 이용 가능');
+const L onAppStore = (en: 'On the App Store', vi: 'Đã có trên App Store', ja: 'App Storeで配信中', ko: 'App Store 출시');
+const L onWeb = (en: 'Live on the web', vi: 'Đang chạy trên web', ja: 'Webで公開中', ko: '웹에서 이용 가능');
 
 const ownProducts = <OwnProduct>[
   (
@@ -417,23 +456,47 @@ const ownProducts = <OwnProduct>[
     cover: '/images/products/gplx.webp',
     tagline: (en: 'Vietnam driving theory test prep', vi: 'Ôn thi lý thuyết lái xe', ja: 'ベトナム運転免許の学科試験対策', ko: '베트남 운전면허 이론 시험 대비'),
     body: (en: '600 questions across 15 licence classes, timed mock tests, road signs and memory tips. Free, with no ads.', vi: '600 câu hỏi cho 15 hạng bằng, thi thử tính giờ, biển báo và mẹo ghi nhớ. Miễn phí, không quảng cáo.', ja: '15種類の免許区分に対応した600問、時間制限付き模擬試験、道路標識、暗記のコツ。無料・広告なし。', ko: '15개 면허 등급의 600문항, 시간 제한 모의고사, 도로 표지판, 암기 팁. 무료, 광고 없음.'),
-    status: _onAppStore,
+    status: onAppStore,
     url: '$sisterSite/projects/gplx/',
+  ),
+  (
+    name: 'Fast Notes',
+    cover: '/images/products/fast-notes.webp',
+    tagline: (en: 'Paste a message, get the appointment', vi: 'Dán tin nhắn, ra lịch hẹn', ja: 'メッセージを貼るだけで予定に', ko: '메시지를 붙여 넣으면 일정으로'),
+    body: (en: 'Paste a chat message, snap a notice or say a sentence. Fast Notes pulls out events, reminders, notes and phone numbers, including lunar dates, and adds them to your calendar and contacts. The AI runs on your phone, offline.', vi: 'Dán tin nhắn Zalo, Messenger, chụp tờ thông báo hoặc nói một câu. Fast Notes tách ra lịch hẹn, lời nhắc, ghi chú, số điện thoại, hiểu cả âm lịch, rồi thêm vào Lịch và Danh bạ. AI chạy ngay trên máy, không cần mạng.', ja: 'チャットのメッセージを貼る、お知らせを撮る、または話しかけるだけ。予定、リマインダー、メモ、電話番号を旧暦も含めて抜き出し、カレンダーと連絡先に追加します。AIは端末上でオフライン動作。', ko: '채팅 메시지를 붙여 넣거나, 안내문을 찍거나, 한 문장을 말하면 됩니다. 일정, 알림, 메모, 전화번호를 음력까지 인식해 캘린더와 연락처에 추가합니다. AI는 기기에서 오프라인으로 작동합니다.'),
+    status: onAppStore,
+    url: 'https://apps.apple.com/ca/app/fast-notes-ai-notes-events/id6832430862',
   ),
   (
     name: 'FamHub',
     cover: '/images/products/famhub.webp',
     tagline: (en: 'Know your kids got there safely', vi: 'Biết con đã đến nơi an toàn', ja: '子どもの無事な到着がわかる', ko: '아이가 안전하게 도착했는지 확인'),
     body: (en: 'Alerts when a child reaches school or leaves home, live location when shared, and to-dos the family keeps together.', vi: 'Báo khi con đến trường hoặc rời nhà, vị trí trực tiếp khi con chia sẻ, và việc cần làm chung cả nhà.', ja: '子どもが学校に着いた・家を出たときに通知。共有時はリアルタイムの位置情報、家族で使うToDoも。', ko: '아이가 학교에 도착하거나 집을 나서면 알림, 공유 시 실시간 위치, 가족이 함께 쓰는 할 일 목록.'),
-    status: _onAppStore,
+    status: onAppStore,
     url: '$sisterSite/projects/fam-hub/',
+  ),
+  (
+    name: 'Gia Phả Việt',
+    cover: '/images/products/giaphaviet.webp',
+    tagline: (en: 'Your family tree, Vietnamese style', vi: 'Gia phả dòng họ, theo cách người Việt', ja: 'ベトナム式の家系図アプリ', ko: '베트남식 가계도 앱'),
+    body: (en: 'Record a family tree across many generations, get reminders for death anniversaries by the lunar calendar, look up how relatives address each other, and keep the family\'s records in one place.', vi: 'Ghi chép cây gia phả nhiều đời, nhắc ngày giỗ theo âm lịch, tra cứu cách xưng hô và lưu phả ký, tộc ước của dòng họ, tất cả trong một ứng dụng.', ja: '何世代にもわたる家系図を記録し、旧暦の命日をお知らせ。親族の呼び方を調べ、一族の記録もまとめて保管できます。', ko: '여러 세대의 가계도를 기록하고, 음력 기일을 알려 주며, 친척 간 호칭을 찾아보고, 집안의 기록을 한곳에 보관합니다.'),
+    status: onWeb,
+    url: 'https://giaphaviet.crosstechedu.com/',
+  ),
+  (
+    name: 'Jobs Analysis',
+    cover: '/images/products/jobs-analysis.webp',
+    tagline: (en: 'Vietnam\'s IT job market at a glance', vi: 'Thị trường tuyển dụng IT trong một màn hình', ja: 'ベトナムのIT求人市場をひと目で', ko: '베트남 IT 채용 시장을 한눈에'),
+    body: (en: 'A live dashboard of open IT jobs in Hanoi, Da Nang and Ho Chi Minh City: median salaries, the mix of roles, the most requested skills and the companies hiring, filterable by city and level.', vi: 'Bảng phân tích tin tuyển dụng IT đang mở tại Hà Nội, Đà Nẵng, TP.HCM: lương trung vị, cơ cấu nhóm nghề, kỹ năng được nhắc nhiều và các công ty đang tuyển, lọc theo thành phố và cấp bậc.', ja: 'ハノイ、ダナン、ホーチミン市で募集中のIT求人のダッシュボード。給与の中央値、職種の構成、求められるスキル、採用中の企業を、都市とレベルで絞り込めます。', ko: '하노이, 다낭, 호찌민시의 IT 채용 공고 대시보드. 급여 중앙값, 직군 구성, 많이 요구되는 기술, 채용 중인 회사를 도시와 직급별로 볼 수 있습니다.'),
+    status: onWeb,
+    url: 'https://jobs-analysis.crosstechedu.com/overview',
   ),
   (
     name: 'Random Ăn',
     cover: '/images/products/random-an.webp',
     tagline: (en: 'Can\'t decide what to eat? Spin the wheel', vi: 'Hôm nay ăn gì? Để vòng quay quyết định', ja: '何を食べるか迷ったらルーレットで', ko: '뭐 먹을지 고민될 땐 룰렛으로'),
     body: (en: 'Finds places to eat or drink within 1–5 km, filters by rating, recent reviews and opening hours, then spins a wheel to pick one.', vi: 'Tìm quán ăn, quán nước trong bán kính 1–5 km, lọc theo điểm review, review gần đây và giờ mở cửa, rồi quay vòng để chọn một quán.', ja: '半径1〜5kmの飲食店を探し、評価・最近のレビュー・営業時間で絞り込み、ルーレットで1軒を選びます。', ko: '반경 1~5km의 식당·카페를 찾아 평점, 최근 리뷰, 영업 시간으로 거른 뒤 룰렛으로 한 곳을 골라 줍니다.'),
-    status: _onWeb,
+    status: onWeb,
     url: 'https://random-an.crosstechedu.com/',
   ),
   (
@@ -441,7 +504,7 @@ const ownProducts = <OwnProduct>[
     cover: '/images/products/punch-calm.webp',
     tagline: (en: 'Punch the stress away in one minute', vi: 'Đấm một phút cho nhẹ lòng', ja: '1分間パンチでストレス発散', ko: '1분 펀치로 스트레스 해소'),
     body: (en: 'A browser game: punch opponents that pop out of boxes, with your real hands through the camera or with a mouse. Camera images stay on your device.', vi: 'Game trên trình duyệt: đấm đối thủ bật ra từ hộp bằng tay thật qua camera hoặc bằng chuột. Hình ảnh camera chỉ xử lý trên máy bạn.', ja: '箱から飛び出す相手を、カメラ越しの本物の手かマウスでパンチするブラウザゲーム。カメラ映像は端末内だけで処理されます。', ko: '상자에서 튀어나오는 상대를 카메라 앞 실제 손이나 마우스로 치는 브라우저 게임. 카메라 영상은 기기 안에서만 처리됩니다.'),
-    status: _onWeb,
+    status: onWeb,
     url: 'https://punch-calm.crosstechedu.com/',
   ),
   (
