@@ -1,6 +1,7 @@
-/// The company blog lives on the sister site www.crosstechedu.com (Vietnamese
-/// at /blog/, English at /en/blog/). These links are the backlinks from this
-/// site to it.
+/// The small-business AI guides live on the sister site www.crosstechedu.com
+/// (Vietnamese at /blog/, English at /en/blog/). These links are the
+/// backlinks from this site to them. This site's own blog is at /blog
+/// (posts in content/blog/); the header and footer Blog links point there.
 ///
 /// The strings are kept here rather than in lib/locales/translations.csv,
 /// because that CSV is overwritten from Google Sheets by

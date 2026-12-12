@@ -41,7 +41,7 @@ class SiteFooter extends StatelessComponent {
         nav(attributes: {'aria-label': tx(FooterText.explore, lang)}, [
           h2([Component.text(tx(FooterText.explore, lang))]),
           ul([
-            link(blogLabel(lang), blogUrl(lang)),
+            link(blogLabel(lang), to('/blog')),
             link(tx(FooterText.pricing, lang), tx(PricingText.url, lang)),
             link(tx(FooterText.products, lang), to('/products')),
             link('crosstechedu.com', '$sisterSite/'),

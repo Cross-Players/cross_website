@@ -1,7 +1,10 @@
 import 'package:cross_website/components/seo.dart';
 import 'package:cross_website/constants/app_colors.dart';
+import 'package:cross_website/models/blog_post.dart';
 import 'package:cross_website/pages/about_new.dart';
 import 'package:cross_website/pages/admin.dart';
+import 'package:cross_website/pages/blog_article.dart';
+import 'package:cross_website/pages/blog_index.dart';
 import 'package:cross_website/pages/careers.dart';
 import 'package:cross_website/pages/policy/gplx_policy.dart';
 import 'package:cross_website/content/site_content.dart';
@@ -18,12 +21,20 @@ import 'pages/home.dart';
 /// (`@client` components: SiteHeader, SiteCookieBanner and GPLXPolicy). This
 /// keeps the client JavaScript to what those pieces need.
 class App extends StatelessComponent {
-  const App({this.careerJobs = const [], this.careersErrorMessage});
+  const App({
+    this.careerJobs = const [],
+    this.careersErrorMessage,
+    this.blogPosts = const [],
+  });
 
   /// Job listings fetched once, server-side, in `main.server.dart` (static
   /// mode: baked in at build time).
   final List<Map<String, String>> careerJobs;
   final String? careersErrorMessage;
+
+  /// Published blog posts in every language, newest first, read from
+  /// content/blog/ in `main.server.dart` at build time.
+  final List<BlogPost> blogPosts;
 
   @override
   Component build(BuildContext context) {
@@ -31,6 +42,7 @@ class App extends StatelessComponent {
           '/' => Home(lang: lang),
           '/about' => AboutNew(lang: lang),
           '/products' => Products(lang: lang),
+          '/blog' => BlogIndex(lang: lang, posts: blogPosts),
           _ => Privacy(lang: lang),
         };
 
@@ -44,17 +56,35 @@ class App extends StatelessComponent {
                 path: seoPage(enPath, lang).path,
                 title: seoPage(enPath, lang).title,
                 settings: RouteSettings(
-                  changeFreq: enPath == '/privacy'
-                      ? ChangeFreq.yearly
-                      : ChangeFreq.monthly,
+                  changeFreq: switch (enPath) {
+                    '/privacy' => ChangeFreq.yearly,
+                    '/blog' => ChangeFreq.daily,
+                    _ => ChangeFreq.monthly,
+                  },
                   priority: switch (enPath) {
                     '/' => 1.0,
                     '/about' || '/products' => 0.8,
+                    '/blog' => 0.7,
                     _ => 0.3,
                   },
                 ),
                 builder: (context, state) => pageFor(enPath, lang),
               ),
+          // One pre-rendered page per published article.
+          for (final post in blogPosts)
+            Route(
+              path: post.path,
+              title: BlogArticle.seoFor(post).title,
+              settings: const RouteSettings(
+                  changeFreq: ChangeFreq.monthly, priority: 0.6),
+              builder: (context, state) => BlogArticle(
+                post: post,
+                translations: [
+                  for (final p in blogPosts)
+                    if (p.translationKey == post.translationKey) p,
+                ],
+              ),
+            ),
           Route(
             path: '/careers',
             title: SeoPages.careers.title,

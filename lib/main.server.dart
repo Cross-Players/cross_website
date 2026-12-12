@@ -5,6 +5,7 @@ import 'package:jaspr/server.dart';
 
 import 'app.dart';
 import 'components/seo.dart';
+import 'data/blog_loader.dart';
 import 'data/firebase.dart';
 import 'main.server.options.dart';
 
@@ -29,6 +30,10 @@ void main() async {
     careersErrorMessage = 'Failed to load job listings.';
     log('Error loading jobs: $e');
   }
+
+  // Blog posts are plain files in content/blog/; a malformed one stops the
+  // build with a message naming the file.
+  final blogPosts = loadBlogPosts();
 
   runApp(Document(
     title: siteName,
@@ -70,6 +75,7 @@ void main() async {
     body: App(
       careerJobs: careerJobs,
       careersErrorMessage: careersErrorMessage,
+      blogPosts: blogPosts,
     ),
   ));
 }
