@@ -2,103 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.crosstechedu.site/</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/vi</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/ja</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/ko</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/products</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/vi/products</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/ja/products</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/ko/products</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/about</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/vi/about</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/ja/about</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/ko/about</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.crosstechedu.site/blog</loc>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.crosstechedu.site/vi/blog</loc>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.crosstechedu.site/ja/blog</loc>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.crosstechedu.site/ko/blog</loc>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.crosstechedu.site/privacy</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/vi/privacy</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/ja/privacy</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/ko/privacy</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.crosstechedu.site/gplx/policy</loc>
-    <lastmod>2026-11-25T02:11:48+07:00</lastmod>
+    <lastmod>2026-12-12T15:03:43+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

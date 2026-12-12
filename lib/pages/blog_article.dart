@@ -37,7 +37,7 @@ class BlogArticle extends StatelessComponent {
     final url = '$siteUrl${post.path}';
     final indexPath = localPath(BlogPost.indexPath, lang);
     final image = post.cover.isEmpty ? null : '$siteUrl${post.cover}';
-    final english = translations.where((p) => p.lang == 'en').firstOrNull;
+    final english = translations.where((other) => other.lang == 'en').firstOrNull;
 
     final ld = jsonEncode({
       '@context': 'https://schema.org',

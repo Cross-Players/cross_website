@@ -24,10 +24,10 @@ class BlogIndex extends StatelessComponent {
   @override
   Component build(BuildContext context) {
     String t(L text) => tx(text, lang);
-    final own = posts.where((p) => p.lang == lang).toList();
+    final own = posts.where((post) => post.lang == lang).toList();
     final fallback = own.isEmpty && lang != 'en';
     final shown =
-        fallback ? posts.where((p) => p.lang == 'en').toList() : own;
+        fallback ? posts.where((post) => post.lang == 'en').toList() : own;
     final page = seoPage(BlogPost.indexPath, lang);
     final url = '$siteUrl${page.path}';
 
