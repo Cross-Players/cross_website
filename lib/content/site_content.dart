@@ -905,3 +905,65 @@ abstract final class FooterText {
   static const L rights = (en: 'All rights reserved.', vi: 'Bảo lưu mọi quyền.', ja: 'All rights reserved.', ko: 'All rights reserved.');
   static const L legal = (en: 'CROSS TECH & EDU CO., LTD', vi: 'Công ty TNHH Công nghệ và Giáo dục Cross', ja: 'CROSS TECH & EDU CO., LTD', ko: 'CROSS TECH & EDU CO., LTD');
 }
+
+// ---------------------------------------------------------------------------
+// Blog (this site's own blog at /blog; posts live in content/blog/)
+// ---------------------------------------------------------------------------
+
+abstract final class BlogText {
+  static const L kicker = (en: 'Blog', vi: 'Blog', ja: 'ブログ', ko: '블로그');
+  static const L title = (
+    en: 'Notes from building our apps',
+    vi: 'Ghi chép từ quá trình xây dựng sản phẩm',
+    ja: 'アプリ開発の現場から',
+    ko: '앱을 만들며 배운 것들',
+  );
+  static const L lead = (
+    en: 'What our Hanoi team learns while building learning apps such as '
+        'Kigo English, and the software we ship for clients.',
+    vi: 'Những điều đội ngũ Hà Nội học được khi xây dựng ứng dụng học tập như '
+        'Kigo English và phần mềm cho khách hàng.',
+    ja: 'Kigo Englishなどの学習アプリや、お客様向けのソフトウェアを開発する中で'
+        'ハノイのチームが学んだことを紹介します。',
+    ko: 'Kigo English 같은 학습 앱과 고객용 소프트웨어를 만들며 하노이 팀이 배운 '
+        '것들을 소개합니다.',
+  );
+  static const L listTitle = (en: 'Latest articles', vi: 'Bài viết mới nhất', ja: '最新の記事', ko: '최신 글');
+  static const L empty = (
+    en: 'The first articles are on their way. Check back soon.',
+    vi: 'Những bài viết đầu tiên sắp ra mắt. Hãy quay lại sau nhé.',
+    ja: '最初の記事を準備中です。もうしばらくお待ちください。',
+    ko: '첫 글을 준비하고 있습니다. 곧 다시 찾아 주세요.',
+  );
+  static const L inEnglish = (
+    en: 'Articles are in English.',
+    vi: 'Các bài viết hiện bằng tiếng Anh.',
+    ja: '記事は現在英語のみです。',
+    ko: '현재 글은 영어로만 제공됩니다.',
+  );
+  static const L readMore = (en: 'Read article', vi: 'Đọc bài viết', ja: '記事を読む', ko: '글 읽기');
+  static const L back = (en: 'All articles', vi: 'Tất cả bài viết', ja: '記事一覧', ko: '전체 글');
+  static const L by = (en: 'By', vi: 'Tác giả:', ja: '著者：', ko: '글쓴이:');
+  static const L ctaTitle = (
+    en: 'Building a learning app or a product for your business?',
+    vi: 'Bạn đang xây dựng ứng dụng học tập hay sản phẩm cho doanh nghiệp?',
+    ja: '学習アプリや自社サービスの開発をお考えですか？',
+    ko: '학습 앱이나 비즈니스용 제품을 만들고 계신가요?',
+  );
+}
+
+/// [iso] (`YYYY-MM-DD`) written the usual way for [lang].
+String formatDate(String iso, String lang) {
+  final d = DateTime.parse(iso);
+  const months = [
+    'January', 'February', 'March', 'April', 'May', 'June', 'July', //
+    'August', 'September', 'October', 'November', 'December',
+  ];
+  String two(int n) => n.toString().padLeft(2, '0');
+  return switch (lang) {
+    'vi' => '${two(d.day)}/${two(d.month)}/${d.year}',
+    'ja' => '${d.year}年${d.month}月${d.day}日',
+    'ko' => '${d.year}년 ${d.month}월 ${d.day}일',
+    _ => '${d.day} ${months[d.month - 1]} ${d.year}',
+  };
+}

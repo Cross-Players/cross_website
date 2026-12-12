@@ -14,6 +14,7 @@
 - [Home](https://www.crosstechedu.site/): services, client work, own learning products, process, FAQ
 - [Products](https://www.crosstechedu.site/products): every app we build and run ourselves
 - [About](https://www.crosstechedu.site/about): company story, vision, mission and team
+- [Blog](https://www.crosstechedu.site/blog): articles on building learning apps such as Kigo English, and client software
 - [Privacy](https://www.crosstechedu.site/privacy): website cookies and data handling
 - Vietnamese: [Trang chủ](https://www.crosstechedu.site/vi), [Về chúng tôi](https://www.crosstechedu.site/vi/about)
 - Japanese: [ホーム](https://www.crosstechedu.site/ja), [会社概要](https://www.crosstechedu.site/ja/about)

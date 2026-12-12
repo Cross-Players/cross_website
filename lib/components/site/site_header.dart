@@ -41,7 +41,7 @@ class _SiteHeaderState extends State<SiteHeader> {
       (label: t(NavText.services), href: to('/#services')),
       (label: t(NavText.work), href: to('/#work')),
       (label: t(NavText.learn), href: to('/products')),
-      (label: blogLabel(lang), href: blogUrl(lang)),
+      (label: blogLabel(lang), href: to('/blog')),
     ];
 
     return header(classes: _open ? 'x-header is-open' : 'x-header', [

@@ -18,7 +18,7 @@ typedef SeoPage = ({
 });
 
 /// Pages that exist in every site language, keyed by English path.
-const translatedPaths = ['/', '/products', '/about', '/privacy'];
+const translatedPaths = ['/', '/products', '/about', '/blog', '/privacy'];
 
 typedef _Meta = ({String title, String description});
 
@@ -93,6 +93,29 @@ const _meta = <String, Map<String, _Meta>>{
           '가이드까지. Cross Tech Edu 하노이 팀을 소개합니다.',
     ),
   },
+  '/blog': {
+    'en': (
+      title: 'Blog: Building Learning Apps and Software | Cross Tech Edu',
+      description: 'Articles from the Cross Tech Edu team in Hanoi on building '
+          'learning apps such as Kigo English, and on the software we make for '
+          'clients.',
+    ),
+    'vi': (
+      title: 'Blog: Xây dựng ứng dụng học tập và phần mềm | Cross Tech Edu',
+      description: 'Bài viết của đội ngũ Cross Tech Edu tại Hà Nội về xây dựng '
+          'ứng dụng học tập như Kigo English và phần mềm cho khách hàng.',
+    ),
+    'ja': (
+      title: 'ブログ｜学習アプリとソフトウェア開発｜Cross Tech Edu',
+      description: 'Kigo Englishなどの学習アプリや受託開発について、Cross Tech '
+          'Eduのハノイのチームが書いた記事。',
+    ),
+    'ko': (
+      title: '블로그: 학습 앱과 소프트웨어 개발 | Cross Tech Edu',
+      description: 'Kigo English 같은 학습 앱과 고객용 소프트웨어 개발에 대해 '
+          'Cross Tech Edu 하노이 팀이 쓴 글.',
+    ),
+  },
   '/privacy': {
     'en': (
       title: 'Website Privacy Notice | Cross Tech Edu',
@@ -162,18 +185,48 @@ abstract final class SeoPages {
 /// Writes the page's language, description, robots, canonical, hreflang and
 /// social tags into the document, plus its JSON-LD.
 class PageSeo extends StatelessComponent {
-  const PageSeo(this.page, {this.enPath, super.key});
+  const PageSeo(
+    this.page, {
+    this.enPath,
+    this.alternates,
+    this.ogType = 'website',
+    this.image,
+    this.jsonLd,
+    super.key,
+  });
 
   final SeoPage page;
 
   /// The English path of a translated page; null for English-only pages.
   final String? enPath;
 
+  /// hreflang alternates as language code (or `x-default`) to site path, for
+  /// pages that exist in only some languages, such as blog articles. When
+  /// null, a page with [enPath] links all [siteLangs].
+  final Map<String, String>? alternates;
+
+  /// `og:type`: `website`, or `article` for blog posts.
+  final String ogType;
+
+  /// Absolute URL of the social share image; defaults to the site image.
+  final String? image;
+
+  /// JSON-LD for the page; overrides the built-in one for [enPath].
+  final String? jsonLd;
+
   @override
   Component build(BuildContext context) {
     final url = '$siteUrl${page.path}';
     final enPath = this.enPath;
-    final ld = enPath == null ? null : _jsonLd(enPath, page.lang);
+    final ld = jsonLd ?? (enPath == null ? null : _jsonLd(enPath, page.lang));
+    final ogImage = image ?? _ogImage;
+    final alternates = this.alternates ??
+        (enPath == null
+            ? const <String, String>{}
+            : {
+                for (final code in siteLangs) code: localPath(enPath, code),
+                'x-default': enPath,
+              });
     return Component.fragment([
       Document.html(attributes: {'lang': page.lang}),
       Document.head(
@@ -183,40 +236,33 @@ class PageSeo extends StatelessComponent {
           'twitter:card': 'summary_large_image',
           'twitter:title': page.title,
           'twitter:description': page.description,
-          'twitter:image': _ogImage,
+          'twitter:image': ogImage,
         },
         children: [
           link(id: 'canonical', rel: 'canonical', href: url),
-          if (enPath != null) ...[
-            for (final code in siteLangs)
-              link(
-                id: 'alt-$code',
-                rel: 'alternate',
-                href: '$siteUrl${localPath(enPath, code)}',
-                attributes: {'hreflang': code},
-              ),
+          for (final MapEntry(key: code, value: path) in alternates.entries)
             link(
-              id: 'alt-default',
+              id: code == 'x-default' ? 'alt-default' : 'alt-$code',
               rel: 'alternate',
-              href: '$siteUrl$enPath',
-              attributes: {'hreflang': 'x-default'},
+              href: '$siteUrl$path',
+              attributes: {'hreflang': code},
             ),
-          ],
-          _property('og-type', 'og:type', 'website'),
+          _property('og-type', 'og:type', ogType),
           _property('og-site-name', 'og:site_name', siteName),
           _property('og-title', 'og:title', page.title),
           _property('og-description', 'og:description', page.description),
           _property('og-url', 'og:url', url),
-          _property('og-image', 'og:image', _ogImage),
-          _property('og-image-width', 'og:image:width', '1200'),
-          _property('og-image-height', 'og:image:height', '630'),
+          _property('og-image', 'og:image', ogImage),
+          if (image == null) ...[
+            _property('og-image-width', 'og:image:width', '1200'),
+            _property('og-image-height', 'og:image:height', '630'),
+          ],
           _property('og-image-alt', 'og:image:alt', page.title),
           _property('og-locale', 'og:locale', ogLocales[page.lang]!),
-          if (enPath != null)
-            for (final code in siteLangs)
-              if (code != page.lang)
-                _property('og-locale-$code', 'og:locale:alternate',
-                    ogLocales[code]!),
+          for (final code in alternates.keys)
+            if (code != page.lang && ogLocales.containsKey(code))
+              _property(
+                  'og-locale-$code', 'og:locale:alternate', ogLocales[code]!),
           if (ld != null)
             script(
               id: 'page-ld',
@@ -233,6 +279,9 @@ class PageSeo extends StatelessComponent {
 }
 
 const _orgId = '$siteUrl/#organization';
+
+/// JSON-LD `@id` of the company, for pages that build their own JSON-LD.
+const organizationId = _orgId;
 
 final _organization = {
   '@type': ['Organization', 'ProfessionalService'],
