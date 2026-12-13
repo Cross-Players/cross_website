@@ -71,6 +71,12 @@ void main() async {
       link(rel: 'icon', href: '/favicon.ico', attributes: {'sizes': '48x48'}),
       link(rel: 'icon', href: '/icons/cross-192.png', type: 'image/png'),
       link(rel: 'apple-touch-icon', href: '/icons/apple-touch-icon.png'),
+      // Vercel Web Analytics: cookieless page-view counts, shown on the
+      // cross-website project's Analytics tab in Vercel.
+      script(
+          content:
+              'window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };'),
+      script(src: '/_vercel/insights/script.js', defer: true),
     ],
     body: App(
       careerJobs: careerJobs,

@@ -21,15 +21,21 @@ class Privacy extends StatelessComponent {
     ko: '웹사이트 개인정보 안내',
   );
   static const L _updated = (
-    en: 'Last updated 25 November 2026',
-    vi: 'Cập nhật ngày 25/11/2026',
-    ja: '最終更新日：2026年11月25日',
-    ko: '최종 수정일: 2026년 11월 25일',
+    en: 'Last updated 13 December 2026',
+    vi: 'Cập nhật ngày 13/12/2026',
+    ja: '最終更新日：2026年12月13日',
+    ko: '최종 수정일: 2026년 12월 13일',
   );
-  static const L _questions = (en: 'Questions', vi: 'Câu hỏi', ja: 'お問い合わせ', ko: '문의');
+  static const L _questions =
+      (en: 'Questions', vi: 'Câu hỏi', ja: 'お問い合わせ', ko: '문의');
   static const _sections = <({L heading, L body})>[
     (
-      heading: (en: 'What this website stores', vi: 'Website lưu những gì', ja: 'このサイトが保存するもの', ko: '이 사이트가 저장하는 것'),
+      heading: (
+        en: 'What this website stores',
+        vi: 'Website lưu những gì',
+        ja: 'このサイトが保存するもの',
+        ko: '이 사이트가 저장하는 것'
+      ),
       body: (
         en: 'This site uses two cookies, only in your browser: cookie_consent '
             'remembers whether you accepted cookies, and active-theme remembers '
@@ -49,25 +55,45 @@ class Privacy extends StatelessComponent {
       ),
     ),
     (
-      heading: (en: 'What we do not do', vi: 'Những gì chúng tôi không làm', ja: '行わないこと', ko: '하지 않는 것'),
+      heading: (
+        en: 'What we do not do',
+        vi: 'Những gì chúng tôi không làm',
+        ja: '行わないこと',
+        ko: '하지 않는 것'
+      ),
       body: (
-        en: 'We do not run analytics or advertising trackers on this site, and '
-            'we do not collect personal data through it. Fonts are loaded from '
+        en: 'We do not run advertising trackers on this site, and we do not '
+            'collect personal data through it. We count visits with Vercel Web '
+            'Analytics, which uses no cookies and does not identify you; it '
+            'records which page was viewed, the referring site, and your '
+            'country, browser and device type. Fonts are loaded from '
             'Google Fonts, which receives your IP address to serve them.',
-        vi: 'Chúng tôi không chạy công cụ phân tích hay theo dõi quảng cáo trên '
-            'website này, và không thu thập dữ liệu cá nhân qua website. Phông '
+        vi: 'Chúng tôi không chạy công cụ theo dõi quảng cáo trên website này, '
+            'và không thu thập dữ liệu cá nhân qua website. Chúng tôi đếm lượt '
+            'truy cập bằng Vercel Web Analytics, công cụ này không dùng cookie '
+            'và không nhận diện bạn; nó chỉ ghi lại trang được xem, trang giới '
+            'thiệu, quốc gia, trình duyệt và loại thiết bị. Phông '
             'chữ được tải từ Google Fonts, dịch vụ này nhận địa chỉ IP của bạn để '
             'gửi phông chữ.',
-        ja: 'このサイトではアクセス解析や広告トラッキングを行わず、サイトを通じて個人'
-            'データを収集しません。フォントはGoogle Fontsから読み込まれ、その際に'
+        ja: 'このサイトでは広告トラッキングを行わず、サイトを通じて個人データを収集'
+            'しません。訪問数はVercel Web Analyticsで計測しています。Cookieは使用'
+            'せず、個人を特定しません。記録するのは閲覧ページ、参照元サイト、国、'
+            'ブラウザ、端末の種類のみです。フォントはGoogle Fontsから読み込まれ、その際に'
             'お使いのIPアドレスがGoogleに送信されます。',
-        ko: '이 사이트는 분석 도구나 광고 추적기를 사용하지 않으며, 사이트를 통해 개인 '
-            '정보를 수집하지 않습니다. 글꼴은 Google Fonts에서 불러오며, 이때 IP '
+        ko: '이 사이트는 광고 추적기를 사용하지 않으며, 사이트를 통해 개인 정보를 '
+            '수집하지 않습니다. 방문 수는 Vercel Web Analytics로 집계하며, 쿠키를 '
+            '사용하지 않고 개인을 식별하지 않습니다. 조회한 페이지, 유입 사이트, '
+            '국가, 브라우저, 기기 유형만 기록합니다. 글꼴은 Google Fonts에서 불러오며, 이때 IP '
             '주소가 Google에 전달됩니다.',
       ),
     ),
     (
-      heading: (en: 'When you contact us', vi: 'Khi bạn liên hệ', ja: 'お問い合わせいただいた場合', ko: '문의하실 때'),
+      heading: (
+        en: 'When you contact us',
+        vi: 'Khi bạn liên hệ',
+        ja: 'お問い合わせいただいた場合',
+        ko: '문의하실 때'
+      ),
       body: (
         en: 'If you email, call or message us on Zalo, we use what you send only '
             'to reply and prepare a quote. Ask us at any time to delete it.',
@@ -80,7 +106,12 @@ class Privacy extends StatelessComponent {
       ),
     ),
     (
-      heading: (en: 'Our apps', vi: 'Ứng dụng của chúng tôi', ja: '自社アプリ', ko: '자체 앱'),
+      heading: (
+        en: 'Our apps',
+        vi: 'Ứng dụng của chúng tôi',
+        ja: '自社アプリ',
+        ko: '자체 앱'
+      ),
       body: (
         en: 'Each app has its own privacy policy, linked from its store listing.',
         vi: 'Mỗi ứng dụng có chính sách bảo mật riêng, được liên kết từ trang của ứng dụng trên store.',
@@ -112,7 +143,9 @@ class Privacy extends StatelessComponent {
             ],
             p([
               Component.text('${t(_questions)}: '),
-              a(href: 'mailto:${Contact.email}', [Component.text(Contact.email)]),
+              a(
+                  href: 'mailto:${Contact.email}',
+                  [Component.text(Contact.email)]),
             ]),
           ]),
         ]),
