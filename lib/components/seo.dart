@@ -436,11 +436,11 @@ String? _jsonLd(String enPath, String lang) {
                       'description': t(p.body),
                       'url': p.url,
                       'image': '$siteUrl${p.cover}',
-                      'applicationCategory': p.status == onAppStore
-                          ? 'MobileApplication'
-                          : 'WebApplication',
+                      'applicationCategory': p.status == onWeb
+                          ? 'WebApplication'
+                          : 'MobileApplication',
                       'operatingSystem':
-                          p.status == onAppStore ? 'iOS' : 'Web browser',
+                          p.status == onWeb ? 'Web browser' : 'iOS, Android',
                       'author': {'@id': _orgId},
                     },
                   },

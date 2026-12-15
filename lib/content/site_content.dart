@@ -448,6 +448,7 @@ typedef OwnProduct = ({
 });
 
 const L onAppStore = (en: 'On the App Store', vi: 'Đã có trên App Store', ja: 'App Storeで配信中', ko: 'App Store 출시');
+const L comingSoon = (en: 'Coming soon', vi: 'Sắp ra mắt', ja: '近日公開', ko: '출시 예정');
 const L onWeb = (en: 'Live on the web', vi: 'Đang chạy trên web', ja: 'Webで公開中', ko: '웹에서 이용 가능');
 
 const ownProducts = <OwnProduct>[
@@ -516,11 +517,19 @@ const ownProducts = <OwnProduct>[
     url: 'https://face-find.crosstechedu.com/',
   ),
   (
+    name: 'LiD · Einbürgerungstest',
+    cover: '/images/products/lid.webp',
+    tagline: (en: 'German citizenship test prep', vi: 'Ôn thi quốc tịch Đức', ja: 'ドイツ国籍取得テストの対策', ko: '독일 귀화 시험 대비'),
+    body: (en: 'All 460 official questions of the Einbürgerungstest with translations and short explanations in 8 languages, a 33-question mock exam and offline study.', vi: 'Đủ 460 câu hỏi chính thức của bài thi nhập quốc tịch Đức, kèm bản dịch và giải thích ngắn bằng 8 thứ tiếng, thi thử 33 câu và học offline.', ja: 'ドイツ国籍取得テスト（Einbürgerungstest）の公式問題460問に、8言語の翻訳と短い解説を付けました。33問の模擬試験とオフライン学習に対応します。', ko: '독일 귀화 시험(Einbürgerungstest) 공식 문제 460개를 8개 언어 번역과 짧은 해설로 제공합니다. 33문항 모의고사와 오프라인 학습을 지원합니다.'),
+    status: comingSoon,
+    url: 'https://www.crosstechedu.com/en/products/lid/',
+  ),
+  (
     name: 'Plant Trees',
     cover: '/images/products/plant-trees.webp',
     tagline: (en: 'Care for a virtual tree', vi: 'Chăm một cái cây ảo', ja: 'バーチャルの木を育てる', ko: '가상 나무 키우기'),
     body: (en: 'Water it, feed it and watch it grow through six stages, with nature sounds in the background.', vi: 'Tưới nước, bón phân và nhìn cây lớn qua sáu giai đoạn, kèm âm thanh thiên nhiên.', ja: '水や肥料をあげて、6つの段階で育つ様子を見守ります。自然の音とともに。', ko: '물과 비료를 주며 여섯 단계로 자라는 나무를 지켜봅니다. 자연의 소리와 함께.'),
-    status: (en: 'Coming soon', vi: 'Sắp ra mắt', ja: '近日公開', ko: '출시 예정'),
+    status: comingSoon,
     url: '$sisterSite/projects/plant-trees/',
   ),
 ];

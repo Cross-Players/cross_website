@@ -1,3 +1,4 @@
+.DS_Store
 .dart_tool/package_config.json
 favicon.ico
 favicon.png
@@ -8,6 +9,7 @@ icons/Icon-maskable-512.png
 icons/apple-touch-icon.png
 icons/cross-192.png
 icons/cross-512.png
+images/.DS_Store
 images/amazon_icon.png
 images/anylytics_and_tracking.png
 images/arrow_up_right.svg
@@ -64,6 +66,7 @@ images/products/fast-notes.webp
 images/products/giaphaviet.webp
 images/products/gplx.webp
 images/products/jobs-analysis.webp
+images/products/lid.webp
 images/products/plant-trees.webp
 images/products/punch-calm.webp
 images/products/random-an.webp
