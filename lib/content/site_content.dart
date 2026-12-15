@@ -517,6 +517,22 @@ const ownProducts = <OwnProduct>[
     url: 'https://face-find.crosstechedu.com/',
   ),
   (
+    name: 'Lingo Sings',
+    cover: '/images/products/lingo-sings.webp',
+    tagline: (en: 'Learn languages through songs', vi: 'Học ngoại ngữ qua bài hát', ja: '歌で外国語を学ぶ', ko: '노래로 외국어 배우기'),
+    body: (en: 'Learn Chinese, Japanese, Korean and English from the songs you love: look up lyrics by title, read the romanisation, practise writing, train your listening and review vocabulary with flashcards.', vi: 'Học tiếng Trung, Nhật, Hàn, Anh qua chính những bài hát bạn thích: tìm lời theo tên bài, đọc phiên âm, tập viết, luyện nghe và ôn từ vựng bằng thẻ nhớ.', ja: '好きな曲で中国語・日本語・韓国語・英語を学べます。曲名から歌詞を検索し、読み（ピンイン等）を確認し、書き取りやリスニング、単語カードでの復習ができます。', ko: '좋아하는 노래로 중국어·일본어·한국어·영어를 배웁니다. 곡명으로 가사를 찾고, 발음 표기를 읽고, 쓰기·듣기 연습과 단어 카드 복습을 할 수 있습니다.'),
+    status: onWeb,
+    url: 'https://lingo-sings.crosstechedu.com/',
+  ),
+  (
+    name: 'One Post',
+    cover: '/images/products/onepost.webp',
+    tagline: (en: 'Schedule posts to every social network', vi: 'Lên lịch đăng bài lên mọi mạng xã hội', ja: 'あらゆるSNSへ投稿を予約', ko: '모든 소셜 네트워크에 게시물 예약'),
+    body: (en: 'Write a post once and schedule it to Facebook, Instagram, TikTok, YouTube, LinkedIn and 20+ other channels. One shared content calendar for the team, with performance tracking per channel.', vi: 'Soạn bài một lần, lên lịch đăng lên Facebook, Instagram, TikTok, YouTube, LinkedIn và hơn 20 kênh khác. Một lịch nội dung chung cho cả nhóm, theo dõi hiệu quả từng kênh.', ja: '投稿を一度作成すれば、Facebook、Instagram、TikTok、YouTube、LinkedInなど20以上のチャネルに予約投稿できます。チーム共通のコンテンツカレンダーとチャネル別の成果確認に対応。', ko: '게시물을 한 번 작성해 Facebook, Instagram, TikTok, YouTube, LinkedIn 등 20개 이상의 채널에 예약 게시합니다. 팀 공용 콘텐츠 캘린더와 채널별 성과 확인을 지원합니다.'),
+    status: onWeb,
+    url: 'https://onepost.crosstechedu.com/auth',
+  ),
+  (
     name: 'LiD · Einbürgerungstest',
     cover: '/images/products/lid.webp',
     tagline: (en: 'German citizenship test prep', vi: 'Ôn thi quốc tịch Đức', ja: 'ドイツ国籍取得テストの対策', ko: '독일 귀화 시험 대비'),
