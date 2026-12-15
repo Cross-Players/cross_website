@@ -526,7 +526,7 @@ const ownProducts = <OwnProduct>[
   ),
   (
     name: 'One Post',
-    cover: '/images/products/onepost.webp',
+    cover: '/images/products/onepost-calendar.webp',
     tagline: (en: 'Schedule posts to every social network', vi: 'Lên lịch đăng bài lên mọi mạng xã hội', ja: 'あらゆるSNSへ投稿を予約', ko: '모든 소셜 네트워크에 게시물 예약'),
     body: (en: 'Write a post once and schedule it to Facebook, Instagram, TikTok, YouTube, LinkedIn and 20+ other channels. One shared content calendar for the team, with performance tracking per channel.', vi: 'Soạn bài một lần, lên lịch đăng lên Facebook, Instagram, TikTok, YouTube, LinkedIn và hơn 20 kênh khác. Một lịch nội dung chung cho cả nhóm, theo dõi hiệu quả từng kênh.', ja: '投稿を一度作成すれば、Facebook、Instagram、TikTok、YouTube、LinkedInなど20以上のチャネルに予約投稿できます。チーム共通のコンテンツカレンダーとチャネル別の成果確認に対応。', ko: '게시물을 한 번 작성해 Facebook, Instagram, TikTok, YouTube, LinkedIn 등 20개 이상의 채널에 예약 게시합니다. 팀 공용 콘텐츠 캘린더와 채널별 성과 확인을 지원합니다.'),
     status: onWeb,
