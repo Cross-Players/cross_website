@@ -18,11 +18,11 @@ class ProductList extends StatelessComponent {
         li([
           a(
             classes: 'x-product',
-            href: item.url,
+            href: item.url.startsWith('/') ? localPath(item.url, lang) : item.url,
             // Apps on their own domains open in a new tab; detail pages on
             // crosstechedu.com open in place.
-            target: item.url.startsWith(sisterSite) ? null : Target.blank,
-            attributes: item.url.startsWith(sisterSite) ? null : {'rel': 'noopener'},
+            target: item.url.startsWith(sisterSite) || item.url.startsWith('/') ? null : Target.blank,
+            attributes: item.url.startsWith(sisterSite) || item.url.startsWith('/') ? null : {'rel': 'noopener'},
             [
               img(
                 src: item.cover,
@@ -39,6 +39,17 @@ class ProductList extends StatelessComponent {
               p([Component.text(t(item.body))]),
             ],
           ),
+          if (item.androidUrl case final url?)
+            a(
+              classes: 'x-product-store',
+              href: url,
+              target: Target.blank,
+              attributes: {
+                'rel': 'noopener',
+                'aria-label': '${item.name} · Google Play (Android)',
+              },
+              [Component.text('Google Play · Android')],
+            ),
         ]),
     ]);
   }

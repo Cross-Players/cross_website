@@ -540,3 +540,14 @@ body .x-page h1, body .x-page h2, body .x-page h3, body .x-page h4, body .x-page
   .x-page .x-mark .x-pop, .x-page .x-tag { animation: none; opacity: 1; }
   .x-page *, .x-header * { transition: none !important; }
 }
+
+.x-page .x-product-store {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 8px;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-underline-offset: 4px;
+}

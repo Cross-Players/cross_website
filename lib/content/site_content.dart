@@ -445,6 +445,7 @@ typedef OwnProduct = ({
   L body,
   L status,
   String url,
+  String? androidUrl,
 });
 
 const L onAppStore = (en: 'On the App Store', vi: 'Đã có trên App Store', ja: 'App Storeで配信中', ko: 'App Store 출시');
@@ -459,6 +460,7 @@ const ownProducts = <OwnProduct>[
     body: (en: '600 questions across 15 licence classes, timed mock tests, road signs and memory tips. Free, with no ads.', vi: '600 câu hỏi cho 15 hạng bằng, thi thử tính giờ, biển báo và mẹo ghi nhớ. Miễn phí, không quảng cáo.', ja: '15種類の免許区分に対応した600問、時間制限付き模擬試験、道路標識、暗記のコツ。無料・広告なし。', ko: '15개 면허 등급의 600문항, 시간 제한 모의고사, 도로 표지판, 암기 팁. 무료, 광고 없음.'),
     status: onAppStore,
     url: '$sisterSite/projects/gplx/',
+    androidUrl: 'https://play.google.com/store/apps/details?id=com.crosstechedu.gplx',
   ),
   (
     name: 'Fast Notes',
@@ -466,7 +468,8 @@ const ownProducts = <OwnProduct>[
     tagline: (en: 'Paste a message, get the appointment', vi: 'Dán tin nhắn, ra lịch hẹn', ja: 'メッセージを貼るだけで予定に', ko: '메시지를 붙여 넣으면 일정으로'),
     body: (en: 'Paste a chat message, snap a notice or say a sentence. Fast Notes pulls out events, reminders, notes and phone numbers, including lunar dates, and adds them to your calendar and contacts. The AI runs on your phone, offline.', vi: 'Dán tin nhắn Zalo, Messenger, chụp tờ thông báo hoặc nói một câu. Fast Notes tách ra lịch hẹn, lời nhắc, ghi chú, số điện thoại, hiểu cả âm lịch, rồi thêm vào Lịch và Danh bạ. AI chạy ngay trên máy, không cần mạng.', ja: 'チャットのメッセージを貼る、お知らせを撮る、または話しかけるだけ。予定、リマインダー、メモ、電話番号を旧暦も含めて抜き出し、カレンダーと連絡先に追加します。AIは端末上でオフライン動作。', ko: '채팅 메시지를 붙여 넣거나, 안내문을 찍거나, 한 문장을 말하면 됩니다. 일정, 알림, 메모, 전화번호를 음력까지 인식해 캘린더와 연락처에 추가합니다. AI는 기기에서 오프라인으로 작동합니다.'),
     status: onAppStore,
-    url: 'https://apps.apple.com/ca/app/fast-notes-ai-notes-events/id6832430862',
+    url: 'https://apps.apple.com/us/app/fast-notes-ai-notes-events/id6832430862',
+    androidUrl: 'https://play.google.com/store/apps/details?id=com.crosstechedu.com.fastnotes',
   ),
   (
     name: 'FamHub',
@@ -475,6 +478,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'Alerts when a child reaches school or leaves home, live location when shared, and to-dos the family keeps together.', vi: 'Báo khi con đến trường hoặc rời nhà, vị trí trực tiếp khi con chia sẻ, và việc cần làm chung cả nhà.', ja: '子どもが学校に着いた・家を出たときに通知。共有時はリアルタイムの位置情報、家族で使うToDoも。', ko: '아이가 학교에 도착하거나 집을 나서면 알림, 공유 시 실시간 위치, 가족이 함께 쓰는 할 일 목록.'),
     status: onAppStore,
     url: '$sisterSite/projects/fam-hub/',
+    androidUrl: 'https://play.google.com/store/apps/details?id=com.crosstechedu.kidscare',
   ),
   (
     name: 'Gia Phả Việt',
@@ -483,6 +487,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'Record a family tree across many generations, get reminders for death anniversaries by the lunar calendar, look up how relatives address each other, and keep the family\'s records in one place.', vi: 'Ghi chép cây gia phả nhiều đời, nhắc ngày giỗ theo âm lịch, tra cứu cách xưng hô và lưu phả ký, tộc ước của dòng họ, tất cả trong một ứng dụng.', ja: '何世代にもわたる家系図を記録し、旧暦の命日をお知らせ。親族の呼び方を調べ、一族の記録もまとめて保管できます。', ko: '여러 세대의 가계도를 기록하고, 음력 기일을 알려 주며, 친척 간 호칭을 찾아보고, 집안의 기록을 한곳에 보관합니다.'),
     status: onWeb,
     url: 'https://giaphaviet.crosstechedu.com/',
+    androidUrl: null,
   ),
   (
     name: 'Jobs Analysis',
@@ -491,6 +496,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'A live dashboard of open IT jobs in Hanoi, Da Nang and Ho Chi Minh City: median salaries, the mix of roles, the most requested skills and the companies hiring, filterable by city and level.', vi: 'Bảng phân tích tin tuyển dụng IT đang mở tại Hà Nội, Đà Nẵng, TP.HCM: lương trung vị, cơ cấu nhóm nghề, kỹ năng được nhắc nhiều và các công ty đang tuyển, lọc theo thành phố và cấp bậc.', ja: 'ハノイ、ダナン、ホーチミン市で募集中のIT求人のダッシュボード。給与の中央値、職種の構成、求められるスキル、採用中の企業を、都市とレベルで絞り込めます。', ko: '하노이, 다낭, 호찌민시의 IT 채용 공고 대시보드. 급여 중앙값, 직군 구성, 많이 요구되는 기술, 채용 중인 회사를 도시와 직급별로 볼 수 있습니다.'),
     status: onWeb,
     url: 'https://jobs-analysis.crosstechedu.com/overview',
+    androidUrl: null,
   ),
   (
     name: 'Random Ăn',
@@ -499,6 +505,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'Finds places to eat or drink within 1–5 km, filters by rating, recent reviews and opening hours, then spins a wheel to pick one.', vi: 'Tìm quán ăn, quán nước trong bán kính 1–5 km, lọc theo điểm review, review gần đây và giờ mở cửa, rồi quay vòng để chọn một quán.', ja: '半径1〜5kmの飲食店を探し、評価・最近のレビュー・営業時間で絞り込み、ルーレットで1軒を選びます。', ko: '반경 1~5km의 식당·카페를 찾아 평점, 최근 리뷰, 영업 시간으로 거른 뒤 룰렛으로 한 곳을 골라 줍니다.'),
     status: onWeb,
     url: 'https://random-an.crosstechedu.com/',
+    androidUrl: null,
   ),
   (
     name: 'Punch Calm',
@@ -507,6 +514,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'A browser game: punch opponents that pop out of boxes, with your real hands through the camera or with a mouse. Camera images stay on your device.', vi: 'Game trên trình duyệt: đấm đối thủ bật ra từ hộp bằng tay thật qua camera hoặc bằng chuột. Hình ảnh camera chỉ xử lý trên máy bạn.', ja: '箱から飛び出す相手を、カメラ越しの本物の手かマウスでパンチするブラウザゲーム。カメラ映像は端末内だけで処理されます。', ko: '상자에서 튀어나오는 상대를 카메라 앞 실제 손이나 마우스로 치는 브라우저 게임. 카메라 영상은 기기 안에서만 처리됩니다.'),
     status: onWeb,
     url: 'https://punch-calm.crosstechedu.com/',
+    androidUrl: null,
   ),
   (
     name: 'FaceFind',
@@ -515,6 +523,22 @@ const ownProducts = <OwnProduct>[
     body: (en: 'Organisers share a QR code. Guests take a selfie and download only the photos they appear in, with nothing to install.', vi: 'Ban tổ chức chia sẻ mã QR. Khách chụp selfie và tải đúng ảnh có mình, không cần cài app.', ja: '主催者がQRコードを共有。参加者はセルフィーを撮るだけで、自分が写った写真だけをダウンロードできます。インストール不要。', ko: '주최자가 QR 코드를 공유하면, 참가자는 셀카 한 장으로 자신이 나온 사진만 내려받습니다. 설치 불필요.'),
     status: onWeb,
     url: 'https://face-find.crosstechedu.com/',
+    androidUrl: null,
+  ),
+
+  (
+    name: 'BandBerserk',
+    cover: '/images/products/bandberserk.webp',
+    tagline: (en: 'Daily IELTS practice', vi: 'Luyện IELTS mỗi ngày', ja: '毎日のIELTS対策', ko: '매일 하는 IELTS 연습'),
+    body: (
+      en: 'Practice all four skills with a plan shaped by your goals, available time and recurring mistakes.',
+      vi: 'Luyện cả bốn kỹ năng theo kế hoạch dựa trên mục tiêu, thời gian rảnh và những lỗi bạn hay gặp.',
+      ja: '目標、学習時間、繰り返し間違えるポイントに合わせて4技能を練習します。',
+      ko: '목표, 학습 시간, 자주 틀리는 부분에 맞춘 계획으로 네 가지 영역을 연습하세요.',
+    ),
+    status: onWeb,
+    url: '/blog/bandberserk',
+    androidUrl: null,
   ),
   (
     name: 'Lingo Sings',
@@ -523,6 +547,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'Learn Chinese, Japanese, Korean and English from the songs you love: look up lyrics by title, read the romanisation, practise writing, train your listening and review vocabulary with flashcards.', vi: 'Học tiếng Trung, Nhật, Hàn, Anh qua chính những bài hát bạn thích: tìm lời theo tên bài, đọc phiên âm, tập viết, luyện nghe và ôn từ vựng bằng thẻ nhớ.', ja: '好きな曲で中国語・日本語・韓国語・英語を学べます。曲名から歌詞を検索し、読み（ピンイン等）を確認し、書き取りやリスニング、単語カードでの復習ができます。', ko: '좋아하는 노래로 중국어·일본어·한국어·영어를 배웁니다. 곡명으로 가사를 찾고, 발음 표기를 읽고, 쓰기·듣기 연습과 단어 카드 복습을 할 수 있습니다.'),
     status: onWeb,
     url: 'https://lingo-sings.crosstechedu.com/',
+    androidUrl: null,
   ),
   (
     name: 'One Post',
@@ -531,6 +556,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'Write a post once and schedule it to Facebook, Instagram, TikTok, YouTube, LinkedIn and 20+ other channels. One shared content calendar for the team, with performance tracking per channel.', vi: 'Soạn bài một lần, lên lịch đăng lên Facebook, Instagram, TikTok, YouTube, LinkedIn và hơn 20 kênh khác. Một lịch nội dung chung cho cả nhóm, theo dõi hiệu quả từng kênh.', ja: '投稿を一度作成すれば、Facebook、Instagram、TikTok、YouTube、LinkedInなど20以上のチャネルに予約投稿できます。チーム共通のコンテンツカレンダーとチャネル別の成果確認に対応。', ko: '게시물을 한 번 작성해 Facebook, Instagram, TikTok, YouTube, LinkedIn 등 20개 이상의 채널에 예약 게시합니다. 팀 공용 콘텐츠 캘린더와 채널별 성과 확인을 지원합니다.'),
     status: onWeb,
     url: 'https://onepost.crosstechedu.com/auth',
+    androidUrl: null,
   ),
   (
     name: 'LiD · Einbürgerungstest',
@@ -539,6 +565,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'All 460 official questions of the Einbürgerungstest with translations and short explanations in 8 languages, a 33-question mock exam and offline study.', vi: 'Đủ 460 câu hỏi chính thức của bài thi nhập quốc tịch Đức, kèm bản dịch và giải thích ngắn bằng 8 thứ tiếng, thi thử 33 câu và học offline.', ja: 'ドイツ国籍取得テスト（Einbürgerungstest）の公式問題460問に、8言語の翻訳と短い解説を付けました。33問の模擬試験とオフライン学習に対応します。', ko: '독일 귀화 시험(Einbürgerungstest) 공식 문제 460개를 8개 언어 번역과 짧은 해설로 제공합니다. 33문항 모의고사와 오프라인 학습을 지원합니다.'),
     status: comingSoon,
     url: 'https://www.crosstechedu.com/en/products/lid/',
+    androidUrl: null,
   ),
   (
     name: 'Plant Trees',
@@ -547,6 +574,7 @@ const ownProducts = <OwnProduct>[
     body: (en: 'Water it, feed it and watch it grow through six stages, with nature sounds in the background.', vi: 'Tưới nước, bón phân và nhìn cây lớn qua sáu giai đoạn, kèm âm thanh thiên nhiên.', ja: '水や肥料をあげて、6つの段階で育つ様子を見守ります。自然の音とともに。', ko: '물과 비료를 주며 여섯 단계로 자라는 나무를 지켜봅니다. 자연의 소리와 함께.'),
     status: comingSoon,
     url: '$sisterSite/projects/plant-trees/',
+    androidUrl: null,
   ),
 ];
 

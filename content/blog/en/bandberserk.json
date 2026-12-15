@@ -1,0 +1,13 @@
+{
+  "slug": "bandberserk",
+  "translation_key": "bandberserk",
+  "title": "BandBerserk: fit IELTS practice into your day",
+  "description": "An adaptive web app from Cross Tech Edu for practising Listening, Reading, Writing and Speaking.",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "author": "Cross Tech Edu",
+  "cover": "/images/products/bandberserk.webp",
+  "cover_alt": "",
+  "draft": false,
+  "body": "An adaptive web app from Cross Tech Edu for practising Listening, Reading, Writing and Speaking.\n\n## Start with the time you have\n\nSet a daily time budget and targets for each skill. BandBerserk suggests practice based on your recent attempts and the mistakes you need to revisit.\n\n## Try a listening session\n\nListen to a two-voice conversation or a narrated passage, answer the questions, then use the transcript to review the details you missed. You can also record a speaking response and play it back in the browser.\n\nPractice estimates help you track progress. Official scores are awarded by IELTS.\n\n[Open BandBerserk](https://bandberserk.crosstechedu.com/)\n"
+}
