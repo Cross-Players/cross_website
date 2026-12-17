@@ -63,7 +63,7 @@
               let match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
               return match ? match[2] : null;
             }
-
+            
             // Function to set cookie
             function setCookie(name, value, days) {
               let expires = "";
@@ -74,10 +74,10 @@
               }
               document.cookie = name + "=" + value + expires + "; path=/";
             }
-
+            
             // Load the saved theme from cookies or use system preference
             let userTheme = getCookie('active-theme');
-
+        
             if (userTheme) {
               document.documentElement.className = userTheme; // Apply stored theme
             } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -85,7 +85,7 @@
             } else {
               document.documentElement.className = 'light'; // Default to light mode
             }
-
+        
             // Function to toggle theme and save to cookies
             window.toggleTheme = function() {
               let currentTheme = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
@@ -93,7 +93,7 @@
               setCookie('active-theme', currentTheme, 365); // Save for 1 year
             };
           })();
-
+          
     </script>
     <!--/-->
     <script src="main.client.dart.js" defer></script>
@@ -264,7 +264,7 @@
                   <p>두 사람의 대화나 해설을 듣고 질문에 답한 뒤 대본으로 놓친 내용을 확인할 수 있습니다. 말하기 답변은 브라우저에서 녹음하고 다시 들을 수 있습니다.</p>
                   <p>연습 지표로 진도를 확인할 수 있습니다. 공식 점수는 IELTS 시험에서 부여됩니다.</p>
                   <p><a href="https://bandberserk.crosstechedu.com/">BandBerserk 열기</a></p>
-
+                  
                 </div>
                 <p class="x-article-back"><a href="/ko/blog">← 전체 글</a></p>
               </div>

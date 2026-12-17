@@ -63,7 +63,7 @@
               let match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
               return match ? match[2] : null;
             }
-
+            
             // Function to set cookie
             function setCookie(name, value, days) {
               let expires = "";
@@ -74,10 +74,10 @@
               }
               document.cookie = name + "=" + value + expires + "; path=/";
             }
-
+            
             // Load the saved theme from cookies or use system preference
             let userTheme = getCookie('active-theme');
-
+        
             if (userTheme) {
               document.documentElement.className = userTheme; // Apply stored theme
             } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -85,7 +85,7 @@
             } else {
               document.documentElement.className = 'light'; // Default to light mode
             }
-
+        
             // Function to toggle theme and save to cookies
             window.toggleTheme = function() {
               let currentTheme = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
@@ -93,7 +93,7 @@
               setCookie('active-theme', currentTheme, 365); // Save for 1 year
             };
           })();
-
+          
     </script>
     <!--/-->
     <script src="main.client.dart.js" defer></script>
@@ -264,7 +264,7 @@
                   <p>Listen to a two-voice conversation or a narrated passage, answer the questions, then use the transcript to review the details you missed. You can also record a speaking response and play it back in the browser.</p>
                   <p>Practice estimates help you track progress. Official scores are awarded by IELTS.</p>
                   <p><a href="https://bandberserk.crosstechedu.com/">Open BandBerserk</a></p>
-
+                  
                 </div>
                 <p class="x-article-back"><a href="/blog">← All articles</a></p>
               </div>
