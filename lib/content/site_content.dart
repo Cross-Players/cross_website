@@ -995,6 +995,12 @@ abstract final class BlogText {
     ko: '현재 글은 영어로만 제공됩니다.',
   );
   static const L readMore = (en: 'Read article', vi: 'Đọc bài viết', ja: '記事を読む', ko: '글 읽기');
+  static const L related = (
+    en: 'Read next',
+    vi: 'Đọc tiếp',
+    ja: 'あわせて読みたい',
+    ko: '함께 읽으면 좋은 글',
+  );
   static const L back = (en: 'All articles', vi: 'Tất cả bài viết', ja: '記事一覧', ko: '전체 글');
   static const L by = (en: 'By', vi: 'Tác giả:', ja: '著者：', ko: '글쓴이:');
   static const L ctaTitle = (

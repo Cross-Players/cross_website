@@ -8,6 +8,7 @@ import 'package:cross_website/pages/blog_index.dart';
 import 'package:cross_website/pages/careers.dart';
 import 'package:cross_website/pages/policy/gplx_policy.dart';
 import 'package:cross_website/content/site_content.dart';
+import 'package:cross_website/data/related_posts.dart';
 import 'package:cross_website/pages/privacy.dart';
 import 'package:cross_website/pages/products.dart';
 import 'package:jaspr/dom.dart';
@@ -25,6 +26,7 @@ class App extends StatelessComponent {
     this.careerJobs = const [],
     this.careersErrorMessage,
     this.blogPosts = const [],
+    this.blogTopics = const {},
   });
 
   /// Job listings fetched once, server-side, in `main.server.dart` (static
@@ -35,6 +37,20 @@ class App extends StatelessComponent {
   /// Published blog posts in every language, newest first, read from
   /// content/blog/ in `main.server.dart` at build time.
   final List<BlogPost> blogPosts;
+
+  /// Topic name -> translation keys, from content/blog/topics.json; used to
+  /// link related articles.
+  final Map<String, List<String>> blogTopics;
+
+  /// Newest `updated` date among the posts in [lang], for the blog index's
+  /// sitemap entry.
+  DateTime? _blogLastMod(String lang) {
+    final dates = [
+      for (final p in blogPosts)
+        if (p.lang == lang) p.updated,
+    ]..sort();
+    return dates.isEmpty ? null : DateTime.parse(dates.last);
+  }
 
   @override
   Component build(BuildContext context) {
@@ -56,6 +72,7 @@ class App extends StatelessComponent {
                 path: seoPage(enPath, lang).path,
                 title: seoPage(enPath, lang).title,
                 settings: RouteSettings(
+                  lastMod: enPath == '/blog' ? _blogLastMod(lang) : null,
                   changeFreq: switch (enPath) {
                     '/privacy' => ChangeFreq.yearly,
                     '/blog' => ChangeFreq.daily,
@@ -75,14 +92,17 @@ class App extends StatelessComponent {
             Route(
               path: post.path,
               title: BlogArticle.seoFor(post).title,
-              settings: const RouteSettings(
-                  changeFreq: ChangeFreq.monthly, priority: 0.6),
+              settings: RouteSettings(
+                  lastMod: DateTime.parse(post.updated),
+                  changeFreq: ChangeFreq.monthly,
+                  priority: 0.6),
               builder: (context, state) => BlogArticle(
                 post: post,
                 translations: [
                   for (final p in blogPosts)
                     if (p.translationKey == post.translationKey) p,
                 ],
+                related: relatedPosts(post, blogPosts, blogTopics),
               ),
             ),
           Route(

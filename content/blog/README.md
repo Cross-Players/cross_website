@@ -31,6 +31,11 @@ The shape matches the articles on www.crosstechedu.com
 | `draft`           | no       | `true` keeps the post out of the build. |
 
 Do not publish the same article on both sites: www.crosstechedu.com is for
-Vietnamese business owners, this site is for clients abroad (English first).
+Vietnamese readers, this site is for Japanese and Korean readers first.
+
+Add every new article's `translation_key` to a topic in `topics.json`. Its
+"Read next" links come from that topic, so an article left out only gets
+links from other topics. Give each article a `cover` (1200×630 works for both
+the page and social previews) so its shared link shows its own picture.
 
 `kigo-english-sample.json` is a format example and stays a draft.

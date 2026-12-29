@@ -35,7 +35,10 @@ class _GPLXPolicyState extends State<GPLXPolicy> {
     return div(
       styles: Styles(maxWidth: 100.percent),
       [
-        const PageSeo(SeoPages.gplxPolicy),
+        const PageSeo(
+          SeoPages.gplxPolicy,
+          alternates: {'vi': '/gplx/policy'},
+        ),
         div(
             styles: Styles(
               display: Display.flex,
@@ -100,7 +103,11 @@ class _PrivacyPolicyVN extends StatelessComponent {
         styles: Styles(
             height: 100.vh, maxWidth: 100.percent, padding: Spacing.all(20.px)),
         [
-          h2([
+          h1(styles: Styles(
+            color: Color('#1a73e8'),
+            fontSize: 2.rem,
+            fontWeight: FontWeight.w700,
+          ), [
             Component.text('Chính Sách Quyền Riêng Tư'),
           ]),
           SizeBoxComponent(height: 15),
