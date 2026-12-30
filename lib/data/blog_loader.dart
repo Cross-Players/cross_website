@@ -36,3 +36,20 @@ List<BlogPost> loadBlogPosts({String root = 'content/blog'}) {
   posts.sort((a, b) => b.published.compareTo(a.published));
   return posts;
 }
+
+/// Server-only: reads `content/blog/topics.json` (topic name -> translation
+/// keys), used to pick related articles. A missing file means no topics.
+Map<String, List<String>> loadBlogTopics({String path = 'content/blog/topics.json'}) {
+  final file = File(path);
+  if (!file.existsSync()) return const {};
+  final json = jsonDecode(file.readAsStringSync());
+  if (json is! Map<String, dynamic>) {
+    throw FormatException('$path: expected a JSON object');
+  }
+  return {
+    for (final e in json.entries)
+      e.key: [
+        for (final k in (e.value as List)) k as String,
+      ],
+  };
+}

@@ -37,14 +37,15 @@ const _meta = <String, Map<String, _Meta>>{
           '6 triệu đ/tháng.',
     ),
     'ja': (
-      title: 'Cross Tech Edu｜ベトナムのオフショア開発・EdTech企業',
-      description: 'ハノイのソフトウェア開発会社。企業・学校向けにWebアプリ、'
-          'モバイルアプリ、AIツール、学習プラットフォームを開発。エンジニア月額300米ドルから。',
+      title: 'ベトナムオフショア開発のCross Tech Edu｜ハノイのWeb・アプリ開発',
+      description: 'ハノイのオフショア開発会社。Webアプリ、モバイルアプリ、AIツール、'
+          '学習プラットフォームを開発し、GMO ReTechなど日本企業の開発実績があります。'
+          'エンジニア月額300米ドルから。',
     ),
     'ko': (
-      title: 'Cross Tech Edu | 베트남 소프트웨어 개발·에듀테크 회사',
-      description: '하노이의 소프트웨어 개발사. 기업과 학교를 위한 웹 앱, 모바일 '
-          '앱, AI 도구, 학습 플랫폼을 만듭니다. 개발자 월 300달러부터.',
+      title: '베트남 오프쇼어 개발 Cross Tech Edu | 하노이 웹·앱 개발',
+      description: '하노이의 오프쇼어 개발사. 기업과 학교를 위한 웹 앱, 모바일 앱, '
+          'AI 도구, 학습 플랫폼을 개발합니다. 베트남 개발자 월 300달러부터.',
     ),
   },
   '/products': {
@@ -61,14 +62,14 @@ const _meta = <String, Map<String, _Meta>>{
           'Punch Calm và nhiều hơn nữa.',
     ),
     'ja': (
-      title: '自社製品｜学習・家族・Webアプリ｜Cross Tech Edu',
-      description: 'Cross Tech Eduが開発・運営するアプリ：運転免許学科対策GPLX、'
-          'Fast Notes、FamHub、家系図Gia Phả Việt、Jobs Analysisなど。',
+      title: '自社開発アプリ｜学習・家族・メモ｜Cross Tech Edu',
+      description: 'Cross Tech Eduが開発・運営するアプリ：家族の見守りFamHub、'
+          'AIメモ整理Fast Notes、IELTS対策BandBerserk、英語の歌Lingo Singsなど。',
     ),
     'ko': (
-      title: '자체 제품: 학습·가족·웹 앱 | Cross Tech Edu',
-      description: 'Cross Tech Edu가 직접 만들고 운영하는 앱: 운전면허 이론 GPLX, '
-          'Fast Notes, FamHub, 가계도 Gia Phả Việt, Jobs Analysis 등.',
+      title: '자체 개발 앱: 학습·가족·메모 | Cross Tech Edu',
+      description: 'Cross Tech Edu가 직접 만들고 운영하는 앱: 가족 위치 공유 FamHub, '
+          'AI 메모 정리 Fast Notes, IELTS 연습 BandBerserk, 영어 노래 Lingo Sings 등.',
     ),
   },
   '/about': {
@@ -83,12 +84,12 @@ const _meta = <String, Map<String, _Meta>>{
           'Prudential, UDIKA, sản phẩm riêng và hướng dẫn AI miễn phí.',
     ),
     'ja': (
-      title: 'Cross Tech Eduについて｜ハノイのソフトウェア・EdTechチーム',
+      title: 'Cross Tech Eduについて｜ハノイのオフショア開発チーム',
       description: 'Vingroup、GMO、Prudential、UDIKAなどの開発実績、自社アプリ、'
           '無料AIガイド。Cross Tech Eduのハノイのチームを紹介します。',
     ),
     'ko': (
-      title: 'Cross Tech Edu 소개 | 하노이 소프트웨어·에듀테크 팀',
+      title: 'Cross Tech Edu 소개 | 하노이 오프쇼어 개발팀',
       description: 'Vingroup, GMO, Prudential, UDIKA 개발 실적, 자체 앱, 무료 AI '
           '가이드까지. Cross Tech Edu 하노이 팀을 소개합니다.',
     ),
@@ -106,14 +107,14 @@ const _meta = <String, Map<String, _Meta>>{
           'ứng dụng học tập như Kigo English và phần mềm cho khách hàng.',
     ),
     'ja': (
-      title: 'ブログ｜学習アプリとソフトウェア開発｜Cross Tech Edu',
-      description: 'Kigo Englishなどの学習アプリや受託開発について、Cross Tech '
-          'Eduのハノイのチームが書いた記事。',
+      title: 'ブログ｜読書記録・子ども英語・家族の見守り｜Cross Tech Edu',
+      description: '読書ノートの書き方、子どもの英語の始め方、一人登下校の見守りなど、'
+          'アプリを開発するCross Tech Eduのチームが暮らしに役立つ情報を書いています。',
     ),
     'ko': (
-      title: '블로그: 학습 앱과 소프트웨어 개발 | Cross Tech Edu',
-      description: 'Kigo English 같은 학습 앱과 고객용 소프트웨어 개발에 대해 '
-          'Cross Tech Edu 하노이 팀이 쓴 글.',
+      title: '블로그: 독서 기록·엄마표 영어·등하교 안전 | Cross Tech Edu',
+      description: '독서노트 쓰는 법, 엄마표 영어 시작하기, 초등학생 혼자 등하교 '
+          '준비까지. 앱을 만드는 Cross Tech Edu 팀이 생활에 도움이 되는 글을 씁니다.',
     ),
   },
   '/privacy': {
@@ -171,13 +172,14 @@ abstract final class SeoPages {
     noIndex: true,
   );
 
+  // The policy text is in Vietnamese, so the page is marked as Vietnamese.
   static const SeoPage gplxPolicy = (
     path: '/gplx/policy',
-    lang: 'en',
-    title: 'GPLX App Privacy Policy | Cross Tech Edu',
+    lang: 'vi',
+    title: 'Chính sách quyền riêng tư app GPLX | Cross Tech Edu',
     description:
-        'Privacy policy for the GPLX driving licence practice app by Cross '
-            'Technology and Education.',
+        'Chính sách quyền riêng tư của ứng dụng ôn thi giấy phép lái xe GPLX '
+            'do Cross Technology and Education phát triển.',
     noIndex: false,
   );
 }

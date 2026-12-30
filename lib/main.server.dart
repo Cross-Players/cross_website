@@ -34,6 +34,7 @@ void main() async {
   // Blog posts are plain files in content/blog/; a malformed one stops the
   // build with a message naming the file.
   final blogPosts = loadBlogPosts();
+  final blogTopics = loadBlogTopics();
 
   runApp(Document(
     title: siteName,
@@ -82,6 +83,7 @@ void main() async {
       careerJobs: careerJobs,
       careersErrorMessage: careersErrorMessage,
       blogPosts: blogPosts,
+      blogTopics: blogTopics,
     ),
   ));
 }

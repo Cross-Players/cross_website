@@ -13,13 +13,21 @@ import 'package:markdown/markdown.dart' as md;
 /// One blog article, pre-rendered from its Markdown body at build time.
 /// Styles live in web/styles/site.css (`.x-article*`).
 class BlogArticle extends StatelessComponent {
-  const BlogArticle({required this.post, required this.translations, super.key});
+  const BlogArticle({
+    required this.post,
+    required this.translations,
+    this.related = const [],
+    super.key,
+  });
 
   final BlogPost post;
 
   /// Every published version of this article (same translation key),
   /// including [post] itself.
   final List<BlogPost> translations;
+
+  /// Other articles in the same language to read next (see relatedPosts).
+  final List<BlogPost> related;
 
   /// The SEO entry for [post].
   static SeoPage seoFor(BlogPost post) => (
@@ -130,6 +138,21 @@ class BlogArticle extends StatelessComponent {
                   extensionSet: md.ExtensionSet.gitHubWeb,
                 )),
               ]),
+              if (related.isNotEmpty)
+                nav(
+                  classes: 'x-article-related',
+                  attributes: {'aria-labelledby': 'related-title'},
+                  [
+                    h2(id: 'related-title', [Component.text(t(BlogText.related))]),
+                    ul([
+                      for (final r in related)
+                        li([
+                          a(href: r.path, [Component.text(r.title)]),
+                          p([Component.text(r.description)]),
+                        ]),
+                    ]),
+                  ],
+                ),
               p(classes: 'x-article-back', [
                 a(href: indexPath, [Component.text('← ${t(BlogText.back)}')]),
               ]),

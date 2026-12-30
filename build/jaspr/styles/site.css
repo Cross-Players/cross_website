@@ -482,6 +482,12 @@ body .x-page h1, body .x-page h2, body .x-page h3, body .x-page h4, body .x-page
 .x-page .x-article-body pre code { padding: 0; background: none; }
 .x-page .x-article-body table { width: 100%; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto; }
 .x-page .x-article-body th, .x-page .x-article-body td { padding: 10px 12px; border-bottom: 1px solid var(--x-line); text-align: left; }
+.x-page .x-article-related { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--x-line); max-width: 860px; }
+.x-page .x-article-related h2 { font-size: 1.4rem; margin: 0 0 16px; }
+.x-page .x-article-related ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
+.x-page .x-article-related a { color: var(--x-cobalt); font-weight: 600; text-decoration: none; }
+.x-page .x-article-related a:hover { text-decoration: underline; }
+.x-page .x-article-related p { margin: 4px 0 0; color: var(--x-slate); }
 .x-page .x-article-back { margin-top: 48px; }
 .x-page .x-article-back a { color: var(--x-cobalt); font-weight: 600; text-decoration: none; }
 .x-page .x-article-cta .x-wrap { display: grid; gap: 16px; justify-items: start; max-width: 860px; margin-left: auto; margin-right: auto; }
